@@ -218,21 +218,41 @@ any existing or future name that turns out just as hard to place.
   to cultivate decades before H&V's own debt leverage ever entered the
   picture. Piast himself leans hard into the Slavic half of that
   heritage over the West African half — Royal Warsaw, his own can
-  name, is that lean made literal. The government itself now has real
-  shape: **the Ceres Rada**, a genuine self-governing council
-  predating Piast by generations (organized out of the earliest
-  Slavic technical-elite wave in the 2140s, nearly a century before
-  the Cole Standard existed), seated by district (Old Ceres, each New
-  Ceres can, the outer-ring industrial zone), confirms the Hetman and
-  passes local ordinances — with "Hetman" itself a title the Rada
-  adopted generations later, not an imposed one. The real point: H&V's
-  debt leverage and Palisade's election-security contract are the
-  Rada's own generations-old institutional capture, not Piast's
-  invention — toppling him alone doesn't fix it. No formal political
-  parties exist (consistent with OSL/ASA's own faction-coded, not
-  party-coded, politics) — "Ceres for Belters" is Oduya's opposition
-  faction within the Rada, not a registered party — and no local
-  judiciary exists yet beyond the Belt-wide admiralty court.
+  name, is that lean made literal, and so is the Governor's Mansion's
+  own relocation there from the Twin Cans once Royal Warsaw joined the
+  Rada. **The government itself is Greek, not Roman — Ceres is a
+  cluster of real city-states, not one government with internal
+  checks.** The Ceres Rada predates Piast by generations (organized
+  out of the earliest Slavic technical-elite wave in the 2140s), but
+  only ever actually governs **Old Ceres plus Royal Warsaw** — when it
+  tried to extend authority over the whole Cole Standard, the other
+  three New Ceres cans refused and never looked back. Royal Warsaw's
+  own alignment has a physical cause as much as a cultural one (its
+  hub connects most directly to the Twin Cans', the same Athens/Sparta
+  shape — cut off by land, close enough by sea to stay genuinely
+  close), while **Golden Ife, Vista Crown, and Meridian Reach** each
+  elected their own **Warden** instead, copying the only governance
+  template anyone on Ceres had seen rather than inventing a new one,
+  each holding a real veto over Rada action in their own territory —
+  the Margins' own physical isolation (above) bred real independent
+  political evolution, the same mountain-valley logic that let the
+  wider Greek world diverge. When Royal Warsaw's own weight let the
+  Rada try asserting dominance a second time, the other three formed
+  **the League** — a real defensive symmachy, not a rival government.
+  The Magnate class gets a sharper origin to match: a real-estate
+  free-for-all once the Cole Standard went up, the same shape as
+  post-Soviet privatization, concentrated hardest in Royal Warsaw (the
+  land rush's own epicenter) and shading off, not stopping dead,
+  through the League's own territory. That same density gradient gives
+  Piast's own resettlement plan for his decree's displaced population
+  a real target — the League's own cans, which have the most slack —
+  and gives the League real grounds to call it an attempt to
+  **slavify their populations**, not just a logistics dispute. Oduya
+  now has a real office to run "Ceres for Belters" from: plausibly
+  Golden Ife's own Warden, and plausibly the League's own founder.
+  Still no formal political parties (consistent with OSL/ASA's own
+  faction-coded politics) and no local judiciary yet beyond the
+  Belt-wide admiralty court.
 - **`thisbe-station.md`** — the founding-trauma site: the real
   asteroid, the workers' cooperative, the space-Cuba diplomatic
   stalemate, and the live, unresolved helium-3 crisis. Now also: the

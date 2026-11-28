@@ -133,14 +133,20 @@ reasons rather than assigned ones.
 
 ### Ceres: Oduya versus Piast
 
-Home file: `ceres.md`. Hetman Sulayman Piast, a Belter owned lock,
-stock, and barrel by Earth, carrot-and-stick, confirmed by a Rada
-whose own capture by H&V and Palisade plausibly predates him by
-multiple terms — against Imara Oduya's standing opposition. Live,
-ongoing, and the Belt's most visible single political rivalry, with a
-sharper edge underneath it: beating Piast doesn't actually fix the
-Rada's own structural vulnerability to the same capture, a systemic
-fight neither side has fully engaged yet.
+Home file: `ceres.md`. Ceres isn't one government — it's a cluster of
+real city-states, Greek-poleis-shaped, not Roman. Hetman Sulayman
+Piast, a Belter owned lock, stock, and barrel by Earth, carrot-and-
+stick, confirmed by a Rada whose own capture by H&V and Palisade
+plausibly predates him by multiple terms — but that Rada only governs
+Old Ceres and Royal Warsaw, the one New Ceres can that threw in with
+it. The other three cans (Golden Ife, Vista Crown, Meridian Reach)
+never accepted Rada authority and formed their own defensive League
+instead. Imara Oduya's standing opposition now has a real office
+behind it — plausibly Golden Ife's own elected Warden — making this
+the Belt's most visible political rivalry and a live city-state
+conflict at the same time. Beating Piast doesn't fix the Rada's own
+structural vulnerability to H&V/Palisade capture, a systemic fight
+neither side has fully engaged yet.
 
 ### Ceres's gravity fight: a problem that was already solved, broken on purpose
 
@@ -171,11 +177,18 @@ because it isn't the real policy — taken literally it would push the
 worst-off residents down toward a genuinely debilitating ~0.13–0.2g,
 and actually fixing it without that own-goal would mean tearing down
 and rebuilding the premium tier's own ceilings, an unrealistic
-retrofit. Oduya's real platform underneath the chant is smarter: let
-Piast keep his Ugly Spin, and build a brand-new, purpose-built 0.3g
-module as its counter-rotating partner — cheaper than Piast's own
-project and the real fix for the structural vulnerability he left
-dangling, solving two problems with one build. That real compromise
+retrofit. The resettlement plan for who Piast's own decree displaces
+is the real escalation: Royal Warsaw's own land-rush-driven density
+leaves it the least slack in New Ceres, so the plan points straight at
+the League's own territory — moving a Rada-bloc population into three
+sovereign cans that never accepted Piast's authority in the first
+place, which the League frames, accurately, as an attempt to
+**slavify their populations** rather than a logistics footnote.
+Oduya's real platform underneath the chant is smarter: let Piast keep
+his Ugly Spin, and build a brand-new, purpose-built 0.3g module as its
+counter-rotating partner — cheaper than Piast's own project and the
+real fix for the structural vulnerability he left dangling, solving
+two problems with one build. That real compromise
 exists as an internal white paper, dry and bureaucratic on its face —
 exactly what makes it so damaging once a hired consultant (client
 deliberately unclear; ASA's own hardline wing, already on record

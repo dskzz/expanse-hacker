@@ -193,16 +193,28 @@ it always has — a cheap unit sells better with a name like *Vista
 Crown* or *Meridian Reach* stamped over the dock than a bare module
 number ever could. **Royal Warsaw** is Piast's own — the name on the
 ballot long before the spin-up ever made it infamous, not chosen to
-match the later politics. **Golden Ife**, named for the historic
+match the later politics, and not every resident there is thrilled
+about the Rada or the mansion either; a can can share a Hetman's own
+politics without its whole population actually agreeing with him. **Golden Ife**, named for the historic
 Yoruba city rather than any living figure (a deliberate choice, the
 same instinct that keeps the Magnate roster split on individual
 character rather than heritage, below — a can named after a modern
 politician ages badly the moment that politician does something
 embarrassing; a city that's stood for a thousand years doesn't),
 carries New Ceres's own strongest West African-coded neighborhood
-identity. **Meridian Reach** and **Vista Crown** round out the four —
-no dominant heritage, no particular legend, just Earth-financed
-real-estate branding doing exactly what it always does.
+identity — though not a monolithic one; Golden Ife holds real internal
+disagreement over Oduya's own politics same as anywhere else, not a
+unanimous voting bloc dressed up as a neighborhood. **Vista Crown**
+carries a real South Asian-coded identity of its own — a deliberate
+choice, consistent with that thread's own established character as "a
+strong third thread, Belt-wide rather than anchored to one station"
+(`demographics.md`), meaning it's meant to show up in places exactly
+like this rather than staying confined to wherever it was first
+named. **Meridian Reach** rounds out the four with no dominant
+heritage at all, just Earth-financed real-estate branding doing
+exactly what it always does — every real multicultural hub needs at
+least one neighborhood that's genuinely unmarked, not every can
+reads as somebody's.
 
 **The Margins.** The formal name and the street name turn out to be
 the same word: the ~700m–1km of deliberately conservative, unexcavated
@@ -486,10 +498,26 @@ gravity can't simply move into the newly-spun-up module — their own
 bodies were shaped by exactly the environment the upgrade erases. A
 Belter family could genuinely split across the two gravity regimes
 and never be able to casually visit each other again without real
-physical risk, not metaphorically. Resettlement to the remaining
-slower modules follows, softened only by the project's own population
-shortfall meaning fewer people are actually displaced than if the
-colony had filled to its original projection.
+physical risk, not metaphorically.
+
+**And resettlement isn't an internal Ceres matter anymore — it's a
+cross-border one.** Royal Warsaw's own land-rush-driven density
+(above) means it has the least slack of anywhere in New Ceres;
+Golden Ife, Vista Crown, and Meridian Reach — settled more slowly,
+with real underused capacity left over from the same population
+shortfall — have the most. Piast's own resettlement plan for the
+people his decree displaces points squarely at the League's own
+territory, not his own Rada's, and that's the real escalation: he's
+proposing to move Royal Warsaw's own population into three sovereign
+city-states that never accepted his authority in the first place. The
+League's own framing lands hard precisely because it isn't paranoid —
+moving a Rada-bloc population into Golden Ife, Vista Crown, or
+Meridian Reach without that can's own consent reads, accurately, as
+an attempt to **slavify their populations**, diluting each can's own
+distinct political character by force of demographics rather than
+by any vote their own Wardens were ever asked to hold. The gravity
+fight was always a real grievance; this is what turns it into an
+existential one for three city-states that aren't his to govern.
 
 **"Slow down the drums! Point Three G!"** — call and response, the
 movement's actual street-level chant, catchy and rhythmic precisely
@@ -608,7 +636,23 @@ direct ancestor of the Cole Standard's own financing — Earth money
 built the comfort Belters themselves can't necessarily afford to live
 in.
 
-## The Ceres Rada: older than the Hetman's own office
+## Ceres as a city-state system, not a government
+
+**The real model here is Greek, not Roman.** Every attempt to design
+Ceres as one government with internal checks (a legislature, a
+ceremonial status hierarchy, a court) kept producing something that
+didn't hold together, for a simple reason: Ceres was never one
+government to begin with. It's a cluster of genuinely separate
+polities — one per can — sharing geography, infrastructure, and a
+loose common identity, the same real shape as the classical Greek
+poleis: Athens, Sparta, Thebes, and Corinth never had one Greek
+government either, just a shared world, occasional alliances, and
+whichever city currently had the most ambition. "The Belt's biggest
+hub, close to a de facto capital" (above) is the right description
+for exactly this reason — nobody governs Hellas. Athens is still
+Athens.
+
+## The Rada: one city-state's own council, not Ceres's government
 
 **The council came first, generations before anyone called its chief
 executive "Hetman."** A real self-governing council organized itself
@@ -617,35 +661,54 @@ technical elite clustered around Korolev Propulsion, Vernadsky
 Systems, and Spitzer Station's own fusion-physics breakthrough
 (`frontier-timeline.md`) — sometime in the 2140s, decades after
 Ceres's own ~2100–2130 founding and nearly a century before the Cole
-Standard (2220–2250) was ever built. The Rada is genuinely older than
-most of the physical station it now has nominal authority over, and
-that gap matters: by the time anyone had to decide how to govern four
-giant spin-habitat modules, the governing body making that decision
-had already been running Ceres for generations.
+Standard (2220–2250) was ever built, governing **Old Ceres, the Twin
+Cans** — genuinely homogeneous at the time, which is exactly what let
+a real ethnic-flavored council take root honestly.
 
 **"Hetman" was the Rada's own later choice, not an imposed title.**
 Real Cossack Hetmans were elected by exactly this kind of council — a
 General Council, itself sometimes called a Rada — then wielded
 near-autocratic authority with very little practical check on them
-once in power. Ceres's own Rada adopted the title generations after
-its own founding, reaching for its first wave's own Cossack-descended
-heritage for an elected chief executive's name, and reproduced the
-real pattern's actual weakness right along with its name: a council
-that elects a strongman and then struggles to actually check him once
-he's seated.
+once in power. The Rada adopted the title generations after its own
+founding, reaching for its first wave's own Cossack-descended heritage
+for an elected chief executive's name, and reproduced the real
+pattern's actual weakness right along with its name: a council that
+elects a strongman and then struggles to actually check him once he's
+seated.
 
-**Seated by district, which is exactly where its own capture lives.**
-Old Ceres (the Twin Cans) holds a seat, each of New Ceres's four cans
-holds its own, and the outer-ring industrial zone holds a seat too —
-real geographic representation, and exactly as capturable as that
-implies: whoever controls the richest districts' own seats controls
-the Rada's own vote, the same asymmetry already running through the
-MFN framework above. The Rada confirms the Hetman, passes local
-ordinances (zoning — Palisade's own Uptown/Downtown vice-enforcement
-preference, above, runs on a real Rada ordinance, not just a
-corporate whim), and handles whatever local civil administration
-isn't already claimed by the UN Ceres Mission's own trade authority
-or by corporate ownership of the habitats themselves.
+**When the Cole Standard went up, the Rada tried to extend its own
+authority over it — and mostly failed.** The natural incumbent move,
+and a real miscalculation: the new population, even where it shared
+broad Slavic heritage with the Twin Cans (the second wave,
+`frontier-timeline.md`), was too large and too plural to accept being
+governed by Old Ceres specifically, and had no interest in it besides.
+Three of the four New Ceres cans — Golden Ife, Vista Crown, and
+Meridian Reach — simply never accepted Rada authority, then or since
+(below). **Royal Warsaw did.**
+
+**Why Royal Warsaw specifically, and it's physical before it's
+cultural.** Royal Warsaw is New Ceres's own inboard can — geographically
+closest to Old Ceres, and critically, its own hub connects most
+directly to the Twin Cans' hub through the Core Complex's existing
+connector-tunnel network (above), the shortest, easiest transit run in
+the whole complex. The real precedent is Athens and Sparta: cut off
+from each other by real mountainous terrain overland, but close enough
+by sea to maintain a genuine ongoing relationship, while the rest of
+the Greek world sat isolated in its own separate valleys and evolved
+its own separate politics. Royal Warsaw's own cultural lean toward the
+Rada (above) rides on infrastructure that was always going to pull it
+inward — the politics followed the plumbing, not the other way around.
+
+**What the Rada actually governs today: Twin Cans plus Royal
+Warsaw, nothing more.** It confirms the Hetman, passes ordinances for
+its own territory, and handles local civil administration there — not
+a station-wide claim, a real but bounded one. Palisade's own general
+"keep vice out of the respectable cans" preference (above) isn't one
+unified Rada law; it's a norm each New Ceres can's own government,
+Rada included, independently maintains for its own reasons — nothing
+about it explicitly coordinated, the same shape as everything else in
+this corpus that doesn't need to be rigged to produce a consistent
+pattern.
 
 **The real point: the capture is generations old, not Piast's own
 invention.** Hauptmann & Voskuijlen's debt-leverage trick and
@@ -656,6 +719,37 @@ chair, not one corrupt man's personal architecture. Toppling Piast
 alone doesn't touch that; the Rada's own structural vulnerability to
 exactly this kind of capture outlives whoever currently holds the
 office.
+
+## Three more city-states, each its own political evolution
+
+**Isolation bred real independence, and a shared template bred real
+resemblance.** The Margins' own physical separation (above) — each can
+genuinely cut off from its neighbors by 700m–1km of undisturbed rock —
+is the same mountain-valley isolation that let the wider Greek world
+evolve genuinely different constitutions in parallel. Golden Ife,
+Vista Crown, and Meridian Reach each elected their own local
+**Warden** to run their own can — not a new invention, just the one
+governance template anyone on Ceres had ever actually seen, copied
+independently rather than imposed. Each Warden holds real authority
+over their own can's internal affairs, and critically, a **veto over
+anything the Rada attempts there** — bounded to their own territory,
+never claimed more broadly, which is exactly what let the arrangement
+harden into lasting political tradition instead of triggering its own
+round of overreach.
+
+**Three separate city-states, not yet one bloc — until Royal Warsaw
+gave the Rada real weight for the first time.** The original Rada,
+Twin-Cans-only, never had the muscle to threaten anyone. Royal
+Warsaw's own wealth and population joining it changed that, and the
+combined Rada/Royal Warsaw bloc tried asserting dominance over the
+whole stack a second time — which is what actually forced Golden Ife,
+Vista Crown, and Meridian Reach to stop being three separate, pickable-
+off vetoes and organize **the League**: their own Wardens formally
+banding together, still claiming no authority beyond their own three
+cans, but presenting one unified front instead of three isolated ones.
+A real defensive symmachy, the same shape as the smaller Greek
+city-states banding together against Athenian or Spartan ambition,
+not a rival government.
 
 ## The Hetman
 
@@ -697,6 +791,18 @@ a neutral real-estate marketing choice, his own personal pick,
 reaching for exactly the kind of grandeur his own surname's history
 promises and his actual office never delivers.
 
+**The office itself physically moved, which is the clearest trace of
+all this.** The Hetman's own seat started, necessarily, in the Twin
+Cans — the Rada's only territory for most of its history. Once Royal
+Warsaw joined the Rada, the Hetman's own residence and working offices
+relocated there outright: the real **Governor's Mansion** now sits in
+Royal Warsaw, not Old Ceres, nicer surroundings for an office that
+likes to think of itself as grander than it is. Piast didn't invent
+that move, but living in it — and governing a Rada that now means
+"Twin Cans plus Royal Warsaw" rather than "Old Ceres" — is as literal
+an expression of leaning Slavic as actually renaming a can after
+Warsaw.
+
 **The leash is carrot-and-stick, and both halves are the Rada's own
 generations-old institutional patterns — not something Piast
 invented, just the latest to be caught by:**
@@ -736,6 +842,29 @@ Each major Earth corp with real presence on Ceres has a local
 publicly the face of that corp's Ceres operations, actually sponsored
 by and answerable to the Earth parent the same way the Hetman answers
 to Earth's broader leverage.
+
+**Where the Magnate class actually comes from: a real-estate
+free-for-all, not a planted corporate front.** When the Cole Standard
+went up, the Expansion's own early chaos — new habitable volume
+suddenly existing, no settled property regime yet governing who got
+what — is the same shape as the real post-Soviet privatization rush:
+domestic opportunists grabbing the newly-created assets first, Earth
+capital moving in afterward to fund, leverage, and quietly end up
+owning the same people who grabbed them. **That rush concentrated
+hardest in Royal Warsaw** — New Ceres's own inboard can, easiest to
+reach and develop first, exactly the same proximity that later pulled
+it toward the Rada (above) — leaving Royal Warsaw both the most
+corporately captured can and the most densely built-out one, a real
+population gradient against the League's own three cans, which
+developed more slowly and more locally under their own Wardens.
+That's not an absolute line, though — Earth capital wants a foothold
+everywhere, just negotiated can-by-can rather than seized in one
+chaotic rush, so Magnate presence shades off gradually rather than
+stopping dead at Royal Warsaw's own border. **Meridian Reach**,
+already the League's own most generically corporate-coded can
+(above), is the natural exception that proves it — real Earth capital
+presence even inside League territory, just arrived through an
+orderly deal instead of a land grab.
 
 Deliberately mixed, and worth stating why: Piast (Slavic) being
 compromised and Oduya (West African) being the genuine resistance
@@ -780,6 +909,17 @@ exact right history (the Ceres Broadcast, decades earlier) for a
 movement to have rallied around her rather than needing an invented
 new leader.
 
+**And now she has a real office to run it from, not just standing.**
+Oduya is plausibly **Golden Ife's own elected Warden** — the natural
+candidate to have pulled the League together in the first place, once
+the Rada/Royal Warsaw bloc's second push at dominance forced Golden
+Ife, Vista Crown, and Meridian Reach to organize. "Ceres for Belters"
+stops being a platform with no institution behind it and becomes
+something she can actually act on: refusing Piast's own resettlement
+plan for Golden Ife's own territory (above) isn't civil disobedience,
+it's a sovereign Warden exercising exactly the veto her own office
+was built to hold.
+
 **OSL** channels the push diplomatically — petitions, formal
 recognition requests, the kind of thing that actually shows up in
 cross-domain negotiation, consistent with its established diplomatic
@@ -821,14 +961,25 @@ character.
   and Palisade plausibly predates Piast by multiple terms. Whether any
   predecessor is ever worth naming (a disgraced one, a reformer who
   tried and failed) is left open.
-- The Rada's own seats are unnamed beyond their districts (Old Ceres,
-  the four New Ceres cans, the outer-ring industrial zone) — whether
-  Oduya herself holds one, or operates entirely outside it, isn't
-  decided.
+- Golden Ife, Vista Crown, and Meridian Reach's own Wardens are
+  unnamed beyond Oduya's own plausible hold on Golden Ife's — whether
+  she holds it outright, or the League's real founder is someone else
+  entirely with Oduya as its public face, isn't decided.
 - Whether "Ceres for Belters" ever becomes a fight to reform the Rada
   and the election-security contract themselves, rather than just a
   fight over who currently holds the Hetman's chair, is left open —
   the systemic version of the same fight, not yet engaged.
+- The outer-ring industrial zone sits outside the whole city-state
+  system entirely — never a Rada seat, never League territory, just
+  Redline's own ungoverned patch, consistent with its established
+  character. Whether it ever seeks a seat at either table, or stays
+  the one part of Ceres nobody's politics has a reason to claim, is
+  left open.
+- Whether the League's own three Wardens actually hold together as a
+  unified front once Piast's resettlement plan forces a real decision,
+  or splinter under the pressure (Meridian Reach's own real Earth
+  capital stake, above, is the most plausible crack), is deliberately
+  left open — the League is young and this is its first real test.
 - No local judiciary exists yet — only the Belt-wide International
   Court's admiralty jurisdiction (`space-law-compacts.md`) for salvage
   disputes. Whether Ceres ever needs its own courts for ordinary civil
