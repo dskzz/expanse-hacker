@@ -211,6 +211,22 @@ what makes it useful to whoever already knows it — and exactly the
 kind of half-mapped space a hacker could get pulled into either
 charting or protecting, for very different clients.
 
+### The Twin Cans' registered/unregistered Sotni split: a Cossack uprising that hasn't happened yet
+
+Home file: `ceres.md`. Royal Warsaw hires Twin Cans muscle — the
+Sotni — through the Canward Exchange for exactly the work the Rada
+doesn't want its own name on, the real historical Poland/Cossack
+relationship played straight. Only some Sotni ever get folded into
+the Exchange's own books with real pay and real recognition; a much
+larger number do the same work informally, for less, resentful. That
+gap, not any single incident, is the actual mechanism that preceded
+the real Cossack uprisings centuries ago — and it's deliberately
+unresolved here, simmering rather than historical. The clearest fuse:
+if Piast's own resettlement crisis ever needs the Sotni turned on
+their own Twin Cans neighbors rather than outsiders, registered and
+unregistered toughs would have to pick a side against each other for
+the first time.
+
 ### Psyche's live ASA asset among the holdouts
 
 Home file: `psyche.md`. A standing intelligence exposure, not a

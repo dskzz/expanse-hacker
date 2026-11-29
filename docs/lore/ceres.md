@@ -464,13 +464,24 @@ reluctance is exactly what later gives Piast a conveniently plausible
 genuinely multi-generational Ceres stock himself, low-g adapted like
 everyone else, not an outsider imposing Earth comfort on anyone —
 decrees spinning a single module up to the full 0.75g it was
-engineered for anyway, and his real motive is sharper and more
-cynical than simple discomfort: quiet, publicly-funded training wheels
-for his own body, beginning the re-adaptation toward higher gravity
-he'll need for the comfortable off-Belt retirement at Armstrong City
-he's already established as wanting. Using his own people's
-displacement to prepare his own eventual exit is the real story, not
-his own comfort in the present —
+engineered for anyway, and three different motives stack on top of
+each other rather than one clean lie covering one clean truth. **The
+institutional motive, genuinely real from Earth capital's own side:**
+moneyed interests — H&V plausibly chief among them, the same
+institution already holding his debt — actually do want housing
+stock built to a comfort standard real Earth labor will accept,
+consistent with Ceres's own MFN framework always favoring whoever
+already has capital (above); "attract further Earth investment" isn't
+pure spin, it's a genuine goal of the people who pushed for this,
+just not Piast's own. **Piast's personal motive, the real payoff:**
+quiet, publicly-funded training wheels for his own body, beginning the
+re-adaptation toward higher gravity he'll need for a comfortable
+off-Belt retirement on Venus — not a plan he came to alone, but the
+explicit other half of the same deal H&V already holds the stick end
+of: spin it up, get used to the gravity, and we'll see you
+comfortably retired on Venus once your term's up. Using his own
+people's displacement to pay for his own eventual exit is the real
+story, not his own comfort in the present —
 **"Piast's Ugly Spin,"** the decree's own lasting popular nickname,
 catching the double meaning (the literal rotation, and the obvious
 self-serving political spin in how he defends it, below) from the day
@@ -479,9 +490,11 @@ of one specific moment and just sticks. Reckless,
 not the physics-sound paired version: it breaks the counter-rotation
 balance and leaves a real, continuing unbalanced gyroscopic load on
 the surrounding rock, a latent structural vulnerability nobody's
-actually dealt with. Publicly framed as modernization and a signal to
-attract further Earth investment; actually, in real substance, new
-housing stock built for immigrants who haven't arrived yet rather
+actually dealt with. **The public motive, what he actually says out
+loud:** modernization, a signal to attract further Earth investment —
+true as far as it goes, from H&V's side, which is exactly what makes
+it such effective cover; in real substance for the people actually
+displaced, new housing stock built for immigrants who haven't arrived yet rather
 than the existing population whose labor and generations-long
 presence built Ceres into something worth investing in at all. His
 own real cynicism surfaces directly in how he defends it: at 0.75g,
@@ -550,6 +563,17 @@ pitch and much more consistent with "Ceres for Belters" always having
 been a concrete economic plan rather than a grievance. The chant
 captures the crowd; this is the plan only the people paying attention
 know she's actually pushing.
+
+**Where she'd actually site it, and why that's a free choice, not an
+engineering constraint.** Counter-rotation cancels *net* angular
+momentum across Ceres as a whole, not local stress at one specific
+module — the same bookkeeping logic as a see-saw balancing by mass
+times distance rather than needing both ends to touch. Her new module
+doesn't have to sit anywhere near Royal Warsaw to actually fix the
+imbalance, which means where it gets built is politics, not physics —
+and she'd obviously choose somewhere inside League territory, serving
+Belters who actually asked for it, rather than anywhere that requires
+Piast's own cooperation.
 
 **The real compromise, and the document that gets her hurt.** Oduya's
 actual negotiating position isn't to fight Piast's Ugly Spin at all —
@@ -813,9 +837,14 @@ invented, just the latest to be caught by:**
   the same leverage that's caught more than one Hetman before him. A
   compromising debt, or the live threat of calling it, is the actual
   grip.
-- **The carrot:** a comfortable retirement off-Belt once his term's
-  up — Armstrong City, most plausibly. A very human corruption: wanting
-  an escape into the very system he nominally represents against.
+- **The carrot:** a comfortable retirement on Venus once his term's
+  up — explicit, not implied, and owed to the same hand holding the
+  stick: spin the module up, let your own body re-adapt toward
+  something closer to Venus's own 0.904g, and H&V sees you
+  comfortably retired there once you're done being useful (above). A
+  very human corruption: wanting an escape into the very system he
+  nominally represents against, bought by the one institution with
+  the most reason to want that module spinning in the first place.
 
 **The Rada's own confirmation vote is held, and more or less
 fixed** — Palisade Security, already Ceres's contracted police, is
@@ -824,15 +853,80 @@ plausibly has been for longer than Piast's own tenure. Same company,
 same contract family, quietly deciding how clean the count actually
 is, term after term, Hetman after Hetman.
 
+## The Sotni: Twin Cans muscle, on the books and off
+
+**The real historical parallel, not a decorative one: Poland and the
+Cossacks.** "Hetman" is already the real Cossack title; "Piast" is
+already the real Polish dynastic name. Royal Warsaw and the Twin Cans
+reproduce that actual relationship rather than just sharing a vague
+Slavic label — Polish nobility patronizing, relying on, and quietly
+looking down on the Cossacks who did their rough work. Royal Warsaw's
+own residents think of themselves as **Proper Slavs**; the Twin Cans
+are the Cossacks they employ and condescend to in the same breath.
+
+**The Sotni** (singular Sotnia, a real Cossack term for a
+company-sized unit, literally "a hundred") are the Twin Cans' own real
+function: Royal Warsaw's hired muscle, used for exactly the work a
+respectable Rada/Hetman office doesn't want its own name on —
+poll-watching intimidation, breaking up League-sympathizing
+gatherings, the occasional light raid or petty theft bleeding into
+League territory through the Margins' own unofficial bores (above).
+Tougher and rougher than anywhere else in New Ceres, by the same
+logic that lets Downtown's own vice economy flourish there — a hard
+environment breeds hard people, and Royal Warsaw has always known
+exactly who to call.
+
+**The Canward Exchange** handles the actual business of it — a Twin
+Cans-rooted personnel broker, not an Earth import, giving the Twin
+Cans real economic agency in their own exploitation rather than pure
+victimhood. It recruits, organizes, and pays Sotni units; **Palisade
+Security** (below) is the respectable face that actually signs the
+contracts nobody wants "the Canward Exchange" attached to — a real,
+two-tier labor-laundering structure, local supplier feeding a clean
+prime contractor, the same shape plenty of real disreputable-labor
+markets actually run on. Worth being precise about the power balance,
+though: Palisade keeps its own separate recruitment contacts and
+methods too, independent of the Exchange, so the Twin Cans never
+actually hold a monopoly on their own labor's supply — real leverage
+the Exchange would otherwise have, quietly undercut by the one client
+big enough to not need it exclusively.
+
+**Registered versus unregistered — the real historical pressure, not
+yet blown.** Only some Twin Cans toughs ever get folded into the
+Canward Exchange's own books: real pay, real (if condescending)
+recognition from Royal Warsaw. A much larger number do the same
+dangerous work informally, off the books, for less — the actual
+mechanism behind the real Cossack uprisings centuries later wasn't one
+single atrocity, it was decades of exactly this gap. Nothing has
+blown yet on Ceres. It's simmering, not historical, deliberately: if
+Piast's own resettlement crisis ever needed the Sotni to turn on
+their own Twin Cans neighbors rather than outsiders, that's the first
+moment registered and unregistered toughs would have to pick a side
+against each other, not just against the League.
+
+**Belt-wide, not just a Ceres story.** The Canward Exchange, through
+Palisade, loans Sotni units off-world — to private clients, to other
+Belt political actors, and, with a real and pointed irony, to **OSL**
+itself. OSL's own Circuit (`belt-political-structure.md`) keeps its
+real governing body permanently away from Ceres as a point of
+principle, a standing rebuke of exactly the kind of captured
+government the Rada/Hetman office represents. That principled
+distance has never stopped OSL from quietly hiring the muscle the
+same captured system produces when it needs something done off the
+books, far from home — public distancing and private reliance,
+running on the same mechanism this corpus has already used for
+Earth's own capital.
+
 ## Policing: privatized, not a real government force
 
 **Palisade Security** (Earth-based, corporate-facing, already
 established in `corporations.md`) holds Ceres's actual policing
 contract — keeps the profitable, visible core (government, docks,
-public-net) orderly. **Redline Contractors** (Belt-based, mercenary/
-paramilitary) fills the gap in the outer-ring industrial zone, where a
-"legitimate" contractor doesn't bother going and somebody's going to
-run security whether it's sanctioned or not.
+public-net) orderly, and brokers the Sotni (above) on the side.
+**Redline Contractors** (Belt-based, mercenary/paramilitary) fills
+the gap in the outer-ring industrial zone, where a "legitimate"
+contractor doesn't bother going and somebody's going to run security
+whether it's sanctioned or not.
 
 ## The Magnates
 

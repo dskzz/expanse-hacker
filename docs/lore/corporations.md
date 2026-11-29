@@ -636,8 +636,9 @@ a scenario needs one.
 | Solvane Systems | Business/enterprise computing | Earth | — |
 | Keystone Embedded Systems | Industrial/embedded computing | Mars | Ship/station control systems specifically |
 | Nexora Analytics | Data & analytics | Earth | Aggregates exactly what RFC-2308 minimization exists to prevent, individually compliant at every step — the violation is the business model |
-| Palisade Security | Private security contracting | Earth | Corporate-facing, legitimate |
+| Palisade Security | Private security contracting | Earth | Corporate-facing, legitimate on paper — real Wackenhut-shaped duality, brokering Ceres's own Sotni muscle (`ceres.md`) on the side, including loan-outs to OSL itself |
 | Redline Contractors | Mercenary/paramilitary contracting | Belt | Works for whoever's paying this week |
+| The Canward Exchange | Personnel brokering (muscle-for-hire) | Belt (Ceres, Old Ceres specifically) | Twin Cans-rooted, not an Earth import — recruits, organizes, and pays the Sotni (`ceres.md`); Palisade signs the actual contracts and keeps its own parallel recruitment channels too, so the Exchange never holds real monopoly leverage over its own labor |
 | Haven Corrections Group | Private prison/detention infrastructure | Earth–Mars joint venture | "Haven" genuinely means refuge/safe harbor — same ironic-etymology trick as the Sol Industrial Trust's own name, hung on a detention company instead of a cartel. Plausibly the actual holding/processing infrastructure for the Frontier Opportunity Program's quietly-dumped debtors and dissidents (`os-lineages.md`), not a disconnected sector |
 | Commonware Goods | Consumer staples/mass manufacture | Earth | The low-margin, high-volume layer every real economy has and this one was missing |
 | Omnibus Trading Co. | Retail/distribution | Earth–Belt joint venture | — |

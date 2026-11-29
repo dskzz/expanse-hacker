@@ -51,18 +51,26 @@ just call it **the Circuit** — plain, functional naming, same register
 as everything else OSL does.
 
 **Why not just settle at Ceres, given it's the Belt's biggest hub:**
-because Ceres's own local government is compromised — Hetman Piast,
-"owned lock, stock, and barrel by Earth" (`ceres.md`), personally
-leveraged by Hauptmann & Voskuijlen. OSL physically refusing to
+because Ceres's own local government is compromised — and generations
+old at it. The Rada/Hetman office's capture by Hauptmann &
+Voskuijlen's debt leverage and Palisade's own election-security
+contract predates any single Hetman, Piast included (`ceres.md`) —
+meaning the Circuit isn't a reaction to him personally, and isn't a
+later falling-out either. By the time OSL existed as a distinct
+organization with its own seat to choose, Ceres's reputation was
+already old news; building the Circuit in from OSL's own founding,
+rather than discovering the problem after actually trying to settle
+there, is the more consistent read. OSL physically refusing to
 headquarter itself there, while still using Ceres as its nominal
 address for Earth's own diplomatic convenience, is a continuous, quiet
-rebuke of Piast's claimed centrality — not a neutral administrative
-choice. It's the same rotating-seat logic already used twice elsewhere
-in this corpus (the Three Seas bloc's rotating host presidency, Patria
-Grande's rotating pro-tempore presidency, `earth-blocs.md`), just
-applied to physical location instead of only to who holds the chair —
-a real, recognized way smaller or more fractious bodies keep any one
-member's own turf from becoming the de facto center of gravity.
+rebuke of the Rada's own claimed centrality — not a neutral
+administrative choice. It's the same rotating-seat logic already used
+twice elsewhere in this corpus (the Three Seas bloc's rotating host
+presidency, Patria Grande's rotating pro-tempore presidency,
+`earth-blocs.md`), just applied to physical location instead of only
+to who holds the chair — a real, recognized way smaller or more
+fractious bodies keep any one member's own turf from becoming the de
+facto center of gravity.
 
 **Regular stops worth naming, without pinning the whole itinerary:**
 Vesta, deliberately and repeatedly, despite — or because of — being

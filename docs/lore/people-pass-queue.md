@@ -49,7 +49,11 @@ here).
   Ife's is plausibly Oduya herself, not confirmed outright); and any
   prior Hetman worth naming — a disgraced one, or a reformer who tried
   and failed against the same H&V/Palisade capture Piast inherited —
-  none confirmed yet.
+  none confirmed yet; whoever actually runs the Canward Exchange, a
+  natural Twin Cans power-broker role distinct from Downtown's own
+  vice-trade fixer above; and a registered Sotni leader versus an
+  unregistered one, two natural, opposed figures for whenever that
+  simmering split (`flashpoints.md`) actually needs faces.
 - **Davida** (`asteroid-bases.md`) — no named figures or tenants at
   all beyond the shipbuilding-supply-chain companies already anchored
   there.

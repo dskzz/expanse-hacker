@@ -113,10 +113,13 @@ any existing or future name that turns out just as hard to place.
   Anti-Solar Accord they both claim to descend from. Now also: OSL's
   own seat, nominal at Ceres but actually a monthly rotating circuit
   among notable rocks (sometimes Jupiter) — a quiet, continuous
-  rebuke of Hetman Piast's own claimed centrality, and the same
+  rebuke of the Rada's own claimed centrality, and the same
   rotating-seat logic already used for the Three Seas bloc and Patria
   Grande, applied to physical location instead of just who holds the
-  chair. Also now: a third axis beyond OSL/ASA, "unclaimed" — real
+  chair. Corrected: the Circuit isn't a reaction to Piast
+  personally — the Rada/Hetman office's capture by H&V and Palisade
+  predates him by generations (`ceres.md`), so it was plausibly baked
+  into the Circuit from OSL's own founding, not a later falling-out. Also now: a third axis beyond OSL/ASA, "unclaimed" — real
   salvage-law vocabulary borrowed for political standing, not a
   standing organization (that would defeat the point), with Davida
   as the clean unclaimed-by-neglect example; VPH (Vesta/Pallas/
@@ -252,7 +255,23 @@ any existing or future name that turns out just as hard to place.
   Golden Ife's own Warden, and plausibly the League's own founder.
   Still no formal political parties (consistent with OSL/ASA's own
   faction-coded politics) and no local judiciary yet beyond the
-  Belt-wide admiralty court.
+  Belt-wide admiralty court. Piast's own planned off-Belt retirement
+  is now Venus, not Armstrong City (Luna's own real gravity made the
+  original choice backwards), and it's an explicit quid-pro-quo from
+  H&V, not a plan he reached on his own — spin the module, retrain
+  your body, retire comfortably once you're useful. The Twin Cans get
+  a real historical engine underneath their own toughness: **the
+  Sotni** (a real Cossack company-sized unit), Royal Warsaw's own
+  hired muscle for exactly the work the Rada doesn't want its name
+  on, run through **the Canward Exchange** (Twin Cans-rooted, not an
+  Earth import) with Palisade as the respectable face that signs the
+  actual contracts — including loan-outs to OSL itself, a real
+  irony given OSL's own principled distance from Ceres. Royal
+  Warsaw's own residents see themselves as "Proper Slavs," the real
+  Poland/Cossack relationship played straight rather than left
+  implicit in the Hetman/Piast naming. A registered-versus-
+  unregistered Sotni split is the live, simmering pressure underneath
+  all of it — deliberately not yet blown.
 - **`thisbe-station.md`** — the founding-trauma site: the real
   asteroid, the workers' cooperative, the space-Cuba diplomatic
   stalemate, and the live, unresolved helium-3 crisis. Now also: the
