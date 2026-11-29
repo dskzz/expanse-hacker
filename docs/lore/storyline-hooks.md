@@ -39,6 +39,19 @@ finished prose.
   target on the moon, its whole neutrality resting on a settlement
   that's never actually been tested since. (`ganymede-condominium.md`,
   `flashpoints.md`)
+- **The blight nobody wants explained.** A crop disease sweeps
+  several domes, real economic catastrophe given how much everything
+  else here runs on dome space — and the actual cause is deliberately
+  left open between two live possibilities: an experimental research-
+  dome strain that escaped containment, or deliberate sabotage, one
+  ag giant quietly infecting a rival's domes to force a "natural"
+  license lapse and absorb the space. Whoever's actually responsible
+  (and plausibly the TGC or the Vault Master's own office alongside
+  them, to avoid a real confidence crisis) has real reason to let it
+  get filed as ordinary bad luck. A hacker could get hired by an
+  affected smallholder or a suspicious rival to prove which it really
+  was — or hired by whoever's actually responsible to make sure
+  nobody ever does. (`ganymede-condominium.md`)
 - **Who's really funding the naysayers.** Expose House Dalreoch's own
   role funding the Saturnite influence campaign against the native-
   water drilling project — or get hired to help keep that funding
