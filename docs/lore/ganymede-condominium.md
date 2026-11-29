@@ -502,19 +502,31 @@ Vault Master grooms a small pool of trained successors, not one
 designated heir — enough that the depositor companies' own unanimous
 consent stays a genuine choice among qualified people rather than a
 rubber stamp, but narrow enough that an outside candidate is rarely
-practical. **Early on, before Riverstone or Fazenda Cerrado's own
-lines ever entered the vault, succession ran in practice through the
-first Vault Master's own family** — not a formal rule, just the
-natural shape of a small operation where the founder's own household
-was who had the access and the exposure. As the vault grew into
-several rival corporations' real proprietary stake, an unbroken
-family dynasty sitting on that much cross-company sensitive
-information became a real political problem in its own right — the
-same unanimous-consent requirement that protects a sitting Vault
-Master today is also what forced that early, informal hereditary
-pattern to formalize into today's broader, trained-but-not-
-related heir-apparent pool, rather than that evolution needing to be
-arbitrary.
+practical. **Early on, before Riverstone's own lines ever entered the vault,
+succession ran in practice through the first Vault Master's own
+family** — not a formal rule, just the natural shape of a small
+operation where the founder's own household was who had the access
+and the exposure.
+
+**The unanimous-consent system now governing it wasn't designed in
+advance — it's the scar tissue from one real succession crisis.** A
+sitting Vault Master, a generation or two into the hereditary
+pattern, simply had no heir: no children, or none suited to or
+willing to take the job on. Ordinarily the old family's own network
+might have quietly papered over a gap like that. But the timing
+landed on top of Riverstone's own arrival — a genuine rival needing
+its first seed lines recognized in the vault at all, with real
+incentive to contest a succession that had suddenly come open rather
+than simply accept whatever arrangement Greenhollow's own
+long-standing relationships produced. Greenhollow pushed for
+continuity; Riverstone pushed for a real say. What ended that fight —
+unanimous consent among the depositors, going forward, rather than
+one company's own informal privilege — is the exact system still
+running today, kept not because anyone designed it well but because
+it worked once and nobody's wanted to reopen that particular fight
+since. Fazenda Cerrado's own later entry into the vault simply
+inherited a process that already existed rather than negotiating a
+second one.
 
 **And the office is genuinely public-facing, not a backroom
 bureaucrat's.** Every new dome needs a seed loan to actually open, so
