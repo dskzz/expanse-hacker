@@ -51,9 +51,14 @@ here).
   and failed against the same H&V/Palisade capture Piast inherited —
   none confirmed yet; whoever actually runs the Canward Exchange, a
   natural Twin Cans power-broker role distinct from Downtown's own
-  vice-trade fixer above; and a registered Sotni leader versus an
+  vice-trade fixer above; a registered Sotni leader versus an
   unregistered one, two natural, opposed figures for whenever that
-  simmering split (`flashpoints.md`) actually needs faces.
+  simmering split (`flashpoints.md`) actually needs faces; and, from
+  the real justice spectrum now built out across the city-states,
+  Ife's own constabulary chief and whoever presides over its court,
+  a Rada Clemency Board member beyond Piast himself, and whichever
+  corporate executive currently holds the Reach's own Warden seat by
+  rotation.
 - **Davida** (`asteroid-bases.md`) — no named figures or tenants at
   all beyond the shipbuilding-supply-chain companies already anchored
   there.

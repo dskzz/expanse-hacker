@@ -955,6 +955,77 @@ the gap in the outer-ring industrial zone, where a "legitimate"
 contractor doesn't bother going and somebody's going to run security
 whether it's sanctioned or not.
 
+## Justice, city-state by city-state: a real spectrum, not five copies
+
+**No trial exists almost anywhere on Ceres — detention is the
+verdict, by default.** Palisade and Redline detain; nothing
+resembling a court reconvenes to clear anyone. But a single,
+Ceres-wide answer to that never survives the city-state correction
+any better than a single, Ceres-wide Rada did — and the honest
+version isn't five city-states independently inventing the same
+clemency board with different furniture, it's five genuinely
+different responses to the same underlying absence, the real Greek
+poleis never having shared one court between Athens and Sparta
+either.
+
+**The Rada** (Twin Cans and Royal Warsaw) keeps the actual Clemency
+Board, the one case it genuinely earns: "guilty until pardoned" is
+literal, the only remedy is a petition, and the board is chaired and
+anchored by Hetman Sulayman Piast — real medieval Polish kings held
+exactly this power personally, so the irony lands precisely where the
+surname already put it. Rada members sit alongside him, with a **UN
+Ceres Mission observer seat**, consistent with the Mission's own
+paper-sovereignty claim running specifically across Rada territory.
+Civil disputes stay in-house too: the Registrar's own records settle
+simple property and license disputes, with the Rada itself as the
+body for anything bigger — the same escalation logic already
+governing Ganymede.
+
+**Ife**, given its own real civic and democratic culture, pushed
+further than clemency — the one city-state on Ceres with something
+genuinely close to **a real court**: actual fact-finding, not mercy
+granted from above, handling civil matters the same way most real
+courts do both. A court with no say over how people get arrested in
+the first place is theater, so Ife backs it with its own small,
+locally-accountable constabulary, answerable to its own Warden and
+now its own court, rather than leaning on Palisade the way everyone
+else does. A real, earned distinction — the one place on Ceres where
+getting detained doesn't automatically mean you're already guilty —
+and a concrete thing "Ceres for Belters" can point to beyond trade
+policy.
+
+**Dwarka**, smaller and consensus-driven, never formalized anything
+separate at all — the same small Consular Council handles both
+clemency pleas and civil disputes through informal elder and
+community mediation, one deliberative process rather than two.
+
+**The Reach** doesn't bother with clemency as a concept — a
+corporate Warden runs it as a **buy-your-way-out settlement system**,
+transactional rather than merciful, treating detention as a liability
+to be paid off. Civil disputes run the same way: binding private
+arbitration clauses, a condition of residency or doing business
+there at all, the same company-town logic real Earth corporations
+already use. Worth keeping sharp as its own dark irony: whichever
+executive holds the Warden's seat by rotation holds literal personal
+pardon power, "formal legitimacy versus real power" landing
+somewhere new rather than repeating Piast's own version of it.
+
+**The outer-ring industrial zone and Downtown have nothing formal at
+all** — pure leverage, money, and muscle, plausibly Sotni-adjacent
+enforcers doing informal debt collection in Downtown specifically,
+the rawest version of "guilty until pardoned" with no "until."
+
+**Anything that crosses a city-state boundary — a Dwarka resident
+against a Reach-based company, a Rada merchant against a Symmachy
+business — goes to Threshold Arbitration**, already established,
+already neutral, already built for exactly this; no new institution
+needed for the one case that actually calls for a shared one. And
+none of the Symmachy's own three cans accept a UN observer seat on
+whatever justice mechanism they've built — the same wariness of
+outside capture that's the entire reason the Symmachy exists,
+applied to the one kind of institution most likely to invite that
+influence creep back in through the side door.
+
 ## The Magnates
 
 Not one isolated puppet at the top — a whole class underneath him.
@@ -1101,10 +1172,12 @@ character.
   or splinter under the pressure (Meridian Reach's own real Earth
   capital stake, above, is the most plausible crack), is deliberately
   left open — the Symmachy is young and this is its first real test.
-- No local judiciary exists yet — only the Belt-wide International
-  Court's admiralty jurisdiction (`space-law-compacts.md`) for salvage
-  disputes. Whether Ceres ever needs its own courts for ordinary civil
-  and criminal matters is left open.
+- Resolved as a real spectrum rather than left open: Ife's own court,
+  the Rada's Clemency Board, Dwarka's informal mediation, the Reach's
+  settlement system, and nothing at all in the outer ring and
+  Downtown (above) — no figures named for any of them yet, including
+  Ife's own constabulary chief and whoever actually sits as its
+  court's presiding figure, both added to `people-pass-queue.md`.
 - No named figures anywhere in the new spin-habitat material: the
   Cole Standard's own architect (plausibly deceased by now, eighty-
   plus years being a long gap for an ordinary lifespan, due a

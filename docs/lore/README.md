@@ -264,9 +264,17 @@ any existing or future name that turns out just as hard to place.
   from: plausibly Golden Ife's own Warden, and plausibly the
   Symmachy's own founder.
   Still no formal political parties (consistent with OSL/ASA's own
-  faction-coded politics) and no local judiciary yet beyond the
-  Belt-wide admiralty court. Piast's own planned off-Belt retirement
-  is now Venus, not Armstrong City (Luna's own real gravity made the
+  faction-coded politics). Justice now has a real answer too, and
+  it's a genuine spectrum rather than one institution: the Rada's own
+  Clemency Board (Piast-chaired, "guilty until pardoned" literal);
+  **Ife's own real court and local constabulary**, the one city-state
+  with actual due process rather than mercy from above; Dwarka's
+  informal elder mediation; the Reach's buy-your-way-out corporate
+  settlement system; nothing at all in the outer ring and Downtown;
+  and Threshold Arbitration, already established, handling anything
+  that actually crosses a city-state boundary. Piast's own planned
+  off-Belt retirement is now Venus, not Armstrong City (Luna's own
+  real gravity made the
   original choice backwards), and it's an explicit quid-pro-quo from
   H&V, not a plan he reached on his own — spin the module, retrain
   your body, retire comfortably once you're useful. The Twin Cans get
