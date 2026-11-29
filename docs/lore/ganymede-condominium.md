@@ -469,6 +469,62 @@ missed kickback, or a push to treat the heirloom public-domain stock
 as just more proprietary inventory — not background institutional
 color.
 
+**Appointment runs through unanimous consent, not a vote, and the
+difficulty of it is the actual protection.** The TGC's own Allocation
+office nominates; Greenhollow, Riverstone, and Fazenda Cerrado all
+have to actually agree — genuine unanimous sign-off between mutual
+competitors, not a majority. That's hard to get on purpose: once
+three rivals have managed to agree on one person, none of them wants
+to reopen the fight lightly, so the Vault Master's real independence
+comes from how miserable replacing them would be, not from any
+formal immunity. Salary and operating budget come from a pooled fund
+every depositor (plus the TGC) contributes to, so no single company
+holds direct financial leverage, and each company holds its own
+audit right — verifying its own stock's security without ever
+seeing a rival's.
+
+**A fifteen-year term, renewable through the same unanimous gauntlet
+— long enough that succession is rare, which is exactly what makes
+it enormous when it happens.** A sitting Vault Master has real,
+ongoing incentive to stay scrupulously neutral the whole way through,
+since their own renewal depends on it; an actual end-of-term, or
+worse, a death in office, is the single biggest political event the
+moon produces, three ag giants all maneuvering hard over the
+successor.
+
+**Except there's rarely a real contest, because the job can't be
+taken up cold — and that's the quiet source of the Vault Master's
+own real power.** Tracking multiple rivals' proprietary lines
+alongside public-domain heirloom stock and live experimental
+varieties, under real security and audit obligations, isn't
+something a newcomer can simply learn on day one. Every sitting
+Vault Master grooms a small pool of trained successors, not one
+designated heir — enough that the depositor companies' own unanimous
+consent stays a genuine choice among qualified people rather than a
+rubber stamp, but narrow enough that an outside candidate is rarely
+practical. **Early on, before Riverstone or Fazenda Cerrado's own
+lines ever entered the vault, succession ran in practice through the
+first Vault Master's own family** — not a formal rule, just the
+natural shape of a small operation where the founder's own household
+was who had the access and the exposure. As the vault grew into
+several rival corporations' real proprietary stake, an unbroken
+family dynasty sitting on that much cross-company sensitive
+information became a real political problem in its own right — the
+same unanimous-consent requirement that protects a sitting Vault
+Master today is also what forced that early, informal hereditary
+pattern to formalize into today's broader, trained-but-not-
+related heir-apparent pool, rather than that evolution needing to be
+arbitrary.
+
+**And the office is genuinely public-facing, not a backroom
+bureaucrat's.** Every new dome needs a seed loan to actually open, so
+the Vault Master's presence at a groundbreaking or ribbon-cutting
+isn't ceremonial politeness — it's the literal person whose approval
+made the thing possible. Corporations and research domes alike have
+real reason to want them seen there: Ganymede's one genuine
+dignitary, operating in plain public view inside an otherwise
+deliberately unromantic bureaucracy.
+
 **New domes get seed stock as a standing rule, not an ad hoc
 negotiation:** an initial loan from the vault at founding, licensed
 through whichever company's line the dome is growing (or drawn from
@@ -709,8 +765,10 @@ setting already runs on everywhere else.
   sharecropper-cooperative organizers, Fazenda Cerrado's and Sari
   Harvest's and Khadi Works's and Doufang's own founders, and —
   plausibly the single highest-value unnamed role on the whole
-  moon — **the Vault Master** themselves, plus whoever actually
-  staffs them, all natural future roles, added to
+  moon — **the Vault Master** themselves, their own current heir-
+  apparent pool, and the founding family behind the vault's early,
+  informal hereditary period, plus whoever actually staffs the
+  office today, all natural future roles, added to
   `people-pass-queue.md`.
 - Whether the old-core/new-edge status friction between the oldest
   rings and the newest outer ones ever sharpens into something more

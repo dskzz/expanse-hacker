@@ -108,7 +108,10 @@ here).
   role on the whole moon (neutral custodian of Greenhollow's,
   Riverstone's, and Fazenda Cerrado's competing proprietary seed
   lines, plus the public-domain heirloom stock and unlicensed
-  experimental varieties), and their own staff; any specific dome's
+  experimental varieties), their own current heir-apparent pool, the
+  founding family behind the vault's early, informal hereditary
+  period before other ag giants' lines entered it, and their own
+  staff; any specific dome's
   Admin or Registrar; a Board of Trustees member; the Patchwork's own
   sharecropper-cooperative organizers; and the founders of Fazenda
   Cerrado, Sari Harvest, Khadi Works, and Doufang.
