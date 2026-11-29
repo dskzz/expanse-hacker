@@ -152,8 +152,8 @@ stick, confirmed by a Rada whose own capture by H&V and Palisade
 plausibly predates him by multiple terms — but that Rada only governs
 Old Ceres and Royal Warsaw, the one New Ceres can that threw in with
 it. The other three cans (Golden Ife, Vista Crown, Meridian Reach)
-never accepted Rada authority and formed their own defensive League
-instead. Imara Oduya's standing opposition now has a real office
+never accepted Rada authority and formed their own defensive
+Symmachy instead. Imara Oduya's standing opposition now has a real office
 behind it — plausibly Golden Ife's own elected Warden — making this
 the Belt's most visible political rivalry and a live city-state
 conflict at the same time. Beating Piast doesn't fix the Rada's own
@@ -192,9 +192,9 @@ and rebuilding the premium tier's own ceilings, an unrealistic
 retrofit. The resettlement plan for who Piast's own decree displaces
 is the real escalation: Royal Warsaw's own land-rush-driven density
 leaves it the least slack in New Ceres, so the plan points straight at
-the League's own territory — moving a Rada-bloc population into three
-sovereign cans that never accepted Piast's authority in the first
-place, which the League frames, accurately, as an attempt to
+the Symmachy's own territory — moving a Rada-bloc population into
+three sovereign cans that never accepted Piast's authority in the
+first place, which the Symmachy frames, accurately, as an attempt to
 **slavify their populations** rather than a logistics footnote.
 Oduya's real platform underneath the chant is smarter: let Piast keep
 his Ugly Spin, and build a brand-new, purpose-built 0.3g module as its

@@ -186,35 +186,62 @@ there isn't one — it's active, routine policing to keep Downtown's own
 trade from setting up shop uptown, a zoning preference enforced at the
 end of a contract rather than a statute.
 
-**Each New Can gets a proper name, and the names tell you
-something.** Cole Standard financing came overwhelmingly from Earth
-capital (above), and Earth capital markets real estate the same way
-it always has — a cheap unit sells better with a name like *Vista
+**Each New Can gets an official name, and a lived one — the same
+split as the Twin Cans' own *Spindle One/Two* versus everyone's real
+word for them.** Cole Standard financing came overwhelmingly from
+Earth capital (above), and Earth capital markets real estate the same
+way it always has — a cheap unit sells better with a name like *Vista
 Crown* or *Meridian Reach* stamped over the dock than a bare module
-number ever could. **Royal Warsaw** is Piast's own — the name on the
-ballot long before the spin-up ever made it infamous, not chosen to
-match the later politics, and not every resident there is thrilled
-about the Rada or the mansion either; a can can share a Hetman's own
-politics without its whole population actually agreeing with him. **Golden Ife**, named for the historic
-Yoruba city rather than any living figure (a deliberate choice, the
-same instinct that keeps the Magnate roster split on individual
-character rather than heritage, below — a can named after a modern
-politician ages badly the moment that politician does something
-embarrassing; a city that's stood for a thousand years doesn't),
-carries New Ceres's own strongest West African-coded neighborhood
-identity — though not a monolithic one; Golden Ife holds real internal
-disagreement over Oduya's own politics same as anywhere else, not a
-unanimous voting bloc dressed up as a neighborhood. **Vista Crown**
-carries a real South Asian-coded identity of its own — a deliberate
-choice, consistent with that thread's own established character as "a
-strong third thread, Belt-wide rather than anchored to one station"
-(`demographics.md`), meaning it's meant to show up in places exactly
-like this rather than staying confined to wherever it was first
-named. **Meridian Reach** rounds out the four with no dominant
-heritage at all, just Earth-financed real-estate branding doing
-exactly what it always does — every real multicultural hub needs at
-least one neighborhood that's genuinely unmarked, not every can
-reads as somebody's.
+number ever could. That's the paperwork name, the one nobody actually
+says once a can has real residents and a real political identity.
+
+**Royal Warsaw** is Piast's own — the name on the ballot long before
+the spin-up ever made it infamous, not chosen to match the later
+politics, and the one can whose official and lived name are the same
+thing, since it's also the Rada's own territory and the mansion's
+address. Not every resident there is thrilled about either; a can can
+share a Hetman's own politics without its whole population actually
+agreeing with him.
+
+**Golden Ife**, named for the historic Yoruba city rather than any
+living figure (a deliberate choice, the same instinct that keeps the
+Magnate roster split on individual character rather than heritage,
+below — a can named after a modern politician ages badly the moment
+that politician does something embarrassing; a city that's stood for
+a thousand years doesn't), carries New Ceres's own strongest West
+African-coded neighborhood identity — though not a monolithic one;
+Golden Ife holds real internal disagreement over Oduya's own
+politics same as anywhere else, not a unanimous voting bloc dressed
+up as a neighborhood. Residents just say **Ife**. The most politically
+alive of the Symmachy's three cans — real public organizing space,
+markets, genuine civic life — the natural place the Symmachy actually
+got pulled together, and Oduya's own likely home base as its elected
+Warden.
+
+**Vista Crown** carries a real South Asian-coded identity of its
+own — a deliberate choice, consistent with that thread's own
+established character as "a strong third thread, Belt-wide rather
+than anchored to one station" (`demographics.md`), meaning it's meant
+to show up in places exactly like this rather than staying confined
+to wherever it was first settled. Residents call it **Dwarka**, the
+real legendary lost city associated with Krishna (also a genuine
+archaeological site) — the same "ancient, not political" naming logic
+Golden Ife already uses. Its small Consular Council (five to seven
+Warden-seat members voting amongst themselves, above) fits its own
+quieter, more consensus-driven, market-and-trade-guild culture —
+the Symmachy's deliberative member, not its loudest one.
+
+**Meridian Reach** rounds out the four with no dominant heritage at
+all, just Earth-financed real-estate branding doing exactly what it
+always does — every real multicultural hub needs at least one
+neighborhood that's genuinely unmarked, not every can reads as
+somebody's. It still earns an organic, lived-in shortening rather
+than keeping the full developer name forever: locals just call it
+**the Reach**. Its rotating-corporate-executive-chair Warden (above)
+gives it a real "company town" texture distinct from Ife's and
+Dwarka's own — genuine Earth capital presence inside Symmachy
+territory, and already flagged as the Symmachy's own most plausible
+crack if Piast's resettlement crisis ever actually tests it.
 
 **The Margins.** The formal name and the street name turn out to be
 the same word: the ~700m–1km of deliberately conservative, unexcavated
@@ -519,11 +546,11 @@ cross-border one.** Royal Warsaw's own land-rush-driven density
 Golden Ife, Vista Crown, and Meridian Reach — settled more slowly,
 with real underused capacity left over from the same population
 shortfall — have the most. Piast's own resettlement plan for the
-people his decree displaces points squarely at the League's own
+people his decree displaces points squarely at the Symmachy's own
 territory, not his own Rada's, and that's the real escalation: he's
 proposing to move Royal Warsaw's own population into three sovereign
 city-states that never accepted his authority in the first place. The
-League's own framing lands hard precisely because it isn't paranoid —
+Symmachy's own framing lands hard precisely because it isn't paranoid —
 moving a Rada-bloc population into Golden Ife, Vista Crown, or
 Meridian Reach without that can's own consent reads, accurately, as
 an attempt to **slavify their populations**, diluting each can's own
@@ -571,7 +598,7 @@ module — the same bookkeeping logic as a see-saw balancing by mass
 times distance rather than needing both ends to touch. Her new module
 doesn't have to sit anywhere near Royal Warsaw to actually fix the
 imbalance, which means where it gets built is politics, not physics —
-and she'd obviously choose somewhere inside League territory, serving
+and she'd obviously choose somewhere inside Symmachy territory, serving
 Belters who actually asked for it, rather than anywhere that requires
 Piast's own cooperation.
 
@@ -768,7 +795,7 @@ Warsaw's own wealth and population joining it changed that, and the
 combined Rada/Royal Warsaw bloc tried asserting dominance over the
 whole stack a second time — which is what actually forced Golden Ife,
 Vista Crown, and Meridian Reach to stop being three separate, pickable-
-off vetoes and organize **the League**: their own Wardens formally
+off vetoes and organize **the Symmachy**: their own Wardens formally
 banding together, still claiming no authority beyond their own three
 cans, but presenting one unified front instead of three isolated ones.
 A real defensive symmachy, the same shape as the smaller Greek
@@ -868,9 +895,9 @@ are the Cossacks they employ and condescend to in the same breath.
 company-sized unit, literally "a hundred") are the Twin Cans' own real
 function: Royal Warsaw's hired muscle, used for exactly the work a
 respectable Rada/Hetman office doesn't want its own name on —
-poll-watching intimidation, breaking up League-sympathizing
+poll-watching intimidation, breaking up Symmachy-sympathizing
 gatherings, the occasional light raid or petty theft bleeding into
-League territory through the Margins' own unofficial bores (above).
+Symmachy territory through the Margins' own unofficial bores (above).
 Tougher and rougher than anywhere else in New Ceres, by the same
 logic that lets Downtown's own vice economy flourish there — a hard
 environment breeds hard people, and Royal Warsaw has always known
@@ -902,7 +929,7 @@ blown yet on Ceres. It's simmering, not historical, deliberately: if
 Piast's own resettlement crisis ever needed the Sotni to turn on
 their own Twin Cans neighbors rather than outsiders, that's the first
 moment registered and unregistered toughs would have to pick a side
-against each other, not just against the League.
+against each other, not just against the Symmachy.
 
 **Belt-wide, not just a Ceres story.** The Canward Exchange, through
 Palisade, loans Sotni units off-world — to private clients, to other
@@ -949,15 +976,15 @@ hardest in Royal Warsaw** — New Ceres's own inboard can, easiest to
 reach and develop first, exactly the same proximity that later pulled
 it toward the Rada (above) — leaving Royal Warsaw both the most
 corporately captured can and the most densely built-out one, a real
-population gradient against the League's own three cans, which
+population gradient against the Symmachy's own three cans, which
 developed more slowly and more locally under their own Wardens.
 That's not an absolute line, though — Earth capital wants a foothold
 everywhere, just negotiated can-by-can rather than seized in one
 chaotic rush, so Magnate presence shades off gradually rather than
 stopping dead at Royal Warsaw's own border. **Meridian Reach**,
-already the League's own most generically corporate-coded can
+already the Symmachy's own most generically corporate-coded can
 (above), is the natural exception that proves it — real Earth capital
-presence even inside League territory, just arrived through an
+presence even inside Symmachy territory, just arrived through an
 orderly deal instead of a land grab.
 
 Deliberately mixed, and worth stating why: Piast (Slavic) being
@@ -1005,7 +1032,7 @@ new leader.
 
 **And now she has a real office to run it from, not just standing.**
 Oduya is plausibly **Golden Ife's own elected Warden** — the natural
-candidate to have pulled the League together in the first place, once
+candidate to have pulled the Symmachy together in the first place, once
 the Rada/Royal Warsaw bloc's second push at dominance forced Golden
 Ife, Vista Crown, and Meridian Reach to organize. "Ceres for Belters"
 stops being a platform with no institution behind it and becomes
@@ -1057,23 +1084,23 @@ character.
   tried and failed) is left open.
 - Golden Ife, Vista Crown, and Meridian Reach's own Wardens are
   unnamed beyond Oduya's own plausible hold on Golden Ife's — whether
-  she holds it outright, or the League's real founder is someone else
+  she holds it outright, or the Symmachy's real founder is someone else
   entirely with Oduya as its public face, isn't decided.
 - Whether "Ceres for Belters" ever becomes a fight to reform the Rada
   and the election-security contract themselves, rather than just a
   fight over who currently holds the Hetman's chair, is left open —
   the systemic version of the same fight, not yet engaged.
 - The outer-ring industrial zone sits outside the whole city-state
-  system entirely — never a Rada seat, never League territory, just
+  system entirely — never a Rada seat, never Symmachy territory, just
   Redline's own ungoverned patch, consistent with its established
   character. Whether it ever seeks a seat at either table, or stays
   the one part of Ceres nobody's politics has a reason to claim, is
   left open.
-- Whether the League's own three Wardens actually hold together as a
+- Whether the Symmachy's own three Wardens actually hold together as a
   unified front once Piast's resettlement plan forces a real decision,
   or splinter under the pressure (Meridian Reach's own real Earth
   capital stake, above, is the most plausible crack), is deliberately
-  left open — the League is young and this is its first real test.
+  left open — the Symmachy is young and this is its first real test.
 - No local judiciary exists yet — only the Belt-wide International
   Court's admiralty jurisdiction (`space-law-compacts.md`) for salvage
   disputes. Whether Ceres ever needs its own courts for ordinary civil

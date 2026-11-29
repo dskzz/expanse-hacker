@@ -249,18 +249,20 @@ any existing or future name that turns out just as hard to place.
   political evolution, the same mountain-valley logic that let the
   wider Greek world diverge. When Royal Warsaw's own weight let the
   Rada try asserting dominance a second time, the other three formed
-  **the League** — a real defensive symmachy, not a rival government.
-  The Magnate class gets a sharper origin to match: a real-estate
-  free-for-all once the Cole Standard went up, the same shape as
-  post-Soviet privatization, concentrated hardest in Royal Warsaw (the
-  land rush's own epicenter) and shading off, not stopping dead,
-  through the League's own territory. That same density gradient gives
-  Piast's own resettlement plan for his decree's displaced population
-  a real target — the League's own cans, which have the most slack —
-  and gives the League real grounds to call it an attempt to
-  **slavify their populations**, not just a logistics dispute. Oduya
-  now has a real office to run "Ceres for Belters" from: plausibly
-  Golden Ife's own Warden, and plausibly the League's own founder.
+  **the Symmachy** — the real Greek term for exactly this, a formal
+  mutual-defense alliance between equal, independent states, not a
+  rival government. The Magnate class gets a sharper origin to match:
+  a real-estate free-for-all once the Cole Standard went up, the same
+  shape as post-Soviet privatization, concentrated hardest in Royal
+  Warsaw (the land rush's own epicenter) and shading off, not stopping
+  dead, through the Symmachy's own territory. That same density
+  gradient gives Piast's own resettlement plan for his decree's
+  displaced population a real target — the Symmachy's own cans, which
+  have the most slack — and gives it real grounds to call the plan an
+  attempt to **slavify their populations**, not just a logistics
+  dispute. Oduya now has a real office to run "Ceres for Belters"
+  from: plausibly Golden Ife's own Warden, and plausibly the
+  Symmachy's own founder.
   Still no formal political parties (consistent with OSL/ASA's own
   faction-coded politics) and no local judiciary yet beyond the
   Belt-wide admiralty court. Piast's own planned off-Belt retirement
