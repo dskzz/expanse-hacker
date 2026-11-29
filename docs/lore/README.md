@@ -119,7 +119,15 @@ any existing or future name that turns out just as hard to place.
   chair. Corrected: the Circuit isn't a reaction to Piast
   personally — the Rada/Hetman office's capture by H&V and Palisade
   predates him by generations (`ceres.md`), so it was plausibly baked
-  into the Circuit from OSL's own founding, not a later falling-out. Also now: a third axis beyond OSL/ASA, "unclaimed" — real
+  into the Circuit from OSL's own founding, not a later falling-out.
+  Also now: **Slayton**, OSL's own hired counter-piracy contractor
+  (named for real Mercury Seven astronaut Deke Slayton), and a real,
+  live tension underneath the Circuit's own founding principle —
+  OSL's itinerary has been drifting toward **Slayton Station**
+  (Slayton's own base) often enough that it's quietly becoming the
+  Circuit's real center of gravity, the same ordinary institutional
+  drift that calcified Ceres's own Rada, not yet a crisis, not yet
+  resolved either way. Also now: a third axis beyond OSL/ASA, "unclaimed" — real
   salvage-law vocabulary borrowed for political standing, not a
   standing organization (that would defeat the point), with Davida
   as the clean unclaimed-by-neglect example; VPH (Vesta/Pallas/

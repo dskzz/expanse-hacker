@@ -121,6 +121,18 @@ legitimate heir of the same founding Anti-Solar Accord, disagreeing
 about what it actually requires — OSL diplomatic and recognition-
 seeking, ASA defiant and increasingly paramilitary-coded.
 
+### The Circuit's own drift toward Slayton Station
+
+Home file: `belt-political-structure.md`. OSL built the Circuit
+specifically so no single rock could ever become its de facto
+capital the way Ceres's own Rada calcified — and it's quietly
+drifting toward exactly that anyway, at Slayton Station, home to
+OSL's own hired counter-piracy contractor and increasingly the
+itinerary's real center of gravity. Nothing's been decided, no one's
+sounded an alarm; it's the same ordinary institutional drift any real
+organization experiences, which is exactly what makes it worth
+watching rather than a crisis yet.
+
 ### Vesta's worker councils vs. absentee ownership
 
 Home file: `asteroid-bases.md`. Not background texture — a real,

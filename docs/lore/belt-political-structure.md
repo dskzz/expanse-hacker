@@ -84,6 +84,22 @@ Settlement (`callisto.md`, `europa.md`) isn't abstract diplomatic
 interest; its own itinerant leadership physically shows up there as a
 normal part of how it governs.
 
+**And now a real, live tension the Circuit itself wasn't designed to
+survive: Slayton Station.** OSL's own hired counter-piracy
+contractor, **Slayton** (`corporations.md`), operates from a
+dedicated station of the same name — and the Circuit has been
+stopping there often enough, for long enough, that it's quietly
+becoming the itinerary's own center of gravity rather than just one
+more regular stop among several. Nothing's been decided, and that's
+the point: the same institution built specifically to never let any
+one place become its de facto capital is the one now finding Slayton
+Station a genuinely good fit for exactly that role, for exactly the
+practical reasons (OSL's own security contractor is based there,
+real convenience, real repeated business) that any real organization
+drifts toward a center over time. Whether OSL ever notices it's
+repeating the Rada's own mistake, just somewhere else, is deliberately
+left open.
+
 ## A third axis: "unclaimed"
 
 OSL and ASA are a binary, but not every station or person in the
@@ -204,3 +220,8 @@ never going to rebrand into either of these; that idea is retired.
   24 files, per the session's count) has not been done. Unlike the
   MCRN→MDR/MRN sweep, this one needs a per-mention judgment call, not a
   mechanical find-and-replace, because of the OSL/ASA split above.
+- Whether the Circuit's own drift toward Slayton Station ever
+  actually resolves into a real, acknowledged permanent seat — or
+  whether OSL catches itself first — is deliberately left open, the
+  same live-tension treatment this corpus gives its other unresolved
+  fights.
