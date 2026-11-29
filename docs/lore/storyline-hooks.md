@@ -57,10 +57,141 @@ finished prose.
   water drilling project — or get hired to help keep that funding
   trail buried instead. (`ganymede-condominium.md`)
 
+## Jupiter system
+
+- **The Concord Settlement leak.** Steal or sabotage the UN/MDR/OSL
+  negotiators' own working draft of the Concord Settlement before
+  it's finalized, for whichever of the three factions (the Callisto
+  Home Rule League, the maximalist United Moons splinter, or one of
+  the negotiating powers itself) wants to reopen terms it doesn't
+  like — or get hired by the negotiators to find out who already
+  did. (`callisto.md`)
+- **The conjunction-window job.** During one of the ~20-year
+  cheap-transit windows, help a Jovian raider compromise a Saturnian
+  ice hauler's own systems to make a real Border-Reivers-style
+  poaching run possible — or get hired by the Saturn side to defend
+  against exactly that, knowing the favor gets returned the next
+  time the window opens. (`ganymede-condominium.md`, `saturn.md`)
+- **Who's really backing the UN's quota.** Expose Frostline
+  Harvesting's own quiet, OPEC-style cartel money sitting behind the
+  UN's "conservationist" position on the Europa Allocation Council —
+  or get hired by Frostline to make sure that funding trail never
+  surfaces. (`europa.md`)
+
+## Mars
+
+- **Whichever agency blinks first.** Elysium's own Jinyiwei and
+  Mariner Valley's Office of Doctrinal Security both claim
+  jurisdiction over the same ground and neither fully trusts the
+  other — get hired by one to surveil or quietly undermine the
+  other's operation, banking on the fact that neither can afford to
+  admit the other might be right to be suspicious.
+  (`mars-political-structure.md`)
+
+## The Belt
+
+- **Who actually runs Vesta.** Get hired by the distant,
+  Trust-affiliated portfolio holder to undermine the legitimacy of
+  the ASA-aligned worker councils actually running the rock day to
+  day — or hired by the councils themselves to make the absentee
+  paper ownership look exactly as hollow as it is.
+  (`asteroid-bases.md`)
+- **The holdout nobody wants to audit.** Oberth Extraction has a
+  live ASA asset buried among Psyche's own irreplaceable systems
+  holdouts, and a local admin's own unheeded suspicion about a
+  resulting leak is still sitting unexamined. Get hired to quietly
+  confirm who the asset really is — or hired by ASA to make sure
+  that confirmation never happens. (`psyche.md`)
+- **Thisbe's own next decision.** Decades after the massacre, the
+  cooperative's helium-3 discovery is still live and unresolved —
+  get hired by an outside buyer, a rival cooperative faction, or a
+  UN-adjacent interest to find out which way the cooperative's
+  current leadership is actually leaning before they announce it.
+  (`thisbe-station.md`)
+- **The reflag job.** Doris's flag-of-convenience status is a real,
+  unexercised loophole in the Freedom of Transit Compact — get hired
+  to reflag a client's ship through it specifically to claim transit
+  rights its true operator's own bloc identity wouldn't qualify for.
+  (`corporations.md`, `space-law-compacts.md`)
+- **Proving the collusion everyone already suspects.** The Rockline
+  Compact has noticed how suspiciously well Oberth Extraction never
+  gets undercut on Belt mining and is quietly coordinating in
+  self-defense — get hired to actually find the proof of Sol
+  Industrial Trust collusion the Compact can't yet demonstrate on
+  its own. (`corporations.md`)
+- **Mapping the tendril.** Nobody outside Hauptmann & Voskuijlen
+  itself has ever actually mapped how far its quiet equity in
+  Korolev Propulsion and Vernadsky Systems really reaches. Get
+  hired — by a rival financier, a nervous shipbuilder, or H&V itself
+  trying to find its own leak — to trace it. (`corporations.md`,
+  `frontier-timeline.md`)
+
+## Saturn
+
+- **Dalreoch's own ledger.** House Dalreoch profits as the skimming
+  consortium's natural local broker while Highland clans get no real
+  seat in how the operation is run — get hired by Dunmore,
+  Ardcarrick, or the Stanitsa to dig up exactly how much Dalreoch is
+  actually making off a deal it keeps calling modernization.
+  (`saturn.md`)
+- **Fennick versus Kerrow.** House Fennick wants a JDC-style charter
+  earned slowly; House Kerrow wants one grabbed outright. Get hired
+  by either to manufacture leverage over the other inside the
+  Gathering — or by a Highland clan that wants the whole chartering
+  push to quietly fail before it costs them real sovereignty.
+  (`saturn.md`)
+
+## Cross-cutting / Earth
+
+- **The cached credential.** The UN Fleet's entire rogue-command
+  safeguard — multi-bloc consensus to authorize force — is only as
+  strong as its technical trust-chain, and nothing confirms whether a
+  stale or long-lived credential exception has ever actually been
+  found and used. The single sharpest, most mechanically real hook in
+  the corpus: find it first, for whichever side wants to know it
+  exists before the other does. (`earth-political-structure.md`)
+- **Breaking the first domino.** Venus's tethered platforms make a
+  union win on any one maintenance crew a credible precedent that
+  could spread to all of them. Get hired by a platform operator to
+  make sure the first domino never falls — or by the New
+  International to make sure it does. (`venus.md`)
+- **Naming the open secret.** Everyone at the Embassy Platform
+  already knows the UN's DSS listening post hides under the embassy
+  and Mars's MRN Intelligence post hides inside its own research
+  platform — the stability comes entirely from nobody saying so
+  officially. Get hired to force the naming anyway, by a client who
+  profits from the ensuing scramble. (`venus.md`)
+- **Old capital versus better fabric.** Verdant Loom's Ganymede-grown
+  technical textiles are genuinely better than anything Albion
+  Weave's old Atlantic Zone money produces, and Albion Weave is
+  winning anyway on market power and old contracts. Get hired by
+  either side for real corporate espionage — stealing Verdant Loom's
+  own process data, or digging up exactly which old contracts Albion
+  Weave is leaning on to survive. (`corporations.md`)
+- **Which wing gets exposed.** The New International's open political
+  wing is increasingly worried the underground's actions will hand
+  the UN a crackdown pretext; the underground increasingly sees the
+  open wing as a dead end. Get hired — by the UN, by a rival
+  movement, or by one wing against the other — to force the split
+  into the open. (`earth-political-structure.md`)
+- **The small-business front that isn't.** The Free Commerce Alliance
+  reads exactly like a grassroots small-business group opposing the
+  Interstation Tax Compact and the Proportionality Caucus's
+  reapportionment push — and it's secretly funded by the Sol
+  Industrial Trust. An explicitly clean, discoverable investigation
+  hook: find the money. (`earth-political-structure.md`)
+- **Spaceguard's convenient blind spot.** MDR leans on the UN's own
+  Spaceguard Directorate for near-object detection it can't generate
+  independently — a real strategic dependency given Earth/Mars
+  history. Get hired to find out what happens, and who benefits, if
+  that data is ever delayed, withheld, or simply wrong at exactly the
+  wrong moment. (`earth-political-structure.md`)
+
 ## Still open
 
-- No sweep of earlier location work (Mercury, Venus, Saturn, the
-  rest) has been done yet to pull in hooks that already exist
-  there — this file starts from Ceres and Ganymede's own recent
-  passes and is expected to grow organically rather than being
-  swept comprehensively in one pass.
+- A corpus-wide sweep has now been done once (2026-11-29), converting
+  roughly half of the flashpoints outside Ceres/Ganymede that were
+  genuinely hook-shaped — the rest were left as standing political
+  texture rather than forced into a job that doesn't fit. Growing
+  this file from here should go back to organic additions as new
+  material gets built, not another comprehensive sweep.

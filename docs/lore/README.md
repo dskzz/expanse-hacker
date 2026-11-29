@@ -761,12 +761,16 @@ any existing or future name that turns out just as hard to place.
   concrete mission and storyline hooks (who'd hire you, what you're
   asked to do, the real complication), same lightweight style as
   `people-pass-queue.md` — short entries, not finished scenarios.
-  Started with six hooks from Ceres and Ganymede's own recent passes
-  (the white paper job, the Margins job either direction, Piast's H&V
-  leverage; the Liberty Valance registry job, a hole in the Vault,
-  House Dalreoch's own funding trail). No sweep of earlier location
-  work has pulled in anything else yet — expected to grow
-  organically rather than being filled in one pass.
+  Started with seven hooks from Ceres and Ganymede's own recent
+  passes (the white paper job, the Margins job either direction,
+  Piast's H&V leverage; the Liberty Valance registry job, a hole in
+  the Vault, the crop-blight cover-up, House Dalreoch's own funding
+  trail). A corpus-wide sweep then pulled in 17 more from everywhere
+  else (Jupiter system, Mars, the Belt, Saturn, cross-cutting Earth
+  threads) — roughly half of the flashpoints outside Ceres/Ganymede
+  that were genuinely hook-shaped, the rest left as standing
+  political texture. Growing this file from here goes back to
+  organic additions, not another comprehensive sweep.
 - **`people-pass-queue.md`** — a running list of every unnamed role
   or figure the corpus has flagged as needing a name once the
   deferred people pass actually starts. Add to it as new ones come
@@ -888,7 +892,14 @@ any existing or future name that turns out just as hard to place.
   exact mirror, a pro-drilling rebuttal that Jupiter's system already
   protects one ocean so Ganymede's own doesn't owe a second. All of
   it deliberately kept at surface-level economic tension, not
-  upheaval — the explicit point of contrast with Ceres.
+  upheaval — the explicit point of contrast with Ceres. Two more
+  items closed out rather than left deferred: a fourth dome type,
+  **Halcyon Biomedical's** own medicinal domes (cannabis-derived
+  pharmaceuticals from the Patchwork's own crops, a real Muller
+  Center research partnership, Halcyon's first physical presence
+  anywhere); and security no longer defaulting to Palisade for
+  everyone — Riverstone, Fazenda Cerrado, and Halcyon each contract
+  their own, Riverstone plausibly preferring Bastion Security Group.
 - **`corporations.md`** — the full corporate landscape: 39 sectors,
   ~50+ companies, the Sol Industrial Trust, the Rockline Compact, the
   passive giants (Bedrock/Longview), credit raters, hidden ownership,

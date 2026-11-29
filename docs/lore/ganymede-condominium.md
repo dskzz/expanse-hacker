@@ -421,6 +421,31 @@ just places a body on ground that was already accounted for on
 paper. The Admin still holds the formal, bureaucratic contact role
 even here; real operational weight sits elsewhere, below.
 
+**A fourth dome type: Halcyon Biomedical's own medicinal domes,**
+processing the Patchwork's already-established hemp and marijuana
+crops (above) into real cannabis-derived pharmaceuticals rather than
+just the recreational economy — CBD and THC extraction at genuine
+pharmaceutical grade, not a new crop, just a second, more lucrative
+use for one already growing here. **Halcyon Biomedical**
+(`corporations.md`, Earth-based pharma, already established but
+never before given a physical presence anywhere) finally gets one:
+a real research partnership with **Muller Center** (below) ties
+Ganymede's own radiation-medicine pioneer to its newest pharmaceutical
+tenant, giving Halcyon a genuine scientific reason to be here beyond
+the raw material.
+
+**Security stops defaulting to Palisade once there's more than one
+company worth protecting differently.** Palisade already guards
+Greenhollow specifically, established; the natural extension is that
+**Riverstone, Fazenda Cerrado, and Halcyon each contract their own
+separate security** too, not all the same provider — Riverstone,
+genuinely North American-founded, plausibly prefers **Bastion
+Security Group** over Palisade for exactly that reason, while Fazenda
+Cerrado and Halcyon make their own separate calls. Real, different
+rules and different cops cluster to cluster, the same "in-house
+forces" texture already true of Greenhollow, just made explicit
+company by company instead of staying a single implied case.
+
 **Dome space is the heart and soul of everything on Ganymede** — not
 a figure of speech, the actual organizing fact underneath every
 tension already named: so much to grow, so little grid to grow it
@@ -563,7 +588,10 @@ mutation is the actual scientific foundation for why radiation and
 reproduction don't mix, appropriately obscure the same way Lawrence,
 Peale, and Kivelson are — anchors this work, and has quietly become a
 real pioneer in next-generation medical research more broadly as a
-result.
+result — including, now, a real research partnership with **Halcyon
+Biomedical's** own medicinal domes (above), radiation medicine and
+cannabis-derived pharmaceutical research sitting closer together than
+either field's own history would suggest.
 
 **Ganymede's own low gravity (~0.146g) makes it the gentlest rung on a
 real system-wide rehabilitation ladder, not Venus's own isolated

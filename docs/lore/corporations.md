@@ -630,7 +630,7 @@ a scenario needs one.
 | Sari Harvest | Food processing | Belt (Ganymede) | Southeast Asian-coded (*sari*, Indonesian/Malay for "essence," real branding vocabulary); processes the Patchwork's own rice and other crops (`ganymede-condominium.md`) |
 | Khadi Works | Textiles | Belt (Ganymede) | Indian-coded (*khadi*, the real historic term for hand-spun Indian cloth); turns the Patchwork's hemp fiber into real textiles |
 | Doufang | Food processing (soy) | Belt (Ganymede) | Chinese-coded (*dou*, bean, + the real traditional workshop/mill suffix *-fang*); tofu and soy protein, a practical dome-agriculture call and a real economic anchor for Ganymede's own Chinese thread beyond the Garden's tea |
-| Halcyon Biomedical | Medicine/pharma/biotech | Earth | — |
+| Halcyon Biomedical | Medicine/pharma/biotech | Earth | Runs its own medicinal domes on Ganymede (`ganymede-condominium.md`) — cannabis-derived pharmaceutical-grade CBD/THC extraction from the Patchwork's own hemp and marijuana crops, plus a real research partnership with Muller Center |
 | Covenant Underwriters | Insurance (rival to Trellis) | Earth | — |
 | Threshold Arbitration | Legal/cross-domain arbitration | Belt | Neutral ground deliberately — an Earth-based "neutral" arbiter would undercut its own credibility; authority rests on nothing but everyone agreeing to pretend it has some, same shape as Trellis's smuggled-in reputation scores |
 | Lyceum Credentialing Group | Credentialing/education | Earth | Named for Aristotle's real Lyceum; a forged credential is on-theme identity fraud for a hacking game specifically |
