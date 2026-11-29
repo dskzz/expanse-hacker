@@ -64,6 +64,23 @@ agricultural science is real, licensable money. Underneath all of
 it, the Belt holds informal technical leverage over the orbital
 infrastructure that the other two may not even know about.
 
+### Ganymede's Vault: neutral custody nobody's actually tested yet
+
+Home file: `ganymede-condominium.md`. The Vault Master's own
+legitimacy rests entirely on a settlement that ended one specific
+succession crisis — a heirless hereditary Vault Master colliding
+with Riverstone's own arrival — not on a design built to survive
+every future one. Several real rivals' proprietary seed lines
+(Greenhollow's, Riverstone's, Fazenda Cerrado's), genuine public-
+domain heirloom stock, and live unlicensed experimental varieties all
+sit in the same physical facility, trusting a neutrality that's never
+actually been stress-tested since. A falsified quantity record
+covering a missed seed-loan kickback, a quiet push to reclassify the
+heirloom stock as proprietary inventory, or simply a second heirless
+succession landing badly would each be a real, specific way the
+arrangement could crack — not background institutional color, the
+single highest-stakes espionage target on the whole moon.
+
 ### The Europa Allocation Council's quota fight
 
 Home file: `europa.md`. A resource-and-science fight, not a
