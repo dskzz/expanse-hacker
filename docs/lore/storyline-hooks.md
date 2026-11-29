@@ -56,6 +56,17 @@ finished prose.
   role funding the Saturnite influence campaign against the native-
   water drilling project — or get hired to help keep that funding
   trail buried instead. (`ganymede-condominium.md`)
+- **Dirt theft.** Corporate espionage against a rival's proprietary
+  dirt culture house formula — the rice-and-tea house's nutrient
+  profile, Khadi Works' fiber-crop chemistry, whoever's — same
+  mechanical shape as stealing seed stock, one level further down
+  into the literal ground it grows in. (`ganymede-condominium.md`)
+- **The khadi that isn't.** Khadi Works' export-grade cloth gets
+  finished at Marius Works on Callisto; its traditionalist wing
+  insists anything Marius-finished has already stopped being real
+  khadi. Get hired by either side — to prove (or quietly fake) that a
+  specific batch sold as "true" khadi actually went through Callisto
+  finishing. (`ganymede-condominium.md`, `callisto.md`)
 
 ## Jupiter system
 
@@ -66,6 +77,12 @@ finished prose.
   the negotiating powers itself) wants to reopen terms it doesn't
   like — or get hired by the negotiators to find out who already
   did. (`callisto.md`)
+- **Graduating into the cage.** The JDC's own trade schools qualify
+  Concord's kids for exactly one employer — Marius Works and the
+  rest of JDC-controlled industry. Get hired by Iskra to document the
+  pipeline as a dependency trap for the League's own organizing, or by
+  the JDC to find and quietly discredit whoever's compiling that case.
+  (`callisto.md`)
 - **The conjunction-window job.** During one of the ~20-year
   cheap-transit windows, help a Jovian raider compromise a Saturnian
   ice hauler's own systems to make a real Border-Reivers-style

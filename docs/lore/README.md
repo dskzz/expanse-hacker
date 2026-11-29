@@ -736,7 +736,15 @@ any existing or future name that turns out just as hard to place.
   three real, mutually exclusive outcomes left deliberately open as
   this pass's biggest live political thread, none of which actually
   consults the irregular-moon clans who hold real leverage of their
-  own through Four Moons Hospitality.
+  own through Four Moons Hospitality. Also now: **Marius Works**,
+  previously just "refined product" in passing, broadened into a
+  general chemical-refining hub — pharmaceutical-grade purification
+  for Halcyon Biomedical's crude extract off Ganymede's medicinal
+  domes, and textile finishing for Verdant Loom's performance fabrics
+  and Khadi Works' export-grade cloth (`ganymede-condominium.md`,
+  `corporations.md`) — drawing its labor from Concord's own permanent
+  population and the JDC's own trade schools, one more real dependency
+  lever in the JDC/League struggle.
 - **`jovian-irregular-moons.md`** — the pass's fourth entry, and
   deliberately light-touch: the four real debris families beyond the
   Galileans (Himalia, Ananke, Carme, Pasiphae), treated as Jupiter's
@@ -863,7 +871,21 @@ any existing or future name that turns out just as hard to place.
   licensed away to off-world buyers rather than reaching Ganymede's own
   table — alongside loyal, Proportionality-Caucus-shaped political
   opposition rather than anything separatist. Substantially expanded
-  again: a second named dome, **the Garden** (India's own tea, real
+  further still: a real physical origin for growth-medium chemistry
+  itself — **the dirt factory**, Terebra Subsurface's bulk processing
+  of raw ice-crust regolith into commodity substrate, feeding several
+  competing per-crop **dirt culture houses** (Greenhollow, a rice-and-
+  tea house, Khadi Works for fiber, Fazenda Cerrado) and the
+  Patchwork's own gatekeeper-free **community oven**; Khadi Works
+  given a standalone mill and hemp's full real value chain (cordage,
+  hempcrete-style building composite, seed oil, protein meal) beyond
+  just cloth; and Halcyon Biomedical's medicinal domes broadened past
+  cannabis to the opium poppy and Madagascar periwinkle (real
+  morphine/codeine and chemotherapy sources), extraction-only on
+  Ganymede with pharmaceutical purification done off-moon at Marius
+  Works on Callisto (`callisto.md`) — the same real split behind
+  Verdant Loom's and Khadi Works' own textile finishing. Substantially
+  expanded again: a second named dome, **the Garden** (India's own tea, real
   "tea garden" terminology, plus a smaller Chinese Longjing offshoot);
   a genuine Southeast Asian population arriving in Ganymede's own
   early settlement window, anchoring a third dome, **the Paddy**
@@ -917,8 +939,9 @@ any existing or future name that turns out just as hard to place.
   H&V's oldest hidden-ownership tendril, predating Doris, Piast's
   leverage, the Frontier Opportunity Program, Venus's bank, and Nova
   Court combined) and Terebra Subsurface (Mars, tunnel-boring, built
-  Mercury's Deep Ring, pirated to dig Ganymede's own first tunnels, and
-  now drilling for Ganymede's native water table too —
+  Mercury's Deep Ring, pirated to dig Ganymede's own first tunnels, now
+  drilling for Ganymede's native water table, and running Ganymede's
+  own "dirt factory" besides —
   `frontier-timeline.md`, `ganymede-condominium.md`). Also now:
   Driftwood Salvage & Reclamation is the receiving end of Earth's own
   Equatorial Bulk Export Program, "the Trash Train"

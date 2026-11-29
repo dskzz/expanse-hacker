@@ -120,6 +120,10 @@ here).
   Admin or Registrar; a Board of Trustees member; the Patchwork's own
   sharecropper-cooperative organizers; and the founders of Fazenda
   Cerrado, Sari Harvest, Khadi Works, and Doufang.
+- **Ganymede's dirt-processing chain** (`ganymede-condominium.md`) —
+  each dirt culture house's own formulator/chemist (Greenhollow's,
+  the rice-and-tea house's, Khadi Works', Fazenda Cerrado's); Terebra's
+  own dirt factory foreman; and Khadi Works' mill foreman.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the
@@ -131,7 +135,9 @@ here).
   hospitality operators (plausibly with quiet Rockline/Trust money
   behind at least one of them); JBS's editor-in-chief or news
   director, and the editors of the Concord Iskra and Kesari News
-  (`corporations.md`, `callisto.md`).
+  (`corporations.md`, `callisto.md`); and, newly, Marius Works' own
+  chief chemist or plant administrator and whoever runs the JDC's
+  trade schools.
 - **Corporate interlocking directorates** (`corporations.md`,
   flagged in the lore README) — unblocked now that `demographics.md`
   exists, but needs actual named board members sitting on multiple

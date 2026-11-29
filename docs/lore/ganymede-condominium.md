@@ -339,7 +339,24 @@ goods. **Khadi Works** (Indian-coded; *khadi*, the real historic term
 for hand-spun, homespun Indian cloth) turns the Patchwork's hemp
 fiber into real textiles — a scrappy, founder-coded name rather than
 an old-money English brand, the same naming logic Vishvakarma and
-Korolev Propulsion already run on. **Doufang** (Chinese-coded; *dou*,
+Korolev Propulsion already run on. Real hemp supports more than one
+product line off the same crop, and Khadi Works runs all of them:
+**cloth** from the fiber (its original line); **cordage** — rope,
+netting, tether line, tarps — real history's actual go-to fiber for
+exactly this before synthetics existed (the word "canvas" itself
+comes from *cannabis*), and a genuinely useful good on a moon that
+builds and ships constantly; and a **hempcrete-style building
+composite**, hemp hurd bound with lime into a real, existing
+low-density construction material, lightweight and a decent
+insulator — mass-efficient structural material matters everywhere
+domes need radiation shielding. The seed adds a second, separate
+line: **hemp seed oil** for food, **industrial oil** for paints,
+varnishes, and lubricants (hemp oil's real historic industrial use
+before petroleum displaced it), and **protein meal** left over from
+pressing. None of this is a growing dome — fiber processing has
+always happened in a mill, not a field — so Khadi Works' actual plant
+is a standalone facility in the Patchwork's old-core ring, alongside
+the sub-plots rather than one more dome among them. **Doufang** (Chinese-coded; *dou*,
 bean, plus the real traditional workshop/mill suffix *-fang*)
 processes soy into tofu and soy protein — genuinely the right
 practical call for dome agriculture, dense protein from an efficient
@@ -379,6 +396,44 @@ Sari Harvest, Khadi Works, and Doufang all depend on growing space
 none of the four bigger players are inclined to give up. Four real
 interests, one finite grid — the actual daily texture underneath the
 licensing grievance already established below, not an abstraction.
+
+**Growth-medium chemistry doesn't start as chemistry — it starts as
+raw ice-crust regolith, and raw regolith isn't growing medium any more
+than raw ore is steel.** It needs real processing first: crushing and
+refining the mineral fraction, stripping out what would poison a crop,
+before anything living goes anywhere near it. **Terebra Subsurface**
+(`corporations.md`), already Ganymede's go-to deep-infrastructure
+contractor, runs the actual bulk processing plant for it — officially
+something bureaucratic, universally just called **the dirt factory**
+by everyone who actually works there. Bulk, commodity-grade, sold by
+volume rather than licensed: Terebra doesn't care what eventually
+grows in it, only that it's clean.
+
+**What does care is the next step down the chain.** Raw substrate
+isn't finished growing medium until someone adds the living and
+chemical culture on top — nutrient profile, microbial inoculants,
+pH — and that recipe is genuinely crop-specific, genuinely
+proprietary, and genuinely worth stealing. Rather than one Greenhollow
+monopoly over all of it, several of Ganymede's ag interests run their
+own **dirt culture house**, each tuned to what it actually grows:
+Greenhollow's own is the oldest and broadest, the default most domes
+still run on; a rice-and-tea culture house serves the Paddy and the
+Garden's own crops, paddy rice wanting flooded, anaerobic-tolerant
+substrate that has nothing in common with tea's acidic, well-drained
+profile; Khadi Works runs one for fiber crops, since hemp and tobacco
+want nothing like a food crop's chemistry; Fazenda Cerrado runs its
+own for its cash-crop line. Competing formulas, genuinely different
+crops, genuinely worth fighting over — corporate espionage against a
+rival's dirt, not just its seed stock.
+
+**The Patchwork can't afford to license any of them, so it doesn't.**
+Its smallholders run a shared, lower-tech **community oven** instead —
+cruder than any corporate culture house's proprietary blend, but
+gatekept by nobody, communally maintained rather than corporately
+owned, plausibly older than most of the dirt culture houses its own
+growers are now priced out of upgrading to. The same Big Ag/smallholder
+line already running through dome allocation and seed licensing, one
+level further down, into the literal ground everything else grows in.
 
 **Worth being explicit about the register all of this stays in:
 surface-level economic tension, not upheaval.** Every fault line
@@ -421,18 +476,31 @@ just places a body on ground that was already accounted for on
 paper. The Admin still holds the formal, bureaucratic contact role
 even here; real operational weight sits elsewhere, below.
 
-**A fourth dome type: Halcyon Biomedical's own medicinal domes,**
-processing the Patchwork's already-established hemp and marijuana
-crops (above) into real cannabis-derived pharmaceuticals rather than
-just the recreational economy — CBD and THC extraction at genuine
-pharmaceutical grade, not a new crop, just a second, more lucrative
-use for one already growing here. **Halcyon Biomedical**
-(`corporations.md`, Earth-based pharma, already established but
-never before given a physical presence anywhere) finally gets one:
-a real research partnership with **Muller Center** (below) ties
-Ganymede's own radiation-medicine pioneer to its newest pharmaceutical
-tenant, giving Halcyon a genuine scientific reason to be here beyond
-the raw material.
+**A fourth dome type: Halcyon Biomedical's own medicinal domes** —
+and cannabis is only the most familiar entry, not the whole operation.
+Real medicine has a long history of drugs that start life as a
+specific plant before any synthetic version exists, and Halcyon grows
+two more alongside the Patchwork's already-established hemp and
+marijuana crops (above): the **opium poppy**, source of real
+morphine and codeine — genuine frontier value, on-site analgesic
+production mattering more the further you sit from Earth's own supply
+chain — and the **Madagascar periwinkle**, source of real
+chemotherapy agents (vincristine, vinblastine) still in clinical use
+today, and the one with the sharpest tie to why Halcyon is here at
+all: radiation exposure causes cancer, and growing the actual
+plant-derived treatment for it on the same moon doing the radiation
+medicine (Muller Center, below) closes a loop rather than just
+adding a crop. **Ganymede's domes do primary extraction only** —
+crude concentrate, not finished drug; the actual pharmaceutical-grade
+purification happens off-moon, at **Marius Works** on Callisto
+(`callisto.md`), the same real split the pharmaceutical industry
+actually runs on, extraction near the crop, refining at a dedicated
+chemical plant. **Halcyon Biomedical** (`corporations.md`, Earth-based
+pharma, already established but never before given a physical
+presence anywhere) finally gets one: a real research partnership with
+**Muller Center** (below) ties Ganymede's own radiation-medicine
+pioneer to its newest pharmaceutical tenant, giving Halcyon a genuine
+scientific reason to be here beyond the raw material.
 
 **Security stops defaulting to Palisade once there's more than one
 company worth protecting differently.** Palisade already guards
@@ -810,6 +878,9 @@ setting already runs on everywhere else.
   informal hereditary period, plus whoever actually staffs the
   office today, all natural future roles, added to
   `people-pass-queue.md`.
+- Also unnamed: each dirt culture house's own formulator/chemist,
+  Terebra's dirt factory foreman, and Khadi Works' own mill foreman,
+  added to `people-pass-queue.md`.
 - Whether the old-core/new-edge status friction between the oldest
   rings and the newest outer ones ever sharpens into something more
   than mild is deliberately left open — surface-level by design for

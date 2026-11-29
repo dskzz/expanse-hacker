@@ -289,6 +289,55 @@ building their own leverage through holdings like Four Moons rather
 than waiting to be consulted. It's the single biggest live political
 question this pass has produced.
 
+## Marius Works: refining, broadened
+
+"Marius's refined product" has sat on the page as a single-purpose
+line — ag-chemical output leaning toward Earth's program at Ganymede
+(above) — without ever being more than that. **It's really a general
+industrial chemical refinery**, not a single-product plant, and two
+more real product lines run through it once that's made explicit.
+
+**Pharmaceutical purification.** Ganymede's medicinal domes
+(`ganymede-condominium.md`) only do primary extraction — crude
+concentrate off the opium poppy, the periwinkle, and the hemp crop —
+cheap, low-tech, and done near the growing stock. The actual
+pharmaceutical-grade purification, the real industrial chemistry step
+(solvent extraction, crystallization, precision work that doesn't
+belong bolted onto a farming dome), happens here. The same real split
+the pharmaceutical industry actually runs on.
+
+**Textile finishing.** Dyeing, coating, technical treatment — a
+genuinely separate, chemically-intensive step from spinning and
+weaving. Verdant Loom's own technical/performance fabrics
+(`corporations.md`) — radiation shielding, pressure-garment material,
+Loadframe-compatible wearables — need exactly this kind of finishing,
+not just loom work, and Khadi Works' higher-grade export cloth goes
+through the same line. Khadi Works' domestic, cultural product stays
+fully local and untouched — real khadi's whole historic point is
+*un*-industrial, hand-spun cloth as a self-sufficiency statement, and
+sending it off-moon for finishing would undercut that — but its
+commercial export grade competing off-moon has no such reason to stay
+home, which is a live, small internal argument inside Khadi Works
+itself: traditionalists who think any Marius-finished cloth stops
+being real khadi, against a business side that wants the technical
+finish to actually compete.
+
+**The labor comes from Concord, because that's where the labor
+already is.** Concord's population is Jupiter's one genuinely
+permanent settlement, not a rotating staff like Peale's or Europa's
+(above) — the obvious, already-established source for refinery and
+finishing workers rather than importing a workforce from nothing. And
+the JDC runs the trade schools that produce them: a real, historic
+company-town mechanic, not an invented one — training children
+specifically for the company's own labor needs rather than general
+education, the same way real mining and mill towns ran their own
+schools. It's one more lever in the same JDC/League struggle already
+on the page — the League's whole project is reducing Concord's
+dependence on JDC-controlled supply (above), and a school system that
+only qualifies its graduates for JDC's own jobs is the same dependency
+trap one layer deeper, a plausible target for Iskra's own organizing
+rather than just workforce color.
+
 ## Jovian Trade Association (JTA)
 
 The free-trade merchants' body that already broke the JDC's
@@ -492,15 +541,17 @@ for violence it doesn't need:
   and a clean, mechanically real hook for this corpus specifically.
 - Exactly what the Concord Settlement would actually divide, beyond
   the general leanings already noted (Peale toward Belt refining,
-  Marius toward Earth's ag program, Mars's ask being deuterium access
-  rather than territory) — deliberately left unresolved.
+  Marius now a general chemical-refining hub rather than single-
+  product, Mars's ask being deuterium access rather than territory) —
+  deliberately left unresolved.
 - No named figures — the JDC's current administrator, the League's
   and United Moons' leadership, JTA's and JTC's heads, the Concord
   Settlement's delegates, whoever runs the Emporium Zone's licensing
-  authority, and JBS's editor-in-chief or news director (the one role
+  authority, JBS's editor-in-chief or news director (the one role
   whose actual loyalties — JDC line versus quiet League sympathy —
-  would matter most once named), all open (added to
-  `people-pass-queue.md`).
+  would matter most once named), Marius Works' own chief chemist or
+  plant administrator, and whoever runs the JDC's trade schools, all
+  open (added to `people-pass-queue.md`).
 - Settled: four operators split the Strip (`corporations.md`) —
   Seneschal House (JDC's own favored legacy licensee), Tradewind
   Leisure (grew out of JTA merchant money), Nova Court (looks
