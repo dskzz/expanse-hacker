@@ -757,6 +757,16 @@ any existing or future name that turns out just as hard to place.
   and the technical-core/social-periphery split that lets any future
   instance vary without redoing the underlying pattern. Resolves the
   long-flagged "relay-town archetype" thread below.
+- **`storyline-hooks.md`** — new, 2026-11-29. A running queue of
+  concrete mission and storyline hooks (who'd hire you, what you're
+  asked to do, the real complication), same lightweight style as
+  `people-pass-queue.md` — short entries, not finished scenarios.
+  Started with six hooks from Ceres and Ganymede's own recent passes
+  (the white paper job, the Margins job either direction, Piast's H&V
+  leverage; the Liberty Valance registry job, a hole in the Vault,
+  House Dalreoch's own funding trail). No sweep of earlier location
+  work has pulled in anything else yet — expected to grow
+  organically rather than being filled in one pass.
 - **`people-pass-queue.md`** — a running list of every unnamed role
   or figure the corpus has flagged as needing a name once the
   deferred people pass actually starts. Add to it as new ones come
