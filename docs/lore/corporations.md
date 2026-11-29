@@ -624,8 +624,12 @@ a scenario needs one.
 | Glasswell Data Systems | Data centers (rival) | Mars | — |
 | Waypoint Transit | Passenger transit | Earth–Mars joint venture | — |
 | Harborlight Transit | Passenger transit (rival) | Belt | — |
-| Riverstone Agritech | Agriculture (rival to Greenhollow) | Ganymede | — |
+| Riverstone Agritech | Agriculture (rival to Greenhollow) | Ganymede | Genuinely North American-founded — "Big Ag" is itself real American agribusiness vocabulary, the name finishing a sentence it already started |
 | Greenhollow Agricultural Systems | Agriculture | Ganymede | Proprietary seed stock/growth-medium licensed per-dome per-season; a lapsed license mid-growing-season is a real physical deadline |
+| Fazenda Cerrado | Agriculture (coffee) | Belt (Ganymede) | Brazilian-founded, genuinely founder-coded (*fazenda*, the real Portuguese term for a coffee plantation; the Cerrado is Brazil's actual major coffee region) rather than old capital's usual English camouflage — small and new, fighting Greenhollow and Riverstone for dome space (`ganymede-condominium.md`) |
+| Sari Harvest | Food processing | Belt (Ganymede) | Southeast Asian-coded (*sari*, Indonesian/Malay for "essence," real branding vocabulary); processes the Patchwork's own rice and other crops (`ganymede-condominium.md`) |
+| Khadi Works | Textiles | Belt (Ganymede) | Indian-coded (*khadi*, the real historic term for hand-spun Indian cloth); turns the Patchwork's hemp fiber into real textiles |
+| Doufang | Food processing (soy) | Belt (Ganymede) | Chinese-coded (*dou*, bean, + the real traditional workshop/mill suffix *-fang*); tofu and soy protein, a practical dome-agriculture call and a real economic anchor for Ganymede's own Chinese thread beyond the Garden's tea |
 | Halcyon Biomedical | Medicine/pharma/biotech | Earth | — |
 | Covenant Underwriters | Insurance (rival to Trellis) | Earth | — |
 | Threshold Arbitration | Legal/cross-domain arbitration | Belt | Neutral ground deliberately — an Earth-based "neutral" arbiter would undercut its own credibility; authority rests on nothing but everyone agreeing to pretend it has some, same shape as Trellis's smuggled-in reputation scores |

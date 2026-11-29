@@ -271,6 +271,213 @@ proves the Heinlein/grid contrast rather than undermining it. Also,
 unsurprisingly, exactly the kind of premium product that tends to get
 licensed away to off-world buyers rather than staying local (below).
 
+**India's own role doubles into a second named dome: the Garden.**
+Real tea-growing terminology, not invented — "tea garden" is the
+actual industry term for an Assam or Darjeeling plantation — and a
+natural second export anchoring India's founding role here alongside
+Heinlein Reserve. A smaller Chinese technical presence works the same
+operation growing **Longjing** (Dragon Well) alongside India's own
+varieties — lines fluid, not absolute silos, the same principle
+already governing the Condominium itself (above) — a quiet secondary
+thread rather than a competing population claim, consistent with
+Chinese population being established as concentrated at Elysium
+(`demographics.md`) rather than spread Belt-wide.
+
+**A genuine Southeast Asian population arrives in the same
+institutional stream, timed to slot cleanly between two other waves
+already on the books.** India's own exodus (~2150–2180) and the big
+West African wave (~2250–2280) bracket Ganymede's main settlement
+surge (~2200–2250, `frontier-timeline.md`) — a quieter, steadier
+Southeast Asian stream arriving inside that same window fits real
+ASEAN character directly: consensus-based, sovereignty-respecting,
+genuinely a cultural match for Ganymede's own "comply-and-prosper"
+selection criteria (above), not a disruptive exodus. Real smallholder,
+paddy-based rice farming is the actual tradition this population
+brings, distinct from Big Ag's industrial scale — and it anchors a
+third named dome, **the Paddy**, growing rice and producing **tuak**,
+the real Indonesian/Malay/Filipino term for fermented rice or palm
+wine, closer in register to the Vineyard's own wine than to Heinlein
+Reserve's whiskey.
+
+**Big Ag versus smallholders is a real class divide, not just a
+production-scale difference, and it's where the Southeast Asian
+population's own economic life actually happens.** Greenhollow and
+whoever else runs licensed, patent-protected crops needs whole domes
+to be efficient; real sharecropping history is specifically about
+tenant farmers working *sub-plots* instead, growing what pays rather
+than what feeds them. **The oldest rings of the grid, immediately
+around Heinlein Dome** — not one quadrant, the historic core across
+all of them — is where that plays out concretely, grandfathered in
+from before Big Ag's own full consolidation rather than carved out
+against it: **the Patchwork**, small, irregular, sub-divided plots
+rather than Big Ag's own efficient whole-dome holdings, home to the
+Paddy and most of Ganymede's own Southeast Asian population (arriving,
+above, right in Ganymede's own early settlement surge, old core
+rather than newcomers). **Tobacco** (classic low-nutrition cash crop,
+real addictive value)
+and **hemp** (genuinely dual-use — the same plant as the already-
+established marijuana culture, just a different cultivar, useful as
+real industrial fiber as well as feeding the recreational economy)
+instead of, or alongside, food. Growing what pays rent rather than
+what feeds you is the actual historical sharecropper trap, not an
+invented hardship.
+
+**That same grievance finally has a real home instead of staying
+faceless.** "A real local push for TGC representation proportional to
+what Ganymede actually produces" was already established (Tensions,
+below) with no name and no base — the Patchwork's own smallholders,
+organized the real historical way this kind of grievance actually
+takes (sharecropper-cooperative organizing, not a party or a
+legislature), are the natural base for it.
+
+**Three Asian-coded manufacturers turn these crops into real economic
+weight, not just agricultural color.** **Sari Harvest** (Southeast
+Asian-coded; *sari*, Indonesian/Malay for "essence," genuine branding
+vocabulary already used by real Indonesian food producers) processes
+the Patchwork's own rice and other crops into packaged, branded
+goods. **Khadi Works** (Indian-coded; *khadi*, the real historic term
+for hand-spun, homespun Indian cloth) turns the Patchwork's hemp
+fiber into real textiles — a scrappy, founder-coded name rather than
+an old-money English brand, the same naming logic Vishvakarma and
+Korolev Propulsion already run on. **Doufang** (Chinese-coded; *dou*,
+bean, plus the real traditional workshop/mill suffix *-fang*)
+processes soy into tofu and soy protein — genuinely the right
+practical call for dome agriculture, dense protein from an efficient
+growing footprint, and a real economic anchor for the Chinese thread
+beyond the Garden's own tea offshoot.
+
+**And a genuine South American presence arrives the same way, through
+a product rather than a population wave first.** **Fazenda Cerrado**
+(*fazenda*, the real Portuguese term for a plantation, specifically a
+coffee plantation in Brazilian usage; the **Cerrado** is Brazil's
+actual major coffee-growing region) is small and new, Brazilian-
+founded, genuinely founder-coded rather than old capital's usual
+English camouflage — real South American off-world presence instead
+of the single accidental "Reyes" half of a hybrid name
+(`corporations.md`'s Reyes-Petrov Minerals), fighting for dome space
+against two much bigger, much older rivals.
+
+**Only one ag giant was ever actually on the page — a second,
+already on the books, just never used.** **Riverstone Agritech**
+(`corporations.md`) has sat listed as "rival to Greenhollow" without
+ever once appearing in Ganymede's own story. Genuinely North
+American-founded fits the name directly — "Big Ag" is itself real
+American agribusiness vocabulary, the actual term critics use for
+large-scale US agribusiness, so making Riverstone's own founding
+culture explicit finishes a sentence the name already started rather
+than inventing a new one.
+
+**So much to grow, so little dome space, and that's a real, constant
+fight, not background color.** Greenhollow's own proprietary seed
+stock and growth-medium licensing (above) is genuine structural
+leverage — a real monopoly chokepoint, not just bigger market share.
+Riverstone fights Greenhollow for dome allocation and licensing
+approval as an established rival. Fazenda Cerrado, smaller and newer,
+fights both giants just for a toehold. The Patchwork's own
+smallholders get squeezed by whichever way that fight goes, and
+Sari Harvest, Khadi Works, and Doufang all depend on growing space
+none of the four bigger players are inclined to give up. Four real
+interests, one finite grid — the actual daily texture underneath the
+licensing grievance already established below, not an abstraction.
+
+**Worth being explicit about the register all of this stays in:
+surface-level economic tension, not upheaval.** Every fault line
+above is business friction (corporate rivals fighting over licensing
+and dome allocation) or a reasonable ask moving through ordinary
+channels (the Patchwork's own push for proportional representation,
+already established as loyal and political, not separatist) — the
+normal friction of a functioning, prosperous economy, not a
+simmering fuse. That's deliberate, and the real point of contrast
+with Ceres: Ganymede's population is genuinely content, not
+performing contentment, and nothing here is meant to erode that.
+
+**Every dome and underhab has an administrator — plain,
+bureaucratic, and deliberately unromantic, matching the same naming
+register as the numbered grid itself.** Belters and residents alike
+just call the post **the Admin**, a flat functional title doing for
+local authority exactly what "Ag Dome W-3-12" already does for
+geography — a sharp, deliberate contrast with Ceres's own
+dynastic-flavored Hetman/Warden/Rada vocabulary, which Ganymede has
+no cultural reason to reach for.
+
+**Population is mixed throughout rather than self-sorted by
+heritage** — institutional recruitment, not organic chain migration,
+produces a genuinely different settlement pattern from Ceres's own
+heritage-coded cans (above). The real fault line runs by *age and
+ring* instead: the oldest rings around Heinlein Dome hold the
+established core (the Patchwork included), while the newest outer
+rings, built later under Big Ag's already-consolidated licensing
+regime, house the moon's more recent arrivals — real but mild status
+friction between old core and new edge, an "old guard versus
+newcomer" texture rather than anything sharper.
+
+**A third dome type, distinct from both Big Ag's production domes and
+the Patchwork's own sub-plots: research domes, run by botanists
+rather than croppers.** The UN/Earth research institutions already
+develop the proprietary seed stock and growth-medium chemistry
+Greenhollow licenses out (above) — giving that apparatus actual
+physical domes, staffed by scientists rather than working farmers,
+just places a body on ground that was already accounted for on
+paper. The Admin still holds the formal, bureaucratic contact role
+even here; real operational weight sits elsewhere, below.
+
+**Dome space is the heart and soul of everything on Ganymede** — not
+a figure of speech, the actual organizing fact underneath every
+tension already named: so much to grow, so little grid to grow it
+in, and every institution below exists because that scarcity needs
+real adjudication rather than being left to settle itself.
+
+**A real, minimal escalation ladder, not a new government:** each
+dome's own **Registrar** keeps the actual records — who holds rights
+to this plot, this license, this season's seed loan — reporting to
+the dome's **Admin** (above), who sets local rules within whatever
+the TGC's own charter allows. Above that, a standing **Board of
+Trustees** adjudicates real property and dome-rights disputes between
+parties an Admin can't settle alone. Anything bigger gets kicked
+upstairs from there — to **Threshold Arbitration**, already
+established as carrying a disproportionate share of Commission
+disputes, and only past that to the **TGC** itself. Four rungs, each
+one already justified by something on the books, not a new
+bureaucracy invented from nothing.
+
+**The Vault Master, and the office is a genuinely big deal — the
+single most consequential seat on the whole moon.** Underneath every
+dome's own local storage (practical, decentralized, this season's
+working stock) sits one centralized master seed vault, sited deep in
+Ganymede's own ice crust — genuine geology already established
+(above), naturally and permanently cold, a far better real site than
+Svalbard's own partial permafrost. Once several ag giants exist
+instead of one (above), the vault stops being simple: it holds
+**Greenhollow's own proprietary lines, Riverstone's competing ones,
+Fazenda Cerrado's coffee varieties, genuine public-domain heirloom
+stock dating to the original settlement (India's founding tunnel
+crops, the Patchwork's own Southeast Asian rice, tobacco, and hemp,
+owned by no corporation at all), and new experimental varieties still
+years from commercial licensing** — several corporations' real
+proprietary property, sitting in the same physical facility, each
+needing to trust the others can't simply walk off with it. That
+makes the Vault Master's office necessarily neutral — a TGC-chartered
+trust, not a Greenhollow employee, the only way competing ag giants
+would ever accept a shared custodian at all — with a real staff
+under them: tracking exact quantities, enforcing seed-loan kickback
+percentages each harvest (the same per-season-license leverage
+Greenhollow already holds over crops, now extended to what's grown
+from), and keeping each company's own lines provably separate from
+its rivals'. A real target in its own right — corporate espionage via
+the vault itself, a quantity record quietly falsified to hide a
+missed kickback, or a push to treat the heirloom public-domain stock
+as just more proprietary inventory — not background institutional
+color.
+
+**New domes get seed stock as a standing rule, not an ad hoc
+negotiation:** an initial loan from the vault at founding, licensed
+through whichever company's line the dome is growing (or drawn from
+the public-domain heirloom stock, if it's Patchwork-bound), with a
+fixed kickback percentage owed back to the vault each harvest to
+replenish it. Miss the kickback, risk the license — the same real
+deadline pressure already established for crop licensing generally,
+just applied one layer down.
+
 ## A second medical pillar: gestation, and a gentler rung on the rehab ladder
 
 **Ganymede's own radiation protection is genuinely triple-layered**,
@@ -348,9 +555,22 @@ on, reused deliberately rather than invented fresh, because it's
 exactly the kind of argument that sounds principled regardless of who's
 actually making it.
 
-**Not everyone making that argument is being principled.** A quiet
-influence campaign against the drilling project, funded and run
-through outside channels, traces back to Saturn — specifically,
+**The pro-drilling rebuttal flips the exact same precedent, and it's
+just as cynically convenient as the naysayer version.** *Jupiter's
+own system already has one fully protected ocean at Europa — that's
+the system doing its real conservation duty, so Ganymede's own water
+table doesn't owe anyone a second one.* The actual shape of a very
+real kind of environmental-policy argument (we already protect X,
+isn't that enough), self-serving in exactly the same way regardless
+of which side deploys it — Terebra and whoever stands to profit from
+the drilling going through have every reason to reach for it, and it
+sounds just as principled as the naysayer version right up until you
+notice who's making it.
+
+**Not everyone making the naysayer argument is being principled
+either.** A quiet influence campaign against the drilling project,
+funded and run through outside channels, traces back to Saturn —
+specifically,
 plausibly, through a Lowland merchant house's own outside contacts
 (House Dalreoch is the natural conduit, given its already-established
 role brokering Saturn's atmospheric-consortium trade,
@@ -484,6 +704,18 @@ setting already runs on everywhere else.
   structure (posthumously honored once named, above), whoever actually
   bottles Heinlein Reserve, and Muller Center's own lead — all added to
   `people-pass-queue.md`.
+- Also unnamed: any specific dome or underhab's own Admin or
+  Registrar, a Board of Trustees member, the Patchwork's
+  sharecropper-cooperative organizers, Fazenda Cerrado's and Sari
+  Harvest's and Khadi Works's and Doufang's own founders, and —
+  plausibly the single highest-value unnamed role on the whole
+  moon — **the Vault Master** themselves, plus whoever actually
+  staffs them, all natural future roles, added to
+  `people-pass-queue.md`.
+- Whether the old-core/new-edge status friction between the oldest
+  rings and the newest outer ones ever sharpens into something more
+  than mild is deliberately left open — surface-level by design for
+  now, not guaranteed to stay that way forever.
 - Whether the native water drilling project actually succeeds, and
   what that does to Jupiter/Saturn's own mutual dependency if it does,
   is deliberately left open rather than resolved here.

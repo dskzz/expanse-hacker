@@ -836,7 +836,37 @@ any existing or future name that turns out just as hard to place.
   single sharpest everyday local grievance — the best food getting
   licensed away to off-world buyers rather than reaching Ganymede's own
   table — alongside loyal, Proportionality-Caucus-shaped political
-  opposition rather than anything separatist.
+  opposition rather than anything separatist. Substantially expanded
+  again: a second named dome, **the Garden** (India's own tea, real
+  "tea garden" terminology, plus a smaller Chinese Longjing offshoot);
+  a genuine Southeast Asian population arriving in Ganymede's own
+  early settlement window, anchoring a third dome, **the Paddy**
+  (rice, **tuak**); a real Big Ag/smallholder class divide
+  concentrated in **the Patchwork** — the *oldest* rings around
+  Heinlein Dome, not one quadrant, growing **tobacco** and dual-use
+  **hemp** as real low-nutrition cash crops, the actual historical
+  sharecropper trap; three new founder-coded manufacturers turning
+  those crops into real economic weight (**Sari Harvest**, **Khadi
+  Works** — a traditional, small-scale hemp-textile maker distinct
+  from Verdant Loom's own high-tech performance fabrics,
+  `corporations.md` — and **Doufang**); a genuine Brazilian-founded
+  coffee grower, **Fazenda Cerrado**; and Riverstone Agritech, already
+  on the books but never used, now explicitly North American-founded.
+  A real, minimal governance ladder for all of it — Registrar, under
+  the Admin (plain, deliberately unromantic, unlike Ceres's own
+  dynastic titles), under a Board of Trustees, under Threshold
+  Arbitration, under the TGC — plus the single highest-stakes seat on
+  the moon: the **Vault Master**, neutral custodian of a centralized
+  seed vault (sited in Ganymede's own ice crust) holding multiple ag
+  giants' competing proprietary lines alongside public-domain heirloom
+  stock and unlicensed experimental varieties, enforcing seed-loan
+  kickbacks the same way Greenhollow's own crop licensing already
+  works. The native-water drilling fight now runs both ways — the
+  already-established Europa-precedent naysayer argument, and its
+  exact mirror, a pro-drilling rebuttal that Jupiter's system already
+  protects one ocean so Ganymede's own doesn't owe a second. All of
+  it deliberately kept at surface-level economic tension, not
+  upheaval — the explicit point of contrast with Ceres.
 - **`corporations.md`** — the full corporate landscape: 39 sectors,
   ~50+ companies, the Sol Industrial Trust, the Rockline Compact, the
   passive giants (Bedrock/Longview), credit raters, hidden ownership,
