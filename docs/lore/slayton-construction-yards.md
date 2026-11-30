@@ -402,7 +402,20 @@ have:**
 - **A sensor and traffic control platform**, the south trunk's own
   terminal end — the genuinely necessary eyes for a station whose
   entire economic identity rests on being where everyone's traffic
-  already crosses.
+  already crosses. Backed by a distributed **Spotter network** — small
+  detection-and-tracking satellites, plainly designated DT-01 and up,
+  reporting straight into Traffic Control — because the Kirkwood gap
+  is only *relatively* cleared, not swept empty, and a crossroads
+  watching this much traffic cross through genuinely can't rely on
+  one platform doing all the looking.
+- **An independent Breaker fleet**, not Lodestar's own — small
+  contractor outfits (designated AB-01 and up, same plain register)
+  working the denser rock just outside the cleared gap and selling
+  raw broken material straight into the industrial rings' own light
+  refining operation (above). A real commercial relationship rather
+  than a captive mining fleet, the same market logic already running
+  through everything else here — Slayton's light refining was never
+  big enough to need owning its own source, just reliable sellers.
 - **Low-g sports and recreation**, sited nearer a can's own spin axis
   where effective gravity drops toward zero — the classic, genuinely
   real spin-habitat perk, not wasted space.
@@ -840,6 +853,10 @@ competing with everywhere else for population rather than just labor.
   other locations actually have one, and who operates the general
   technology/ad-space business behind them system-wide, is open for
   whenever a scenario or another location's revisit pass needs it.
+- No specific Breaker crews or Spotter network operators are named
+  yet, and no count of how many of each are currently active — open
+  for whenever a scenario needs a specific contractor, added to
+  `people-pass-queue.md`.
 - Whether the Clean Slate's final passenger manifest, once selection
   closes, matches its official intake list — deliberately left open,
   the single sharpest live hook this file produces. A natural

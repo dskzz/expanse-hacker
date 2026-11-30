@@ -164,6 +164,13 @@ finished prose.
   the other side's own star team. Get hired to actually do it, or
   hired by either Division to make sure nobody does.
   (`slayton-construction-yards.md`)
+- **First claim on a good rock.** Two independent Breaker crews both
+  want the same especially rich find just outside the cleared gap,
+  and the industrial rings' own light refining operation only has
+  room to buy from one of them this cycle. Get hired to sabotage a
+  rival crew's claim filing, or hired by whichever crew got there
+  first to make sure the paperwork actually holds up.
+  (`slayton-construction-yards.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
   the ASA-aligned worker councils actually running the rock day to

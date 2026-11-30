@@ -145,9 +145,9 @@ here).
   both the Yard and Port Division Managers, any individual Hab Super,
   the Industrial Rings Director, the Cargo Yard Director, the
   Docks/Tug Operations Director, either Division's own mediation
-  panel members, the Residents' Council's current elected seats, and
+  panel members, the Residents' Council's current elected seats,
   whoever currently represents the UN/MDR/H&V sponsors' own interests
-  on-site.
+  on-site, and any specific Breaker crew or Spotter network operator.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the

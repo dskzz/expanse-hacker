@@ -407,7 +407,13 @@ any existing or future name that turns out just as hard to place.
   (vacuum has nothing to scatter light off), the slang just outran
   the mechanism — with Slayton's own sited neutrally at the original
   wheel, cycling the Crossroads of Sol tagline, Trunk Series
-  schedules, and the Clean Slate's own build progress.
+  schedules, and the Clean Slate's own build progress. Also now: a
+  Spotter network (small detection/tracking satellites reporting into
+  Traffic Control, since the Kirkwood gap is only relatively cleared)
+  and an independent Breaker fleet (small contractors working the
+  denser rock just outside the gap, selling raw material into the
+  industrial rings — a real commercial relationship, not a captive
+  mining fleet).
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
