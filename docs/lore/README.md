@@ -894,8 +894,17 @@ any existing or future name that turns out just as hard to place.
   nobody else wanted and deliberately subdivided them back into
   Patchwork-style smallholding, and whose hand-woven flax scarves have
   become genuinely, legendarily famous purely by word of mouth — the
-  one textile on the whole moon nobody's actually trying to sell.
-  Substantially expanded again: a second named dome, **the Garden** (India's own tea, real
+  one textile on the whole moon nobody's actually trying to sell. Also
+  now: a reusable mechanic, the substandard-infrastructure arc
+  (`flashpoints.md`) — three deployable stages from active
+  undercutting through notoriously shoddy to actual collapse, first
+  used at the mildest stage with **Ganymede Dome Works** and its
+  cheaper rival **Quickshell Construction** competing for new-ring
+  dome contracts, plus a standing **Dome Safety Inspector** post,
+  kept deliberately mild to match Ganymede's own locked-in surface-
+  tension register — the harsher stages flagged for deployment
+  elsewhere (Ceres's lawless outer ring/Downtown, a natural fit)
+  rather than used here. Substantially expanded again: a second named dome, **the Garden** (India's own tea, real
   "tea garden" terminology, plus a smaller Chinese Longjing offshoot);
   a genuine Southeast Asian population arriving in Ganymede's own
   early settlement window, anchoring a third dome, **the Paddy**

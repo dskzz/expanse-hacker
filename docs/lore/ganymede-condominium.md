@@ -491,6 +491,28 @@ geography — a sharp, deliberate contrast with Ceres's own
 dynastic-flavored Hetman/Warden/Rada vocabulary, which Ganymede has
 no cultural reason to reach for.
 
+**Somebody actually builds all these domes, and that's its own real
+competitive pressure, not a one-time fact about Ganymede's founding.**
+The grid keeps growing — new outer rings get built, licensed, and
+occupied on an ongoing basis — so dome construction is a standing
+industry, not a closed chapter. **Ganymede Dome Works** is the
+original, established contractor, plain and bureaucratic-sounding by
+the same naming logic as everything else here, dating back toward the
+moon's own early buildout. It no longer holds the field alone: a
+newer, cheaper rival — **Quickshell Construction** — undercuts it on
+price for new-ring contracts, real competitive pressure rather than
+background color. Nothing has actually failed yet; this stays at the
+level of normal, surface-tension business friction, the same register
+as the rest of Ganymede's economic fault lines. But undercutting on
+price in habitat construction is exactly the kind of real-world
+pressure that has caused real disasters elsewhere, and a **Dome
+Safety Inspector** — a standing TGC-chartered post, under the same
+plain naming register as the Admin and the Registrar — exists
+precisely because everyone already knows that. Inspection records and
+compliance certificates are the actual mechanism, and mechanisms like
+that are exactly the kind of thing worth forging, burying, or
+stealing.
+
 **Population is mixed throughout rather than self-sorted by
 heritage** — institutional recruitment, not organic chain migration,
 produces a genuinely different settlement pattern from Ceres's own

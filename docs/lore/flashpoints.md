@@ -81,6 +81,19 @@ succession landing badly would each be a real, specific way the
 arrangement could crack — not background institutional color, the
 single highest-stakes espionage target on the whole moon.
 
+### Ganymede Dome Works vs. Quickshell: habitat construction's own undercutting
+
+Home file: `ganymede-condominium.md`. Stage one of a reusable pattern
+(see the note at the end of this file): real competitive pressure in
+dome construction, nothing failed yet. Ganymede Dome Works is the
+original, established contractor; Quickshell Construction undercuts
+it on price for new-ring contracts. A Dome Safety Inspector exists
+precisely because everyone already knows what undercutting in habitat
+construction can lead to elsewhere. Inspection records and compliance
+certificates are the actual mechanism — forgeable, buriable, stealable
+— kept deliberately at surface-tension severity to match the rest of
+Ganymede's register, not a disaster waiting to be revealed.
+
 ### The Europa Allocation Council's quota fight
 
 Home file: `europa.md`. A resource-and-science fight, not a
@@ -588,3 +601,32 @@ present-day reason Saturn's own atmospheric skimming operation
 proportion to how remote the place is — a smaller reservoir than
 Jupiter's, but the one gas giant where the extraction economics
 already work.
+
+## A reusable mechanic: the substandard-infrastructure arc
+
+Not tied to one location — a dial, not a fixed outcome, for any
+dome-, can-, or hab-based settlement in this corpus. Real history
+backs it hard (Grenfell's cladding, the post-earthquake "tofu-dreg"
+construction scandals, Surfside): cut corners in habitat construction
+stay invisible until they aren't. Three stages, deployable at
+whatever severity a given location's established register can
+actually carry:
+
+1. **Active undercutting.** Multiple contractors compete on price,
+   legally compliant but cutting every margin they can. Nothing's
+   failed. First deployment: Ganymede Dome Works vs. Quickshell
+   Construction, above — chosen deliberately mild to match Ganymede's
+   own locked-in surface-tension register.
+2. **Notoriously shoddy.** One builder's reputation is an open
+   secret; inspections exist but are underfunded or quietly captured.
+3. **Actual collapse.** The reckoning already happened somewhere, and
+   the live question is who gets blamed versus who's actually
+   responsible.
+
+The same three stages apply just as well to environmental/life-
+support systems as to structural habitat construction — a different
+system being cut, same arc. Ceres's outer ring/Downtown — already
+established as lawless, with no judiciary (`ceres.md`) — is the
+natural first candidate for stage two or three whenever that gets
+built out; not written in yet, flagged here so the connection isn't
+lost before it happens.

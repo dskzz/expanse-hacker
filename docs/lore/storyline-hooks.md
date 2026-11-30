@@ -33,6 +33,12 @@ finished prose.
   space — or get hired by the Patchwork itself to prove the record
   was faked. Big Ag versus small landholders, paperwork standing in
   for a gun. (`ganymede-condominium.md`)
+- **Pencil-whipped.** Quickshell Construction wants a Dome Safety
+  Inspector to sign off on a new-ring dome that cut real corners to
+  win the contract on price. Get hired to forge the inspection record
+  — or hired by Ganymede Dome Works, a rival inspector, or the TGC
+  itself to prove it was faked before anyone's actually living in it.
+  (`ganymede-condominium.md`)
 - **A hole in the Vault.** Corporate espionage against a rival's
   proprietary seed line inside the vault, or exposing (or covering
   up) a falsified quantity record there — the single highest-stakes

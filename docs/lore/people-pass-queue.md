@@ -127,6 +127,9 @@ here).
 - **The Husbanders** (`ganymede-condominium.md`) — their own elder or
   sect leader, and whoever first carried their flax scarves off-moon
   and started the word-of-mouth fame.
+- **Ganymede's dome construction** (`ganymede-condominium.md`) —
+  Ganymede Dome Works' and Quickshell Construction's own founders,
+  and whoever currently holds the Dome Safety Inspector post.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the
