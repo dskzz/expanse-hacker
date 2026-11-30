@@ -269,22 +269,30 @@ separation from both.
 
 **The first north junction's four remaining, perpendicular arms are
 habitat — and the arms themselves tell two different eras of
-engineering.** Each hab arm started, decades back, as a simple single
-line of chained modules extending outward, one after another — early,
-cautious construction, the oldest visible engineering choice on the
-station after the original wheel itself. Later growth switched to a
-denser pattern once Slayton had the money and the proven expertise to
-build it that way: a six-way hub partway down an arm, branching into
-four more radiating cans, sometimes branching again further out — the
-same real urban-growth logic any real city eventually adopts once
-simple extension stops being the efficient way to add capacity. The
-switch from single-file chaining to branching hubs is itself a real,
-visible timeline, a building's own construction era written into its
-shape rather than asserted in a placard.
+engineering.** Each arm started, decades back, as the simplest
+possible extension: 1 to 3 modules sitting directly in a row off the
+trunk, perpendicular to it, close to the junction — early, cautious
+construction, the oldest visible engineering choice on the station
+after the original wheel itself. Later growth didn't just keep
+extending that same line outward. It repeated the original wheel's
+own design instead: a set of four complete miniature wheel-and-spoke
+assemblies — each with its own small ring, spokes, and perpendicular
+hub shaft, built the same way as the founding wheel itself — mounted
+parallel to each other farther out along the arm, a bundle of
+small wheels rather than cans radiating from one point. The same
+real logic as the original hub being copied outward rather than
+reinvented (above), just applied at the scale of a whole arm instead
+of the whole station. The switch from a short direct line to a
+parallel bundle of wheels is itself a real, visible timeline, a
+building's own construction era written into its shape rather than
+asserted in a placard.
 
 **South: a second hab hub set, then the station's own eyes, framed
 by its real economic engine.** The hub's south pole leads out through
-its own hab hub set and a second power generation spoke into another
+its own hab hub set — the same two-stage growth pattern as the north
+arms (above): a short direct line of modules close to the hub first,
+then a set of four parallel miniature wheel-and-spoke assemblies
+farther out — and a second power generation spoke into another
 six-way junction. This one's terminal end, the station's furthest
 point south, is a sensor and traffic control platform — the genuinely
 necessary eyes for a station that calls itself the Crossroads of Sol
