@@ -138,8 +138,10 @@ here).
   Ceres.
 - **Slayton Construction Yards** (`slayton-construction-yards.md`) —
   whoever actually runs Lodestar's own board, the Clean Slate's own
-  chief engineer or project lead, and whoever currently represents
-  the UN/MDR/H&V sponsors' own interests on-site.
+  chief engineer or project lead, whoever currently represents the
+  UN/MDR/H&V sponsors' own interests on-site, whoever runs the
+  station's own trauma center, and whoever built or now manages the
+  housing cylinder if distinct from Voss's own office.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the

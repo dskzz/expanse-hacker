@@ -320,7 +320,22 @@ any existing or future name that turns out just as hard to place.
   Cole Spindle Works subcontracting tie (Ceres's own early
   spin-habitat modules) resolved without forcing a partnership; and
   the VARS/Voss surname coincidence kept deliberately, same logic as
-  Hetman/Hauptmann.
+  Hetman/Hauptmann. Revisited again the same day into a genuine
+  destination, not just a shipyard: now colloquially **Slayton
+  Station**, "**the Crossroads of Sol**," the 2:1 gap's own real
+  position (the outermost major Kirkwood gap) making it a constant
+  gateway to Jupiter but only a cyclical one to Saturn, tied to the
+  already-established ~20-year Jupiter/Saturn conjunction mechanic.
+  Now also: low tax, modern/clean-coded, a trauma center with a real
+  workplace-safety reason before it's a civic amenity, and genuine
+  consumer-goods depth all falling out of three decades of real
+  success; a low-g housing cylinder at 0.3–0.5g (genuinely easier to
+  engineer than Ceres's own 0.75g Cole Standard, not harder, plus a
+  real in-universe reason to want the lower number); low-g factories
+  (ZBLAN fiber-optic manufacturing), a major comms relay hub, repair
+  slips, schools, a concert hall, and light supplementary ore
+  refining. Explicitly named as Vishvakarma's own Belt-ward mirror
+  (Earth-ward vs. Belt-ward, same basic shape).
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
