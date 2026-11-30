@@ -684,10 +684,57 @@ kind of team, sponsored by the plant); Port Division runs a
 club-and-promotion system instead, the same real logic as European
 football's own club culture, itself historically strongest in real
 dockside and working-port cities for the same reason it would be
-here. Games plausibly take real advantage of each home hab's own
-chosen gravity — a different home-field edge for every venue, not
-just a backdrop. No specific teams or league names pinned down yet,
-left open for whenever a scenario actually wants one.
+here. Both Divisions actually run leagues in both sports below — the
+same real shape as hockey and baseball across the US/Canada border,
+both played seriously on both sides, cultural center of gravity
+still clearly on one side each.
+
+**Vac-ball: Yard Division's own signature sport, and a genuinely
+different game from Earth baseball rather than a reskin of it.**
+Played in a near-vacuum arena — thin enough (comparable to Mars's
+own real atmosphere, under 1% of sea-level pressure) that aerodynamic
+forces on the ball are negligible, but not a true hard vacuum, which
+would make any seal failure instantly catastrophic and require
+zero-margin suits. The real mechanical consequences are the whole
+point: no air means no Magnus effect, so curveballs, sliders, and
+every other breaking pitch simply can't exist — pitching becomes
+pure velocity and location, batting becomes pure timing against a
+predictable gravity-only arc. No drag means a well-hit ball travels
+far beyond any Earth stadium; Yard's own denser, re-speced ball and
+bat (the same real logic softball uses a different ball/bat profile
+than baseball for a different distance target) bring that back into
+a strategically interesting range rather than making every hit a
+trivial home run. **Built at 0.3g** — reusing a gravity the station's
+own hab arms already run at rather than engineering a bespoke
+target — for the real signature play this whole sport is actually
+built around: a fifteen-foot leaping catch off the field, a mid-air
+turn, and a whip to first while the fielder is still floating back
+down. Thin enough atmosphere that sound still arrives, but wrong —
+flatter, faster, with none of a real atmosphere's resonance, eerier
+than true silence because it's sound that should be normal and
+isn't. Played in real pressure-suit uniforms, team colors and logos
+built into the suit panels themselves rather than a jersey layered
+over gear, catchers visibly bulkier and more reinforced given what
+they're catching at close range — genuine room for teams to compete
+on suit design as its own bragging right.
+
+**The real reason the preference splits the way it does: it's each
+side's own day job, recreational.** Yard's own workforce already
+lives in pressure suits doing real hull and exterior fabrication
+work, so vac-ball is a natural extension of a competency they
+already have. Port's own workforce already does real 3D maneuvering
+for a living — tug-drone piloting, zero-g cargo handling — so
+zero-g lacrosse (above) is the same thing for them. Not an arbitrary
+cultural assignment; each side's favorite sport is secretly a
+recreational version of what they already do for work.
+
+**The rivalry has a real name: the Trunk Series** — reusing the
+station's own established trunk vocabulary rather than inventing
+something unrelated, the same shape as a real Subway Series. An
+annual cross-Division championship, best Yard team against best Port
+team, in whichever sport is in season. No specific teams or league
+names pinned down yet, left open for whenever a scenario actually
+wants one.
 
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,

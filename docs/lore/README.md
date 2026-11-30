@@ -388,8 +388,20 @@ any existing or future name that turns out just as hard to place.
   Control; and a matching justice spectrum (Hab Super → Division
   mediation panel → Residents' Council → Threshold Arbitration).
   Biggest manifestation of Yardsider/Portsider rivalry turns out to
-  be sports, not politics — Yard Division's own baseball-style farm
-  system versus Port Division's football-style clubs.
+  be sports, not politics, with two real sports rather than
+  organizational metaphors: **vac-ball**, Yard Division's own
+  signature game, a near-vacuum, 0.3g, genuinely different sport from
+  Earth baseball (no breaking pitches, re-speced ball and bat,
+  fifteen-foot leaping catches, pressure-suit uniforms, an eerie
+  thin-and-wrong version of sound rather than true silence); and
+  zero-g 3D lacrosse, Port Division's own, played in open volume
+  rather than on a field. Each side's preference is secretly a
+  recreational version of its own day job (Yard already lives in
+  pressure suits for hull work, Port already does real 3D
+  maneuvering for tug and cargo work), both Divisions run leagues in
+  both sports the same way the US and Canada both have real hockey
+  and baseball leagues, and the annual cross-Division championship
+  has a name: **the Trunk Series**.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.

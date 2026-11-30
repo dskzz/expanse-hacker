@@ -151,12 +151,18 @@ finished prose.
   speaks for Slayton. Get hired by either campaign to dig up real
   dirt, or by Voss himself to keep it from turning into more than
   needling. (`slayton-construction-yards.md`)
-- **Fixing the feeder system.** A Yard Division baseball-style farm
-  team and a Port Division football-style club are both fighting for
-  the same hab set's own loyalty and the same scarce low-g arena
-  time. Get hired to throw a game, expose a fixed one, or settle
-  which side actually gets the slot — the biggest rivalry on the
-  station, running entirely through sports instead of politics.
+- **Fixing the feeder system.** A Yard vac-ball farm team and a Port
+  zero-g lacrosse club are both fighting for the same hab set's own
+  loyalty and the same scarce arena time. Get hired to throw a game,
+  expose a fixed one, or settle which side actually gets the slot —
+  the biggest rivalry on the station, running entirely through sports
+  instead of politics. (`slayton-construction-yards.md`)
+- **A seal nobody's supposed to touch before the Trunk Series.** A
+  vac-ball arena runs on a real pressure margin that's safe precisely
+  because nobody tampers with it — and the Trunk Series championship
+  is exactly when sabotaging that margin would do the most damage to
+  the other side's own star team. Get hired to actually do it, or
+  hired by either Division to make sure nobody does.
   (`slayton-construction-yards.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
