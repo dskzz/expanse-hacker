@@ -366,12 +366,18 @@ any existing or future name that turns out just as hard to place.
   then the shipyard itself as the trunk's terminal end; south into a
   second hab hub set then a sensor/traffic control platform, flanked
   by docks/tug-drone berths and a real seaport-style cargo yard.
-  Total population resolved at **100,000–150,000** — Newport News-
-  tier, not Groton-tier, a fifth to a third of it working the yard
-  and industrial rings directly — deliberately short of Ceres's or
-  Ganymede's own scale. Old-vs-new-cans texture is now literally
-  visible rather than asserted: distance from the original wheel is
-  age, construction technique included.
+  Total population resolved at **100,000–150,000** (open-ended, not a
+  ceiling) — Newport News-tier, not Groton-tier, a fifth to a third
+  of it working the yard and industrial rings directly — deliberately
+  short of Ceres's or Ganymede's own scale. Old-vs-new-cans texture is
+  now literally visible rather than asserted: distance from the
+  original wheel is age, construction technique included. A second,
+  independent culture axis followed: **Yardsiders** (north trunk,
+  inward-facing, Lodestar-tied, trade-proud) versus **Portsiders**
+  (south trunk, cosmopolitan, the natural home of the cargo yard's
+  own transient-crew nightlife and the Residents' Council's own
+  constituency) — a different split than old-vs-new, not a
+  restatement of it, kept at the same mild, needling register.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.

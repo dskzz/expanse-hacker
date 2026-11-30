@@ -144,6 +144,13 @@ finished prose.
   slip something through the yard without the Yard Watch noticing,
   or hired by the Watch to find out what's already been slipping
   through for a while. (`slayton-construction-yards.md`)
+- **Yard versus Port.** A Yardsider-coded candidate and a Portsider-
+  coded candidate both want the same open Residents' Council seat,
+  and it's quietly turning into a referendum on whether Lodestar's
+  own employees or the independent dock-and-cargo economy actually
+  speaks for Slayton. Get hired by either campaign to dig up real
+  dirt, or by Voss himself to keep it from turning into more than
+  needling. (`slayton-construction-yards.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
   the ASA-aligned worker councils actually running the rock day to

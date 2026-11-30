@@ -562,6 +562,52 @@ technique included, not just mutual resentment asserted in the
 abstract — mild, real, deliberately never sharper than that, the
 same surface-tension register this whole revisit has stayed inside.
 
+## Yardsiders and Portsiders: a second, independent culture split
+
+**Old-versus-new runs by distance from the original wheel. This one
+runs by which trunk you actually live next to, and it's a genuinely
+different axis — not a restatement of the same divide.** The north
+trunk's hab arms sit directly against the industrial rings and the
+yard itself; the south trunk's hab hub set sits against the docks,
+the tug-drone berths, and the light industry that actually services
+transient ship traffic rather than building anything heavy. Two
+different economies, lived daily, produce two real, mild cultural
+identities rather than one uniform Slayton population — the honest
+version of what a station this size and this old would actually grow
+into.
+
+**Yardsiders, north trunk: inward-facing, trade-proud, the station's
+original identity.** Heavy fabrication and shipbuilding, Lodestar
+employment the norm rather than the exception, real multigenerational
+craft pride — the same culture that built Slayton's reputation before
+any of this was a destination, now literally housed next to the
+industrial rings and the yard that earned it. More instinctively
+loyal to Voss and Lodestar's own existing authority, the same real
+logic as any trade-proud workforce whose own standing is tied
+directly to the company's.
+
+**Portsiders, south trunk: outward-facing, cosmopolitan, the
+Crossroads' own living culture.** Cargo-yard work, tug-drone
+operation, ship provisioning and small-craft upkeep — light,
+service-facing industry rather than heavy fabrication, and far less
+tied to direct Lodestar employment. Constant daily exposure to
+transient crews and traders passing through the cargo yard and the
+docks produces a genuinely more cosmopolitan, stranger-friendly
+culture — the real source of the bars, brothels, and frontier
+nightlife already established (above), concentrated here rather than
+evenly spread station-wide. Less tied to Lodestar directly, and
+accordingly the natural base of the Residents' Council's own
+constituency (above) — not a formal rule, just where that population
+actually lives.
+
+**Mild, real, and exactly the same register as everything else in
+this file.** Yardsiders and Portsiders needle each other — real
+dockworker-versus-shipbuilder rivalry has its own long, genuine
+history elsewhere — without either side's identity sharpening into
+anything like Ceres's own city-states. Two cultures sharing one
+Residents' Council, one Executive Officer, and one justice system,
+not two governments.
+
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
 not conflict.** The same classic, real company-town friction applies
@@ -603,7 +649,14 @@ competing with everywhere else for population rather than just labor.
   specifically rather than just "an arm" or "a can."
 - Exact module and branch counts per arm are deliberately left loose
   rather than pinned to a precise count, same practice already used
-  for Ganymede's own dome count.
+  for Ganymede's own dome count. Population growth is deliberately
+  left open-ended rather than capped at 100,000–150,000 — the real
+  in-house expansion capacity (above) means this number is a current
+  snapshot, not a ceiling.
+- Whether Yardsider/Portsider identity ever hardens into anything
+  more organized than mutual needling — informal blocs inside the
+  Residents' Council, a distinct slang or accent after two centuries
+  apart — is deliberately left open rather than decided here.
 - Resolved: the Residents' Council exists, with real consultative
   weight but no binding authority over Lodestar's board. Still
   deliberately open: whether a future Executive Officer with less of
