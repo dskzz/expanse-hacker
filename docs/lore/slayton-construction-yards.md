@@ -354,7 +354,7 @@ billboard, bright enough to read the station's own name off from a
 real distance out.** Satellite-mounted display panels doing this
 exist all over Sol, wherever enough traffic or population justifies
 one — a real, common piece of system-wide infrastructure, not
-something unique to Slayton. Everyone calls them "holo-boards" or
+something unique to Slayton. Everyone calls them "holoboards" or
 just "the holograms," which is a real, loose piece of everyday
 language outrunning the actual mechanism: true freestanding light in
 vacuum has nothing to scatter off, so what's actually up there is an
@@ -835,7 +835,7 @@ competing with everywhere else for population rather than just labor.
 
 ## Open threads
 
-- Orbital billboards ("holo-boards") are now established as a real,
+- Orbital billboards ("holoboards") are now established as a real,
   system-wide piece of infrastructure, not unique to Slayton — which
   other locations actually have one, and who operates the general
   technology/ad-space business behind them system-wide, is open for
