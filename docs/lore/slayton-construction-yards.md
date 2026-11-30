@@ -420,7 +420,7 @@ the way the real Slayton/Slayton naming clash was; it's a small,
 plausible texture of a setting this populated; not worth forcing a
 connection where none exists.
 
-## Politics: corporate, self-contained, and armed enough to matter
+## Politics: a corporatist ladder, township to state
 
 **Slayton runs under its own auspices, and that's not new — it's
 just finally explicit.** The same practical reach that made it
@@ -428,62 +428,116 @@ corporate-by-default at founding (above) still holds: neither the UN
 nor MDR actually administers the place, the Frontier Opportunity
 Program is a funded relationship with Lodestar's own chosen manager,
 not a jurisdiction. A company town in the oldest, most literal sense,
-not a political entity pretending otherwise.
+not a political entity pretending otherwise — but a company town this
+large needs real structure, and the honest way to build it is the
+same township-county-state shape any population this size actually
+produces, with corporate vocabulary standing in for civic vocabulary
+at every tier except one.
 
-**The actual ladder, short and plain by design:**
+**The full ladder:**
 
-1. **Lodestar's board** — distant, ultimate ownership and policy
-   authority, the same real relationship already established (above).
-   Sets the broad rules, doesn't run daily life.
-2. **Elias Voss, Executive Officer** — the deliberate title, not
-   "Administrator" or "Governor": a ship/yard-culture naming choice
-   that puts even the top on-site authority in a subordinate-sounding
-   seat, because formally he is one — real authority sits with the
-   distant board, same as it always has, and the nautical title is
-   Slayton's own honest way of saying so out loud rather than
-   dressing Voss up as more sovereign than he actually is. In
-   practice, thirty years of earned trust mean the board rarely
-   overrules him.
-3. **Department heads under Voss** — Yard operations, the Yard
-   Watch/Flotilla command, the trauma center, and the rest, each
-   real but unnamed (`people-pass-queue.md`).
-4. **The Residents' Council** — the real, if limited, answer to the
-   "growing case for actual voice" question (below): elected informally
-   from Slayton's own non-Lodestar population, with a standing seat at
-   Voss's own table and real consultation rights on housing allocation,
-   new-can priorities, and Yard Watch conduct. No formal veto over
-   Lodestar's board and no binding legal authority — advisory with real
-   informal weight, because Voss treats it as real, not because it's
-   written anywhere that he has to. Deliberately left open how far that
-   goes if a future Executive Officer treats it with less respect than
-   Voss does.
+- **Lodestar's Board** — distant, ultimate ownership. Appoints Voss.
+  Sets the broad rules, doesn't run daily life.
+- **Elias Voss, Executive Officer** — the "state" seat, at the
+  original wheel. Appointed by the Board, no fixed term — in
+  practice indefinite, thirty years of earned trust meaning the
+  Board rarely overrules him. The deliberate title itself: not
+  "Administrator" or "Governor," a ship/yard-culture naming choice
+  that puts even the top on-site authority in a formally subordinate
+  seat, because that's honestly where real authority sits.
+- **Voss's own senior staff**, all Voss-appointed except one:
+  - **CFO** — station finances (shipbuilding contracts, cargo
+    tariffs, the hab-arm real-estate economy, the low-tax model's own
+    numbers) — **appointed by Lodestar's Board directly, not Voss**,
+    the one deliberate asymmetry in the whole ladder. Real corporate
+    practice backs it: a subsidiary's own finance chief often keeps a
+    reporting line to corporate specifically so headquarters keeps
+    independent visibility into the money. It's also the one concrete
+    thing Voss's own permanent, unproven suspicion of the Inners
+    (above) can actually point at — not evidence of anything, just the
+    one seat that still isn't fully his after thirty years.
+  - **CSO** (Chief Security Officer) — oversees both existing security
+    commands rather than Voss managing two separate lines personally:
+    - **Head of Security**, commanding **the Yard Watch** — ground
+      security, kept entirely in-house rather than contracted to
+      Palisade, Bastion, Redline, or the Picket (`corporations.md`),
+      consistent with Voss's own wariness of outside leverage and
+      Lodestar's own commercial logic once a facility is valuable
+      enough that an outsider's margin stops making sense. Two
+      deputies underneath, because ground security is genuinely
+      lived differently on each side: **Deputy Head of Security,
+      Yard/North** and **Deputy Head of Security, Port/South**.
+    - **Yard Flotilla Commander** — the escort/anti-piracy flotilla, a
+      real commercial motive rather than military ambition (Slayton's
+      own cargo and traffic are worth defending directly rather than
+      trusting entirely to OSL's own Picket, which exists because OSL
+      has no standing force of its own, `belt-political-structure.md`),
+      deliberately sized short of a rival navy. One unified command,
+      not split north/south — escort duty happens in open space, not
+      inside either Division's own ground.
+  - **CIO** — station-wide information and comms, including the
+    **Traffic Control Director** (the sensor/traffic platform; there's
+    only one, and it watches everything, so it doesn't split
+    geographically) and the working relationship with VARS, Longreach
+    Telecom, and Beaconward Systems (`corporations.md`) for the comms
+    hub.
+  - **Clean Slate Project Lead / Chief Engineer** — a direct line to
+    Voss given the flagship project's own singular stakes, rather than
+    folding into ordinary yard operations.
+  - **Head, trauma center.**
+  - **Yard Division Manager** and **Port Division Manager** — the
+    "county" tier, one per trunk, each roughly 50,000–75,000 people.
+    This is where Yardsider/Portsider identity (below) finally gets
+    real institutional teeth rather than staying culture alone.
+    Beneath each:
+    - **Hab Supers**, one per hab set (~5,000–10,000 people each) —
+      the "township" tier, real building-superintendent vocabulary
+      scaled up rather than invented fresh, appointed by their own
+      Division Manager.
+    - **Industrial Rings Director** (Yard Division) / **Cargo Yard
+      Director** and **Docks/Tug Operations Director** (Port
+      Division) — facilities bound to one Division's own geography
+      report to that Division Manager, not to Voss directly; what
+      makes the Division Manager role more than a title.
+- **The Residents' Council** — the one body that keeps real civic
+  language on purpose, because it's the one body that exists
+  specifically to represent the people Lodestar doesn't employ.
+  **Genuinely elected**, seats split by Division (Yard seats elected
+  by Yard Division residents, Port seats by Port Division residents),
+  **3-year staggered terms** so there's always a live election
+  somewhere rather than one station-wide vote every few years. A
+  standing seat at Voss's own table, real consultation rights on
+  housing allocation, new-hab-set priorities, and Yard Watch conduct —
+  no formal veto over Lodestar's Board and no binding legal authority,
+  advisory with real informal weight because Voss treats it as real,
+  not because anything requires him to. Deliberately left open how far
+  that goes if a future Executive Officer respects it less than Voss
+  does.
 
-**Security stays entirely in-house, a deliberate choice rather than
-the default this corpus runs everywhere else.** Every other major
-tenant in this corpus contracts Palisade, Bastion, Redline, or the
-Picket (`corporations.md`); Slayton doesn't, and it's consistent with
-everything already established about the place — Voss's own earned
-wariness of outside institutions holding leverage over something
-this valuable, and Lodestar's own commercial logic once a facility is
-large and valuable enough that paying an outsider's margin stops
-making sense. Ground security goes by the same plain, functional
-naming register as everything else here: **the Yard Watch.**
+```
+Lodestar's Board
+ └─ Elias Voss, Executive Officer
+     ├─ CFO (Board-appointed)
+     ├─ CSO (Voss-appointed)
+     │   ├─ Head of Security — Yard Watch
+     │   │   ├─ Deputy Head of Security, Yard/North
+     │   │   └─ Deputy Head of Security, Port/South
+     │   └─ Yard Flotilla Commander
+     ├─ CIO (Voss-appointed)
+     │   └─ Traffic Control Director
+     ├─ Clean Slate Project Lead / Chief Engineer
+     ├─ Head, trauma center
+     ├─ Yard Division Manager
+     │   ├─ Hab Supers (Yard hab sets)
+     │   └─ Industrial Rings Director
+     └─ Port Division Manager
+         ├─ Hab Supers (Port hab sets)
+         ├─ Cargo Yard Director
+         └─ Docks/Tug Operations Director
 
-**A small escort/anti-piracy flotilla follows directly from what the
-yard already is, not a new capability bolted on.** A shipyard builds
-its own patrol and escort craft the same way it builds anything
-else — real commercial motive, not military ambition: Slayton's own
-cargo and the traffic that makes its transshipment economy work are
-worth defending directly rather than trusting entirely to OSL's own
-Picket, which exists because OSL itself has no standing force
-(`belt-political-structure.md`). Called, with the same deliberate
-plainness, **the Yard Flotilla** — sized for convoy escort and
-point defense, not a rival navy, and Voss has every reason to keep it
-that way: anything grander invites exactly the kind of inner-system
-scrutiny his own thirty years have been spent avoiding. OSL notices
-it anyway, with mild, unresolved institutional unease rather than
-real friction — nobody else in the Belt runs an armed force entirely
-outside OSL's own umbrella, even one this modestly scoped.
+Residents' Council (elected, 3-yr staggered terms, Yard/Port seats)
+— sits at Voss's table, outside the appointed chain above
+```
 
 ## Justice: a real evolution, not a system handed down whole
 
@@ -510,20 +564,30 @@ one invented court standing in for everything:
 - **Lodestar employees' own conduct and discipline** stay internal
   HR process, unchanged from the beginning — employment matters,
   handled as employment matters.
-- **Ordinary local disputes** between residents go to the
-  **Residents' Council** (above) acting as genuine community
-  mediation — informal, not legally binding, but carrying real
-  weight because everyone involved actually has to keep living next
-  to each other afterward.
+- **Routine local disputes** stay at the Hab Super level — the same
+  real tier that runs day-to-day township business handling its own
+  day-to-day friction first, because one Council sitting in judgment
+  over every dispute in a population this size never actually
+  scaled past a few thousand people.
+- **Disputes a Hab Super can't settle, or that cross hab-set lines
+  within one Division**, go to a **Division-level mediation panel** —
+  Yard Division's own panel, Port Division's own panel, each real but
+  unnamed (`people-pass-queue.md`).
+- **Disputes crossing Yard/Port lines** are where the **Residents'
+  Council** actually sits in judgment — the station's own last word,
+  informal and not legally binding, but carrying real weight because
+  everyone involved actually has to keep living next to each other
+  afterward, and because it's the one body with real standing on both
+  sides of that line.
 - **Serious criminal matters and anything crossing outside Slayton's
-  own boundary** route to **Threshold Arbitration**
+  own boundary entirely** route to **Threshold Arbitration**
   (`ceres.md`, `corporations.md`) — the same Belt-wide neutral
   arbiter already proven out for cross-domain disputes elsewhere,
   reused rather than reinvented, since Slayton has no real reason to
   build its own court from scratch for the cases this is actually
   built for.
-- **The Yard Watch** enforces and keeps order but doesn't adjudicate
-  anything itself — it hands matters to whichever track above
+- **The Yard Watch** enforces and keeps order at every tier above but
+  adjudicates at none of them — it hands matters to whichever track
   actually fits, deliberately kept separate from judgment the same
   real way policing and courts stay separate anywhere this corpus
   takes seriously.
@@ -608,6 +672,23 @@ anything like Ceres's own city-states. Two cultures sharing one
 Residents' Council, one Executive Officer, and one justice system,
 not two governments.
 
+**The real, biggest manifestation of that rivalry is sports, not
+politics — a genuinely interesting change of pace from this corpus's
+usual register for residential friction.** Each hab arm and hab set
+fields its own team, and the two Divisions built their own feeder
+systems on real, different structures rather than copying each
+other: Yard Division runs a league-and-farm-team pipeline, real
+company-sponsored industrial baseball history as the direct
+inspiration (actual 20th-century factory towns fielded exactly this
+kind of team, sponsored by the plant); Port Division runs a
+club-and-promotion system instead, the same real logic as European
+football's own club culture, itself historically strongest in real
+dockside and working-port cities for the same reason it would be
+here. Games plausibly take real advantage of each home hab's own
+chosen gravity — a different home-field edge for every venue, not
+just a backdrop. No specific teams or league names pinned down yet,
+left open for whenever a scenario actually wants one.
+
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
 not conflict.** The same classic, real company-town friction applies
@@ -631,15 +712,15 @@ competing with everywhere else for population rather than just labor.
   closes, matches its official intake list — deliberately left open,
   the single sharpest live hook this file produces. A natural
   `storyline-hooks.md` entry.
-- No named figures beyond Voss himself: whoever actually runs
-  Lodestar's board, the Clean Slate's own chief engineer or project
-  lead, whoever currently represents the UN/MDR/H&V sponsors' own
-  interests on-site, whoever actually runs the trauma center,
-  whoever commands the Yard Watch and the Yard Flotilla, whoever
-  built or now manages the hab-arm cluster if distinct from Voss's
-  own office, whoever runs the sensor/traffic control platform,
-  whoever runs the cargo yard, and the Residents' Council's own
-  current members, all added to `people-pass-queue.md`.
+- No named figures anywhere in the governance ladder: Lodestar's
+  board, the CFO/CSO/CIO, the Head of Security and both deputies, the
+  Yard Flotilla Commander, the Traffic Control Director, the Clean
+  Slate Project Lead, the trauma center's own head, both Division
+  Managers, any individual Hab Super, the Industrial Rings/Cargo
+  Yard/Docks directors, either Division's own mediation panel, the
+  Residents' Council's current seats, and whoever currently
+  represents the UN/MDR/H&V sponsors' own interests on-site — all
+  added to `people-pass-queue.md`.
 - Resolved: total population sits around 100,000–150,000, a fifth to
   a third of it working the yard and industrial rings directly — a
   genuine secondary boomtown (Newport News-tier, not Groton-tier),
@@ -653,15 +734,21 @@ competing with everywhere else for population rather than just labor.
   left open-ended rather than capped at 100,000–150,000 — the real
   in-house expansion capacity (above) means this number is a current
   snapshot, not a ceiling.
-- Whether Yardsider/Portsider identity ever hardens into anything
-  more organized than mutual needling — informal blocs inside the
-  Residents' Council, a distinct slang or accent after two centuries
-  apart — is deliberately left open rather than decided here.
-- Resolved: the Residents' Council exists, with real consultative
-  weight but no binding authority over Lodestar's board. Still
-  deliberately open: whether a future Executive Officer with less of
-  Voss's own credibility would actually honor it, or let it quietly
-  become powerless — not a question this file needs to answer now.
+- Resolved: Yardsider/Portsider identity has real institutional
+  teeth now — the Division ladder, and Residents' Council seats
+  split by Division. Still open: whether a distinct slang or accent
+  ever develops after two centuries apart, and whether team rivalry
+  (above) ever produces anything sharper than needling.
+- Resolved: the full governance ladder, the Residents' Council's real
+  elected seats and 3-year staggered terms, and the justice
+  spectrum's own tiers (Hab Super → Division mediation panel →
+  Residents' Council → Threshold Arbitration). Still deliberately
+  open: whether a future Executive Officer with less of Voss's own
+  credibility would actually honor the Council's informal weight, or
+  let it quietly become powerless — not a question this file needs
+  to answer now.
+- No specific sports team or league names are pinned down yet —
+  open for whenever a scenario actually wants one.
 - Vishvakarma's own future revisit pass should pick up the explicit
   mirror with Slayton from its own side (Earth-ward vs. Belt-ward)
   rather than this file carrying the whole comparison alone.

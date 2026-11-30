@@ -137,14 +137,17 @@ here).
   organized the real council that left Spitzer to found the Rada on
   Ceres.
 - **Slayton Construction Yards** (`slayton-construction-yards.md`) —
-  whoever actually runs Lodestar's own board, the Clean Slate's own
-  chief engineer or project lead, whoever currently represents the
-  UN/MDR/H&V sponsors' own interests on-site, whoever runs the
-  station's own trauma center, whoever commands the Yard Watch and
-  the Yard Flotilla, whoever built or now manages the hab-arm cluster
-  if distinct from Voss's own office, whoever runs the sensor/traffic
-  control platform, whoever runs the cargo yard, and the Residents'
-  Council's own current members.
+  the full governance ladder is unnamed: whoever actually runs
+  Lodestar's own board, the CFO, CSO, and CIO, the Head of Security
+  and both Yard/North and Port/South deputies, the Yard Flotilla
+  Commander, the Traffic Control Director, the Clean Slate's own
+  chief engineer or project lead, whoever runs the trauma center,
+  both the Yard and Port Division Managers, any individual Hab Super,
+  the Industrial Rings Director, the Cargo Yard Director, the
+  Docks/Tug Operations Director, either Division's own mediation
+  panel members, the Residents' Council's current elected seats, and
+  whoever currently represents the UN/MDR/H&V sponsors' own interests
+  on-site.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the

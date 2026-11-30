@@ -377,7 +377,19 @@ any existing or future name that turns out just as hard to place.
   (south trunk, cosmopolitan, the natural home of the cargo yard's
   own transient-crew nightlife and the Residents' Council's own
   constituency) — a different split than old-vs-new, not a
-  restatement of it, kept at the same mild, needling register.
+  restatement of it, kept at the same mild, needling register. The
+  full governance ladder locked in: a real township-county-state
+  shape (Hab Supers → Yard/Port Division Managers → Voss as
+  Executive Officer → Lodestar's Board) with corporate vocabulary at
+  every tier except the genuinely elected Residents' Council (seats
+  split by Division, 3-year staggered terms); a full C-suite (CFO
+  Board-appointed as the one deliberate asymmetry, CSO and CIO
+  Voss-appointed) over Security, the Yard Flotilla, and Traffic
+  Control; and a matching justice spectrum (Hab Super → Division
+  mediation panel → Residents' Council → Threshold Arbitration).
+  Biggest manifestation of Yardsider/Portsider rivalry turns out to
+  be sports, not politics — Yard Division's own baseball-style farm
+  system versus Port Division's football-style clubs.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
