@@ -124,6 +124,9 @@ here).
   each dirt culture house's own formulator/chemist (Greenhollow's,
   the rice-and-tea house's, Khadi Works', Fazenda Cerrado's); Terebra's
   own dirt factory foreman; and Khadi Works' mill foreman.
+- **The Husbanders** (`ganymede-condominium.md`) — their own elder or
+  sect leader, and whoever first carried their flax scarves off-moon
+  and started the word-of-mouth fame.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the

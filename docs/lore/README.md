@@ -884,8 +884,18 @@ any existing or future name that turns out just as hard to place.
   morphine/codeine and chemotherapy sources), extraction-only on
   Ganymede with pharmaceutical purification done off-moon at Marius
   Works on Callisto (`callisto.md`) — the same real split behind
-  Verdant Loom's and Khadi Works' own textile finishing. Substantially
-  expanded again: a second named dome, **the Garden** (India's own tea, real
+  Verdant Loom's and Khadi Works' own textile finishing. And one
+  population thread that isn't economic at all: **the Husbanders**, a
+  deliberately invented separatist agrarian sect (drawing on the real
+  19th-century American wave of communal religious exodus movements,
+  not any one real sect transplanted directly) who grow their own
+  unlicensed flax outside Greenhollow's licensing system as doctrine,
+  took over a couple of newer-ring domes after a lapsed Big Ag license
+  nobody else wanted and deliberately subdivided them back into
+  Patchwork-style smallholding, and whose hand-woven flax scarves have
+  become genuinely, legendarily famous purely by word of mouth — the
+  one textile on the whole moon nobody's actually trying to sell.
+  Substantially expanded again: a second named dome, **the Garden** (India's own tea, real
   "tea garden" terminology, plus a smaller Chinese Longjing offshoot);
   a genuine Southeast Asian population arriving in Ganymede's own
   early settlement window, anchoring a third dome, **the Paddy**

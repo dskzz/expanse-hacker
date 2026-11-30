@@ -67,6 +67,14 @@ finished prose.
   khadi. Get hired by either side — to prove (or quietly fake) that a
   specific batch sold as "true" khadi actually went through Callisto
   finishing. (`ganymede-condominium.md`, `callisto.md`)
+- **Counterfeiting a legend that doesn't sell itself.** The
+  Husbanders never branded or marketed their own flax scarves — the
+  fame is entirely word of mouth — which makes a counterfeit nearly
+  impossible to disprove through any paper trail, since there's no
+  real paper trail to begin with. Get hired by a trader passing off
+  fakes as the genuine article, or by the Husbanders themselves (a
+  real doctrinal stretch for a sect that doesn't market anything) to
+  prove a specific batch is fraudulent. (`ganymede-condominium.md`)
 
 ## Jupiter system
 

@@ -374,6 +374,42 @@ of the single accidental "Reyes" half of a hybrid name
 (`corporations.md`'s Reyes-Petrov Minerals), fighting for dome space
 against two much bigger, much older rivals.
 
+**Not every arrival came for the economy at all.** **The Husbanders**
+(real archaic English, the root of "husbandry" — careful, faithful
+stewardship of what's been entrusted to you, doing double duty as
+both their actual trade and their doctrine) are a deliberately
+invented sect, not a transplant of any real one, drawing on the same
+real tradition as the 19th century's own wave of separatist,
+communal, agrarian American religious movements — a new Exodus,
+fleeing Earth's modernity the same way those real sects fled
+industrializing America. Doctrine, not economics, keeps them outside
+Greenhollow's licensing system entirely: they grow their own
+unlicensed heirloom stock, flax chief among it, the real actual
+reason flax rather than hemp or tobacco carries their crop. **How
+they got dome space is its own small story.** When a Big Ag tenant's
+license lapses mid-season on one of the newer outer rings (the same
+real, physical deadline Greenhollow's own licensing already runs
+on, above), almost nobody wants a failing full-dome monoculture
+lease — except the Husbanders, for whom subdividing it straight back
+into small sub-plots and running it on their own stock isn't a
+compromise, it's the entire point. A couple of the newer rings'
+domes accordingly got deliberately pulled backward into Patchwork-
+style smallholding, not grandfathered in like the rest of it, by
+doctrine and by choice.
+
+**Their actual fame travels the way real obscure, unassuming places
+sometimes do — word of mouth, not a brand.** Nobody at Greenhollow or
+Riverstone markets anything the Husbanders make; the Husbanders don't
+market it either, doctrine again. But their own hand-woven flax
+scarves are good enough that traders and travelers who pass through
+keep talking about them afterward anyway — the same shape as Fred
+Burnaby's own real 1876 account of stumbling on an obscure Central
+Asian village's extraordinary weaving on the road to Khiva, legendary
+by word of mouth long before anyone thought to brand it. A real
+curiosity in an economy where literally every other manufacturer
+brands, licenses, and markets deliberately: the one genuinely famous
+textile on the whole moon is also the one nobody's trying to sell.
+
 **Only one ag giant was ever actually on the page — a second,
 already on the books, just never used.** **Riverstone Agritech**
 (`corporations.md`) has sat listed as "rival to Greenhollow" without
@@ -633,7 +669,8 @@ deliberately unromantic bureaucracy.
 **New domes get seed stock as a standing rule, not an ad hoc
 negotiation:** an initial loan from the vault at founding, licensed
 through whichever company's line the dome is growing (or drawn from
-the public-domain heirloom stock, if it's Patchwork-bound), with a
+the public-domain heirloom stock, if it's Patchwork-bound — the
+Husbanders' own flax lines among it, above), with a
 fixed kickback percentage owed back to the vault each harvest to
 replenish it. Miss the kickback, risk the license — the same real
 deadline pressure already established for crop licensing generally,
@@ -881,6 +918,9 @@ setting already runs on everywhere else.
 - Also unnamed: each dirt culture house's own formulator/chemist,
   Terebra's dirt factory foreman, and Khadi Works' own mill foreman,
   added to `people-pass-queue.md`.
+- Also unnamed: the Husbanders' own elder or sect leader, and whoever
+  first brought their flax scarves off-moon and started the word-of-
+  mouth fame, added to `people-pass-queue.md`.
 - Whether the old-core/new-edge status friction between the oldest
   rings and the newest outer ones ever sharpens into something more
   than mild is deliberately left open — surface-level by design for
