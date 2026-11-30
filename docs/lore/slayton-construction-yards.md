@@ -385,6 +385,27 @@ have:**
   down what has to ship in pre-refined, not a competing claim against
   Peale's or Marius's own much larger refining operations
   (`callisto.md`).
+- **Oversized radiator panels along the industrial rings** — real,
+  visually distinctive heat-rejection hardware doing what a smoke
+  stack can't: Earth's own stacks work by convection, hot exhaust
+  rising because it's less dense than the surrounding air, and there
+  is no surrounding air out here for anything to be less dense than.
+  Waste heat radiates away through flat panels instead, oversized
+  because forging and refining both run genuinely hot, invisible in
+  visible light (it's infrared) but a real, recognizable silhouette
+  against the hull.
+- **No continuous venting, and that's a deliberate choice, not an
+  omission.** Off-gas from forging and refining gets captured and
+  recycled rather than freely vented — real wasted material
+  otherwise, and a real operational hazard for a station whose own
+  economic identity depends on clean sensor coverage and clear
+  traffic lanes. What does vent is periodic and deliberate: a real,
+  genuinely dramatic phenomenon when it happens, the same actual
+  physics behind ISS wastewater dumps — sudden expansion into vacuum
+  flash-freezes vapor into a glittering, backlit cloud of ice and
+  particulate that disperses within seconds rather than billowing,
+  timed to shift changes or process cycles and pointed well clear of
+  traffic.
 
 **Vishvakarma's own real mirror, worth naming explicitly rather than
 leaving implicit.** `vishvakarma.md` is the same basic shape — a
