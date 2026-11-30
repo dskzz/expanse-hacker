@@ -231,50 +231,107 @@ necessity first. It becomes a waypoint clinic for transiting Belt and
 Jupiter-bound traffic second, purely because of where the yard
 already sits.
 
-## The cans: many, smaller, each tuned to a purpose
+## The station's actual shape: one old wheel, two growing trunks
 
-**Not one giant cylinder — a growing cluster of smaller ones, and
-smaller is the right call, not a compromise.** The Cole Standard's
-own 0.75g at 1 RPM needs roughly a 670-meter radius (centripetal
-acceleration scales as spin rate squared times radius). Slayton has
-no reason to match that scale: a can a fraction of the size, on the
-order of 100–150 meters, still comfortably covers the whole 0.1–0.5g
-range Belters actually want at well under 2 RPM — smaller radius
-just means slightly faster spin for the same gravity, and this
-corpus's own Belters, generations deep in unusual accelerations
-already, don't need Ceres's own conservative margins. Smaller cans
-are also the better *commercial* choice regardless of comfort math:
-modular, incrementally buildable as the population actually grows
-rather than one monolithic bet, and each one's own rate can be tuned
-independently rather than forcing everyone onto a single number.
+**It started as one spinning wheel, the oldest, most literal kind of
+spin habitat this corpus has — a torus on spokes around a de-spun
+central hub.** Real wheel-station design, not invented for flavor:
+the hub itself doesn't rotate, because docking with something
+spinning at the rim never worked, so the hub is the fixed point
+everything else over the next two centuries actually grew from. The
+Cole Standard's own 0.75g at 1 RPM needs roughly a 670-meter major
+radius; Slayton's original wheel never needed to match that scale —
+100–150 meters comfortably covers the 0.1–0.5g range Belters actually
+want, well under 2 RPM, this corpus's own Belters generations deep in
+unusual accelerations already and in no need of Ceres's own
+conservative margins.
 
-**"Welcoming to all Belters" means a real menu, not a mandate.**
-Multiple habitat cans spin at different rates — up to 0.5g at the
-high end, lower options alongside it — so residents actually choose
-their own comfort level rather than inheriting Ceres's own single
-negotiated compromise. Industrial cans run their own independent
-rates too, chosen for process needs as much as worker comfort: some
-fabrication work genuinely wants a little gravity to settle molten
-material and handle heavy parts safely, the same real reason the
-low-g factories above specifically want the opposite. A real menu of
-industrial gravities, not one standard imposed everywhere.
+**Two long, mostly non-rotating trunks extend from that original
+hub's own two poles, and everything added since hangs off one of
+them.** Non-rotating trunk, independently-spinning modules attached
+to it — the same real engineering logic the original hub already
+proved, copied outward rather than reinvented each time. Call the
+poles north and south, the directions this file already uses:
 
-**Each can's own deck layout follows the same real spin-habitat
-logic throughout:** effective gravity rises with distance from the
-spin axis, so the outermost ring holds genuinely spacious habs (full
-comfort, the gravity residents actually chose); the next decks in
-hold commerce — shops, markets, the real consumer variety the
-Crossroads role already produces; and the innermost decks, nearest
-the axis where gravity drops toward zero, hold storage, environmental
-systems, and infrastructure that was never going to care about
-gravity anyway and benefits from easy zero-g access regardless.
+**North: industry, then the yard itself, as the trunk's own terminal
+point.** A six-way junction off the original hub's north pole sends
+one line straight on into another six-way junction, this one ringed
+with industrial modules — the low-g and process-tuned cans already
+established above — which itself continues outward into further
+industrial rings as demand justified building them, ending, at the
+far terminal end of this whole trunk, in the main shipyard complex
+itself. Industry sits directly next to the yard because that's the
+honest, efficient arrangement, not a coincidence: raw processing
+feeds fabrication feeds the slips, in a straight line, with a power
+generation module sited as its own spoke between the hab arms and
+the industrial rings — short transmission runs to both loads, real
+separation from both.
 
-**Plausibly built by Cole Spindle Works** (`corporations.md`) across
-the whole cluster — reusing the same proven Cole Standard tooling and
-expertise already subcontracted here once before (above), scaled
-down rather than reinvented, and "cans" itself is the same real
-Belter slang already in use at Ceres's own Twin Cans — shared
-vocabulary, not a coincidence worth hiding.
+**The first north junction's four remaining, perpendicular arms are
+habitat — and the arms themselves tell two different eras of
+engineering.** Each hab arm started, decades back, as a simple single
+line of chained modules extending outward, one after another — early,
+cautious construction, the oldest visible engineering choice on the
+station after the original wheel itself. Later growth switched to a
+denser pattern once Slayton had the money and the proven expertise to
+build it that way: a six-way hub partway down an arm, branching into
+four more radiating cans, sometimes branching again further out — the
+same real urban-growth logic any real city eventually adopts once
+simple extension stops being the efficient way to add capacity. The
+switch from single-file chaining to branching hubs is itself a real,
+visible timeline, a building's own construction era written into its
+shape rather than asserted in a placard.
+
+**South: a second hab hub set, then the station's own eyes, framed
+by its real economic engine.** The hub's south pole leads out through
+its own hab hub set and a second power generation spoke into another
+six-way junction. This one's terminal end, the station's furthest
+point south, is a sensor and traffic control platform — the genuinely
+necessary eyes for a station that calls itself the Crossroads of Sol
+and means it. The junction's four remaining arms split into two real,
+distinct roles: one opposing pair is docks, utility-craft berths, and
+tug-drone emitters — the actual machinery of guiding and servicing
+everything passing through; the other opposing pair is a real
+cargo yard, stacked containers under lattice gantry cranes, the
+honest industrial-seaport image the transshipment economy (above)
+has always implied without ever having a physical home until now.
+
+**Built continuously, in-house, for two centuries, which is the real
+reason the scale works at all.** Slayton never needed to import
+expansion capacity — the same industrial rings and shipyard expertise
+sited along the north trunk are exactly what it takes to fabricate
+more hab modules, so growth has always been a matter of spending its
+own output on itself rather than waiting on anyone else's capacity.
+Two hundred years of that, continuously, is the honest explanation
+for how a station that started as one modest wheel ends up this
+large — not a shortcut, just time and means actually compounding.
+
+**The real number this adds up to: a genuine secondary boomtown, not
+a rival to Ceres or Ganymede.** Something on the order of
+**100,000–150,000** people total, closer to real Newport News than
+Groton — Newport News Shipbuilding is the actual US yard that builds
+supercarriers, the same real relationship Slayton has to the
+*Clean Slate*, and that's deliberately the register this aims for.
+Something like a fifth to a third of that population works the yard
+and the industrial rings directly, with the rest — dependents, the
+Crossroads' own commerce, the Residents' Council's actual
+constituency — built up around that core identity the same honest way
+Newport News never stopped being a Navy town even once it grew past
+one. Big enough to need everything this file describes. Nowhere near
+Ganymede's 1.5 million.
+
+**Every individual can still follows the same real spin-habitat deck
+logic regardless of which era built it:** effective gravity rises
+with distance from the spin axis, so each module's outermost ring
+holds genuinely spacious habs, commerce sits the next decks in, and
+storage, environmental systems, and infrastructure that never cared
+about gravity anyway sit nearest the near-zero-g axis. "Cans" is the
+same real Belter slang already in use at Ceres's own Twin Cans —
+shared vocabulary, not a coincidence worth hiding — and the whole
+hab-arm cluster is plausibly built by **Cole Spindle Works**
+(`corporations.md`), reusing the same proven Cole Standard tooling
+and expertise already subcontracted here once before (above), at
+smaller scale and over and over rather than reinvented each time.
 
 **And people are actually moving here for it.** Belters system-wide,
 not just Slayton's own workforce, are starting to look at Slayton as
@@ -297,9 +354,19 @@ have:**
   makes Slayton a natural node for VARS, Longreach Telecom, and
   Beaconward Systems alike (`corporations.md`), real infrastructure
   investment following the traffic rather than the other way around.
-- **Repair slips**, doing for damaged ships passing through what the
-  main yards do for new construction — the transshipment role's own
-  natural extension.
+- **A real cargo yard, the honest industrial-seaport image the
+  transshipment economy has always implied** — stacked containers
+  under lattice gantry cranes, sited on the south trunk's own
+  terminal junction (above), doing physically what "Crossroads of
+  Sol" has only been a slogan for until now.
+- **Docks, utility-craft berths, and tug-drone emitters**, the south
+  trunk's own other arm pair — repair and servicing for ships passing
+  through, plus the actual machinery guiding everything in and out of
+  the cargo yard and the main slips alike.
+- **A sensor and traffic control platform**, the south trunk's own
+  terminal end — the genuinely necessary eyes for a station whose
+  entire economic identity rests on being where everyone's traffic
+  already crosses.
 - **Low-g sports and recreation**, sited nearer a can's own spin axis
   where effective gravity drops toward zero — the classic, genuinely
   real spin-habitat perk, not wasted space.
@@ -476,19 +543,24 @@ grow its own competing government even if it wanted to.
 **The texture that does exist runs by age and ring, the same honest
 shape Ganymede's own old-core-versus-new-edge friction already
 takes** (`ganymede-condominium.md`) — not Ceres's harder identity
-split. The earliest cans, built modestly back when Voss's own
-success was still new and money was tighter, hold the station's real
-old guard: veteran Lodestar families who were here before any of
-this was a destination, real pride in having actually built the
-place's reputation, and a standing, unglamorous grievance that the
-newer cans get nicer amenities on money the old guard's own decades
-of work made possible. The newest cans, built on the Clean Slate
-era's own fresh investment, hold newcomers drawn by exactly what
-Slayton now offers — lower tax, real modernity, an actual choice of
-gravity — genuinely wealthier on average and carrying none of the
-old guard's own earned standing. Mild, real, mutually a little
-resentful, and deliberately never sharper than that — the same
-surface-tension register this whole revisit has stayed inside.
+split, and here it's literally visible rather than asserted: distance
+from the original wheel *is* age, since every hab arm grew outward
+from that one fixed point in order. The original wheel and the
+oldest stretch of each arm — built modestly, single-file, back when
+Voss's own success was still new and money was tighter — hold the
+station's real old guard: veteran Lodestar families who were here
+before any of this was a destination, real pride in having actually
+built the place's reputation, and a standing, unglamorous grievance
+that the newer branches get nicer amenities on money the old guard's
+own decades of work made possible. The newest branches — built in the
+denser hub-and-cluster pattern once Slayton had the money and the
+proven expertise to build it that way, on the Clean Slate era's own
+fresh investment — hold newcomers drawn by exactly what Slayton now
+offers, genuinely wealthier on average and carrying none of the old
+guard's own earned standing. A real, walkable timeline, construction
+technique included, not just mutual resentment asserted in the
+abstract — mild, real, deliberately never sharper than that, the
+same surface-tension register this whole revisit has stayed inside.
 
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
@@ -518,16 +590,20 @@ competing with everywhere else for population rather than just labor.
   lead, whoever currently represents the UN/MDR/H&V sponsors' own
   interests on-site, whoever actually runs the trauma center,
   whoever commands the Yard Watch and the Yard Flotilla, whoever
-  built or now manages the can cluster if distinct from Voss's own
-  office, and the Residents' Council's own current members, all
-  added to `people-pass-queue.md`.
-- No current population figure is pinned down — large enough to
-  support schools, a concert hall, and real civic life, but not sized
-  relative to Ceres or Ganymede yet; open for whenever a scenario
-  needs a specific number.
-- No individual can has a name of its own yet — plausibly worth it
-  once a scenario needs to refer to one specifically rather than just
-  "a can."
+  built or now manages the hab-arm cluster if distinct from Voss's
+  own office, whoever runs the sensor/traffic control platform,
+  whoever runs the cargo yard, and the Residents' Council's own
+  current members, all added to `people-pass-queue.md`.
+- Resolved: total population sits around 100,000–150,000, a fifth to
+  a third of it working the yard and industrial rings directly — a
+  genuine secondary boomtown (Newport News-tier, not Groton-tier),
+  nowhere near Ceres's or Ganymede's own scale.
+- No individual hab arm, branch, or can has a name of its own yet —
+  plausibly worth it once a scenario needs to refer to one
+  specifically rather than just "an arm" or "a can."
+- Exact module and branch counts per arm are deliberately left loose
+  rather than pinned to a precise count, same practice already used
+  for Ganymede's own dome count.
 - Resolved: the Residents' Council exists, with real consultative
   weight but no binding authority over Lodestar's board. Still
   deliberately open: whether a future Executive Officer with less of

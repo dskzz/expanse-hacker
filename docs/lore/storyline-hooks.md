@@ -137,6 +137,13 @@ finished prose.
   board, or by the board itself to make the push look smaller and
   less organized than it actually is.
   (`slayton-construction-yards.md`)
+- **What's actually in the container.** Slayton's own cargo yard
+  moves real volume through a real seaport-style tangle of
+  manifests, gantry schedules, and customs paperwork — exactly the
+  kind of chokepoint real smuggling always finds first. Get hired to
+  slip something through the yard without the Yard Watch noticing,
+  or hired by the Watch to find out what's already been slipping
+  through for a while. (`slayton-construction-yards.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
   the ASA-aligned worker councils actually running the rock day to

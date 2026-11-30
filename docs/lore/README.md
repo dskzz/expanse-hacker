@@ -349,7 +349,29 @@ any existing or future name that turns out just as hard to place.
   the real tension is a company town outgrowing its own government,
   non-Lodestar residents wanting real voice, and other Belt
   institutions starting to notice Slayton's own quiet pull on
-  population.
+  population. A governance ladder and justice system followed:
+  Lodestar's board, Elias Voss as **Executive Officer** (a deliberate
+  ship-culture title — even the top on-site authority sits in a
+  formally subordinate seat), department heads, and a **Residents'
+  Council** with real consultative weight but no binding authority;
+  justice evolved from Voss's own early personal judgment into a
+  real spectrum (Lodestar HR, the Council as community mediation,
+  Threshold Arbitration for serious/cross-boundary matters, the Yard
+  Watch enforcing but never adjudicating). Revisited a fourth time
+  the same day into its actual physical shape: one original spinning
+  wheel (torus on spokes around a de-spun hub) with two long,
+  non-rotating trunks grown from its poles over two centuries — north
+  into habitat arms (old single-file chaining giving way to a denser
+  branching-hub pattern as engineering matured) then industrial rings
+  then the shipyard itself as the trunk's terminal end; south into a
+  second hab hub set then a sensor/traffic control platform, flanked
+  by docks/tug-drone berths and a real seaport-style cargo yard.
+  Total population resolved at **100,000–150,000** — Newport News-
+  tier, not Groton-tier, a fifth to a third of it working the yard
+  and industrial rings directly — deliberately short of Ceres's or
+  Ganymede's own scale. Old-vs-new-cans texture is now literally
+  visible rather than asserted: distance from the original wheel is
+  age, construction technique included.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
