@@ -357,25 +357,36 @@ one — a real, common piece of system-wide infrastructure, not
 something unique to Slayton. Everyone calls them "holoboards" or
 just "the holograms," which is a real, loose piece of everyday
 language outrunning the actual mechanism: true freestanding light in
-vacuum has nothing to scatter off, so what's actually up there is an
-enormous, extremely bright physical display array, not a projection
-hanging unsupported in space. Nobody corrects the slang. It's bright
-enough and dynamic enough that "hologram" is what it looks like,
-which turned out to be all that mattered.
+vacuum has nothing to scatter off, so nothing is actually floating
+unsupported in space. What's really up there is a big panel of
+polyglass — structural, inert, nearly maintenance-free — lit from a
+single compact projector unit mounted to it, the same underlying
+trick as a rear-projection screen or the old Pepper's-ghost stage
+illusion, just scaled up to orbital size. The glass itself does the
+light-scattering that vacuum won't, which is exactly why it reads as
+a soft, glowing, faintly three-dimensional image instead of the hard
+pixel grid a true display wall would show. Projecting onto one
+diffusing surface rather than hard-wiring every pixel also means the
+whole board can be reprogrammed remotely in seconds, and that only
+the one small projector unit — not the entire panel face — ever
+needs servicing or replacement. Nobody corrects the slang. It's
+bright enough and dynamic enough that "hologram" is what it looks
+like, which turned out to be all that mattered.
 
-**Slayton's own board is sited at the original wheel itself** —
-neutral ground, visible equally from both trunks, predating the
-Yard/Port split entirely — cycling through the station's own name,
-the Crossroads of Sol tagline in full, Trunk Series schedules, and
-whatever the *Clean Slate*'s own construction milestones currently
-are. Commissioned jointly by Lodestar and the Residents' Council, one
-of the few things both genuinely agree is worth the expense: real
-civic pride and real commercial sense in the same fixture, since
-advertising to the traffic that is Slayton's whole economy is just
-good business. Locals use it as a literal meeting point —
-"under the Crossroads sign" means something specific here, the same
-way a real city's own famous landmark ends up as shorthand for a
-place to meet.
+**Slayton's own board isn't mounted to the station at all.** It's a
+free-floating satellite platform of its own, stationed out where
+inbound traffic genuinely converges rather than bolted to any one
+piece of the wheel or either trunk — neutral in a way that predates
+the Yard/Port split entirely — cycling through the station's own
+name, the Crossroads of Sol tagline in full, Trunk Series schedules,
+and whatever the *Clean Slate*'s own construction milestones
+currently are. Commissioned jointly by Lodestar and the Residents'
+Council, one of the few things both genuinely agree is worth the
+expense: real civic pride and real commercial sense in the same
+fixture, since advertising to the traffic that is Slayton's whole
+economy is just good business. Locals still say they'll meet "under
+the Crossroads sign," even though there's nothing underneath it to
+stand on but more empty space and whatever ship got there first.
 
 **Beyond the forges and machine shops the yard was always going to
 have:**
