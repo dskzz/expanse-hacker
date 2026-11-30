@@ -43,7 +43,14 @@ any existing or future name that turns out just as hard to place.
   applied politically, not coercive enforcement. Earth's own nine-bloc
   fragmentation is this same trust-domain paradigm (RFC-2362) read at
   the political layer: one Earthstock lineage, nine CA roots,
-  cross-certification tracking actual diplomacy.
+  cross-certification tracking actual diplomacy. Also now: the
+  Frontier Opportunity Program's own ~2318 entry revised — Elias
+  Voss's Slayton Construction Yards tenure is a real thirty-year
+  success story, not a cover story, and its flagship vessel the
+  Clean Slate is under active construction right now
+  (`slayton-construction-yards.md`), its final passenger manifest a
+  live, unresolved political fight rather than a sealed historical
+  betrayal.
 - **`demographics.md`** — how Sol's population map actually shifted:
   Earth's non-nuclear decline, old capital surviving state collapse,
   and which cultural threads are load-bearing where (West African,
@@ -303,8 +310,17 @@ any existing or future name that turns out just as hard to place.
   external UN/OSL/ASA/MDR pressure.
 - **`slayton-construction-yards.md`** — the deliberate, better-
   reasoned replacement for Expanse's Tycho Station: a real Kirkwood
-  gap siting, an early corporate-by-necessity founding, and the
-  ownership-vs-partnership structure protecting Elias Voss.
+  gap siting, an early corporate-by-necessity founding (~2150), and
+  the ownership-vs-partnership structure protecting Elias Voss.
+  Substantially revisited: Voss's thirty-year Slayton tenure is a
+  real success story, not a cover story; the **Clean Slate**, the
+  Frontier Opportunity Program's own flagship vessel, is under active
+  construction right now, its final passenger manifest a live,
+  unresolved political fight rather than settled history; a light
+  Cole Spindle Works subcontracting tie (Ceres's own early
+  spin-habitat modules) resolved without forcing a partnership; and
+  the VARS/Voss surname coincidence kept deliberately, same logic as
+  Hetman/Hauptmann.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.

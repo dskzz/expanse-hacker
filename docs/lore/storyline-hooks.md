@@ -121,6 +121,14 @@ finished prose.
 
 ## The Belt
 
+- **Whose name actually makes the list.** The Clean Slate's final
+  passenger manifest isn't decided yet — real patronage pressure from
+  Inner sponsors on one side, Belter communities' own sense of who's
+  earned a berth on the other. Get hired to secure (or fraudulently
+  claim) a specific berth, or hired by Elias Voss himself — acting on
+  suspicion he can never quite prove — to find out whether the
+  official intake list is the only one that exists.
+  (`slayton-construction-yards.md`, `os-lineages.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
   the ASA-aligned worker councils actually running the rock day to

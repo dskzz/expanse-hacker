@@ -116,28 +116,48 @@ a separate, not-yet-dated event.)
 **~2318 — the Frontier Opportunity Program.** The one time since the
 Accord's founding that the UN, MDR, and a corporate backer (Hauptmann
 & Voskuijlen) all show up to the same table on purpose — not out of
-trust, and not under crisis, just converging self-interest. Officially:
-a joint, voluntary resettlement scheme (the **Joint Resettlement
-Initiative**, with the Frontier Opportunity Program as its flagship
-effort) offering Belters passage to a new colony, financed through
-Hauptmann & Voskuijlen. Actually: the UN and MDR also use it, quietly
-and separately from the official volunteer intake, to offload a number
-of their own inconvenient people — debtors, dissidents, troublemakers
-nobody official wants to prosecute or explain. Built at **Slayton
-Construction Yards**, a shipyard neither the UN nor MDR actually
-controls — they need its capacity, not its politics — and managed by
-**Elias Voss**, decades removed from Thisbe by now and genuinely
-convinced this is the first real thing he's done for Belters since the
-Ceres Broadcast. The yard's management, not its ownership, is Voss's
-actual leverage: the UN and the corporate backers treat him as a
-contractor to be managed, not a partner to be trusted, and the gap
-between what Voss believes he's running and what the sponsoring powers
-are actually using it for doesn't fully surface until the ship — the
-***Clean Slate*** — is already loaded and burning for departure.
-Whatever history repeats here, it isn't Thisbe's; this is decades
-later, and the ship's manifest problem is a different shape of the
-same old question this corpus keeps returning to: whose names does the
-network actually bother to get right.
+trust, and not under crisis, just converging self-interest: a joint,
+voluntary resettlement scheme (the **Joint Resettlement Initiative**,
+with the Frontier Opportunity Program as its flagship effort) offering
+Belters passage to new colonies, financed through Hauptmann &
+Voskuijlen. Built at **Slayton Construction Yards**, a shipyard
+neither the UN nor MDR actually controls — they need its capacity, not
+its politics — and managed by **Elias Voss**, decades removed from
+Thisbe by now and genuinely convinced this is the first real thing
+he's done for Belters since the Ceres Broadcast.
+
+**He's right to be convinced.** Three decades of real, competent
+management turn Slayton into a genuine success story, not a cover
+story — Lodestar's own books (`corporations.md`,
+`slayton-construction-yards.md`) show it out-competing Anchorpoint on
+turnaround and price today, on the strength of actual work, not UN
+patronage. The yard's management, not its ownership, stays Voss's
+actual leverage, and the UN and the corporate backers still treat him
+as a contractor to be managed rather than a partner to be trusted —
+but whether that distance has ever been used for anything worse than
+ordinary corporate distance is the one thing Voss can never fully
+settle. He has no proof either way, just Thisbe's own lesson
+permanently loaded into how he reads every Inner institution since:
+that the network, and the people running it, can fail or lie without
+ever announcing it. That suspicion, not a confirmed betrayal, is what
+sits underneath the program today.
+
+**Only very recently — roughly now — did that three-decade track
+record finally buy something bigger.** A joint UN/MDR/corporate
+commitment this ambitious never fit the fifty years of renewed
+divergence since the Accord (below); it took Slayton's own proven
+reliability, with nothing comparable on offer anywhere else, to make
+the UN, MDR, and H&V willing to fund a genuine flagship vessel rather
+than another ordinary resettlement hull. That ship, the
+***Clean Slate***, is under active construction at Slayton right now
+(`slayton-construction-yards.md`) — not finished, nothing settled, a
+real and public point of pride. Whose names actually end up on its
+passenger manifest, once selection is finalized and it finally burns
+for departure, is a live political fight happening in real time, not
+a closed historical question — the same old question this corpus
+keeps returning to, whose names the network actually bothers to get
+right, now asked about a ship that hasn't sailed yet rather than one
+that already did.
 
 **~2302 → now (~2350) — roughly fifty years of renewed
 divergence.** With the coalition dissolved and no authority left to

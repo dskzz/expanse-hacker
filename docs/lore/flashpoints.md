@@ -151,6 +151,21 @@ legitimate heir of the same founding Anti-Solar Accord, disagreeing
 about what it actually requires — OSL diplomatic and recognition-
 seeking, ASA defiant and increasingly paramilitary-coded.
 
+### The Clean Slate: whose names actually make the manifest
+
+Home file: `slayton-construction-yards.md` (`os-lineages.md`). The
+Frontier Opportunity Program's flagship vessel is under active
+construction right now, a genuine point of pride built on Elias
+Voss's own thirty-year track record turning Slayton into a real
+success rather than a cover story — but its final passenger manifest
+isn't decided, a live political fight between Inner-sponsor patronage
+and Belter communities' own sense of who's earned a berth. Voss's
+own permanent, unresolved suspicion of the Inners — no proof, just
+Thisbe's lesson that institutions can fail or lie without announcing
+it — is actively engaged watching that selection happen in real
+time, not resolved history. Whether the official intake list is the
+only one that exists is deliberately left open in both directions.
+
 ### The Circuit's own drift toward Picket Station
 
 Home file: `belt-political-structure.md`. OSL built the Circuit

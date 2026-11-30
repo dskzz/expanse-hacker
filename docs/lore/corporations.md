@@ -469,10 +469,12 @@ server. See `db/components/vars-buffer-mk2.json` and
 this produces.
 
 **Vibe:** unglamorous, everywhere, the utility company nobody likes
-but everyone's hardware is stamped with. (Note: this predates Elias
-Voss's reintroduction as a historical figure elsewhere in the corpus —
-open call on whether the shared surname is a nice accident worth
-keeping or a collision worth renaming.)
+but everyone's hardware is stamped with. (Note: shares Elias Voss's
+surname by real coincidence, not a connection — resolved as a kept
+deliberate coincidence, the same logic already running on
+Hetman/Hauptmann, rather than a collision worth renaming; "Voss" is
+an ordinary enough surname for two unrelated people to carry it in a
+setting this populated. `slayton-construction-yards.md`.)
 
 **Gameplay hook:** "degrading" a VARS component — reflashing it past
 its subscription lock — is common enough Belt-wide to be an actual
@@ -544,9 +546,12 @@ second-tier by anyone who's only heard of Slayton specifically because
 of the Frontier Opportunity Program.
 
 **Gameplay hook:** the UN and the corporate backers treat Lodestar/
-Slayton as a contractor to manage, not a partner to trust — and the
-gap between what Voss believes he's running and what the sponsoring
-powers are using it for is the actual story.
+Slayton as a contractor to manage, not a partner to trust, and Voss's
+own permanent, unresolved suspicion of the Inners (no proof, just
+Thisbe's lesson) is actively engaged right now — the Clean Slate's
+own final passenger manifest, still being decided
+(`slayton-construction-yards.md`), is a live political fight, not a
+settled fact either way.
 
 ### The shipbuilding supply chain (nearby sectors, not direct competitors)
 
