@@ -349,6 +349,34 @@ actual choice of gravity most Belt stations never offer at all.
 
 ## What's actually here now
 
+**The first thing anyone actually sees on approach: an orbital
+billboard, bright enough to read the station's own name off from a
+real distance out.** Satellite-mounted display panels doing this
+exist all over Sol, wherever enough traffic or population justifies
+one — a real, common piece of system-wide infrastructure, not
+something unique to Slayton. Everyone calls them "holo-boards" or
+just "the holograms," which is a real, loose piece of everyday
+language outrunning the actual mechanism: true freestanding light in
+vacuum has nothing to scatter off, so what's actually up there is an
+enormous, extremely bright physical display array, not a projection
+hanging unsupported in space. Nobody corrects the slang. It's bright
+enough and dynamic enough that "hologram" is what it looks like,
+which turned out to be all that mattered.
+
+**Slayton's own board is sited at the original wheel itself** —
+neutral ground, visible equally from both trunks, predating the
+Yard/Port split entirely — cycling through the station's own name,
+the Crossroads of Sol tagline in full, Trunk Series schedules, and
+whatever the *Clean Slate*'s own construction milestones currently
+are. Commissioned jointly by Lodestar and the Residents' Council, one
+of the few things both genuinely agree is worth the expense: real
+civic pride and real commercial sense in the same fixture, since
+advertising to the traffic that is Slayton's whole economy is just
+good business. Locals use it as a literal meeting point —
+"under the Crossroads sign" means something specific here, the same
+way a real city's own famous landmark ends up as shorthand for a
+place to meet.
+
 **Beyond the forges and machine shops the yard was always going to
 have:**
 
@@ -807,6 +835,11 @@ competing with everywhere else for population rather than just labor.
 
 ## Open threads
 
+- Orbital billboards ("holo-boards") are now established as a real,
+  system-wide piece of infrastructure, not unique to Slayton — which
+  other locations actually have one, and who operates the general
+  technology/ad-space business behind them system-wide, is open for
+  whenever a scenario or another location's revisit pass needs it.
 - Whether the Clean Slate's final passenger manifest, once selection
   closes, matches its official intake list — deliberately left open,
   the single sharpest live hook this file produces. A natural

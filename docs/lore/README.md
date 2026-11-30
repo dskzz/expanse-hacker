@@ -401,7 +401,13 @@ any existing or future name that turns out just as hard to place.
   maneuvering for tug and cargo work), both Divisions run leagues in
   both sports the same way the US and Canada both have real hockey
   and baseball leagues, and the annual cross-Division championship
-  has a name: **the Trunk Series**.
+  has a name: **the Trunk Series**. Also now: orbital billboards
+  ("holo-boards") established as real, system-wide infrastructure —
+  satellite-mounted display panels, not true freestanding holograms
+  (vacuum has nothing to scatter light off), the slang just outran
+  the mechanism — with Slayton's own sited neutrally at the original
+  wheel, cycling the Crossroads of Sol tagline, Trunk Series
+  schedules, and the Clean Slate's own build progress.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
