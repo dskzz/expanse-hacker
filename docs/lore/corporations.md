@@ -448,6 +448,22 @@ from Driftcast's independent-press framing, for symmetry with UNBC/
 MPA, or whether Belt media staying more fragmented is itself the
 point of contrast. Not decided.
 
+**Travel/reference publishing, a real category distinct from news:**
+- **The Wayfarer Almanac** (Earth) — a plain, old, genuinely trusted
+  institution rather than a branded product, the real register
+  already running on this corpus's other old-money Earth entities
+  (Trellis, Threshold, Commonware). Started as an ordinary practical
+  travel reference in the early ambition-and-rivalry era
+  (`frontier-timeline.md`) and simply never stopped adding editions
+  as the frontier moved outward — two and a half centuries of
+  continuous, unglamorous publication rather than a recent creation,
+  which is exactly what gives it standing to cover Earth, Mars, the
+  Belt, and the outer system in the same voice without reading as any
+  one bloc's own mouthpiece. Neutral enough that Clarion, Driftcast,
+  UNBC, MPA, and JBS all treat it as a harmless fixture rather than a
+  competitor, since it has never once touched news or politics in two
+  hundred fifty years.
+
 ## The independents
 
 Roughly thirty companies genuinely competing for market share, with no

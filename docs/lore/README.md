@@ -1076,7 +1076,12 @@ any existing or future name that turns out just as hard to place.
   `frontier-timeline.md`, `ganymede-condominium.md`). Also now:
   Driftwood Salvage & Reclamation is the receiving end of Earth's own
   Equatorial Bulk Export Program, "the Trash Train"
-  (`earth-resources-and-pressures.md`).
+  (`earth-resources-and-pressures.md`). Also now: **The Wayfarer
+  Almanac** (Earth), a travel/reference publisher distinct from the
+  news-media tier — two and a half centuries of continuous,
+  politics-free publication giving it real standing to cover the
+  whole system in one neutral voice, the in-universe identity behind
+  the visual tour-guide artifact being built alongside this corpus.
 
 ## Open threads worth knowing about before adding more
 
