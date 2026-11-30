@@ -360,10 +360,36 @@ just finally explicit.** The same practical reach that made it
 corporate-by-default at founding (above) still holds: neither the UN
 nor MDR actually administers the place, the Frontier Opportunity
 Program is a funded relationship with Lodestar's own chosen manager,
-not a jurisdiction. Lodestar's board sets policy; Voss runs it
-day-to-day with three decades of earned authority behind him. A
-company town in the oldest, most literal sense, not a political
-entity pretending otherwise.
+not a jurisdiction. A company town in the oldest, most literal sense,
+not a political entity pretending otherwise.
+
+**The actual ladder, short and plain by design:**
+
+1. **Lodestar's board** — distant, ultimate ownership and policy
+   authority, the same real relationship already established (above).
+   Sets the broad rules, doesn't run daily life.
+2. **Elias Voss, Executive Officer** — the deliberate title, not
+   "Administrator" or "Governor": a ship/yard-culture naming choice
+   that puts even the top on-site authority in a subordinate-sounding
+   seat, because formally he is one — real authority sits with the
+   distant board, same as it always has, and the nautical title is
+   Slayton's own honest way of saying so out loud rather than
+   dressing Voss up as more sovereign than he actually is. In
+   practice, thirty years of earned trust mean the board rarely
+   overrules him.
+3. **Department heads under Voss** — Yard operations, the Yard
+   Watch/Flotilla command, the trauma center, and the rest, each
+   real but unnamed (`people-pass-queue.md`).
+4. **The Residents' Council** — the real, if limited, answer to the
+   "growing case for actual voice" question (below): elected informally
+   from Slayton's own non-Lodestar population, with a standing seat at
+   Voss's own table and real consultation rights on housing allocation,
+   new-can priorities, and Yard Watch conduct. No formal veto over
+   Lodestar's board and no binding legal authority — advisory with real
+   informal weight, because Voss treats it as real, not because it's
+   written anywhere that he has to. Deliberately left open how far that
+   goes if a future Executive Officer treats it with less respect than
+   Voss does.
 
 **Security stays entirely in-house, a deliberate choice rather than
 the default this corpus runs everywhere else.** Every other major
@@ -392,6 +418,78 @@ it anyway, with mild, unresolved institutional unease rather than
 real friction — nobody else in the Belt runs an armed force entirely
 outside OSL's own umbrella, even one this modestly scoped.
 
+## Justice: a real evolution, not a system handed down whole
+
+**It started as nothing more than foreman's discipline, because for
+decades that's all it needed to be.** A workforce that's entirely
+Lodestar's own employees doesn't need a justice system, it needs
+workplace discipline — and for most of Slayton's early history
+(above), that's genuinely all there was. Through Voss's own early
+tenure, disputes mostly came to him personally, settled on his own
+judgment and his own real credibility rather than any codified
+process — it worked precisely because the population was still small
+enough, and trusted him enough, for one man's judgment to actually
+hold.
+
+**That stopped scaling once the population didn't all work for
+Lodestar anymore.** A family running a shop has no employment
+relationship with Lodestar at all, and it was never appropriate to
+settle their disputes as if they did — a real structural gap once
+non-employee residents became a real share of who actually lives
+here, not a flaw anyone designed in. What filled it is a genuine
+spectrum, the same discipline already proven out on Ceres rather than
+one invented court standing in for everything:
+
+- **Lodestar employees' own conduct and discipline** stay internal
+  HR process, unchanged from the beginning — employment matters,
+  handled as employment matters.
+- **Ordinary local disputes** between residents go to the
+  **Residents' Council** (above) acting as genuine community
+  mediation — informal, not legally binding, but carrying real
+  weight because everyone involved actually has to keep living next
+  to each other afterward.
+- **Serious criminal matters and anything crossing outside Slayton's
+  own boundary** route to **Threshold Arbitration**
+  (`ceres.md`, `corporations.md`) — the same Belt-wide neutral
+  arbiter already proven out for cross-domain disputes elsewhere,
+  reused rather than reinvented, since Slayton has no real reason to
+  build its own court from scratch for the cases this is actually
+  built for.
+- **The Yard Watch** enforces and keeps order but doesn't adjudicate
+  anything itself — it hands matters to whichever track above
+  actually fits, deliberately kept separate from judgment the same
+  real way policing and courts stay separate anywhere this corpus
+  takes seriously.
+
+## Old cans versus new cans: age, not identity — the deliberate opposite of Ceres
+
+**The whole point of building many small cans instead of a few huge
+ones was to avoid exactly the fragmentation Ceres has.** Ceres's Twin
+Cans each grew large enough, early enough, to become genuinely
+separate city-states with their own real governments (`ceres.md`) —
+possible precisely because each can was big enough to actually support
+one. No single can at Slayton is, and that's deliberate: the same
+Residents' Council and the same Executive Officer cover the whole
+cluster uniformly, so there's no can anywhere near large enough to
+grow its own competing government even if it wanted to.
+
+**The texture that does exist runs by age and ring, the same honest
+shape Ganymede's own old-core-versus-new-edge friction already
+takes** (`ganymede-condominium.md`) — not Ceres's harder identity
+split. The earliest cans, built modestly back when Voss's own
+success was still new and money was tighter, hold the station's real
+old guard: veteran Lodestar families who were here before any of
+this was a destination, real pride in having actually built the
+place's reputation, and a standing, unglamorous grievance that the
+newer cans get nicer amenities on money the old guard's own decades
+of work made possible. The newest cans, built on the Clean Slate
+era's own fresh investment, hold newcomers drawn by exactly what
+Slayton now offers — lower tax, real modernity, an actual choice of
+gravity — genuinely wealthier on average and carrying none of the
+old guard's own earned standing. Mild, real, mutually a little
+resentful, and deliberately never sharper than that — the same
+surface-tension register this whole revisit has stayed inside.
+
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
 not conflict.** The same classic, real company-town friction applies
@@ -419,9 +517,10 @@ competing with everywhere else for population rather than just labor.
   Lodestar's board, the Clean Slate's own chief engineer or project
   lead, whoever currently represents the UN/MDR/H&V sponsors' own
   interests on-site, whoever actually runs the trauma center,
-  whoever commands the Yard Watch and the Yard Flotilla, and whoever
+  whoever commands the Yard Watch and the Yard Flotilla, whoever
   built or now manages the can cluster if distinct from Voss's own
-  office, all added to `people-pass-queue.md`.
+  office, and the Residents' Council's own current members, all
+  added to `people-pass-queue.md`.
 - No current population figure is pinned down — large enough to
   support schools, a concert hall, and real civic life, but not sized
   relative to Ceres or Ganymede yet; open for whenever a scenario
@@ -429,11 +528,11 @@ competing with everywhere else for population rather than just labor.
 - No individual can has a name of its own yet — plausibly worth it
   once a scenario needs to refer to one specifically rather than just
   "a can."
-- Whether the growing non-Lodestar population's push for real voice
-  ever produces an actual institution (something as concrete as
-  Ganymede's Admin, or nothing formal at all) is deliberately left
-  open — the natural next question once this thread gets picked up
-  again, not resolved here.
+- Resolved: the Residents' Council exists, with real consultative
+  weight but no binding authority over Lodestar's board. Still
+  deliberately open: whether a future Executive Officer with less of
+  Voss's own credibility would actually honor it, or let it quietly
+  become powerless — not a question this file needs to answer now.
 - Vishvakarma's own future revisit pass should pick up the explicit
   mirror with Slayton from its own side (Earth-ward vs. Belt-ward)
   rather than this file carrying the whole comparison alone.
