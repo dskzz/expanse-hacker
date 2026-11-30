@@ -401,13 +401,25 @@ any existing or future name that turns out just as hard to place.
   maneuvering for tug and cargo work), both Divisions run leagues in
   both sports the same way the US and Canada both have real hockey
   and baseball leagues, and the annual cross-Division championship
-  has a name: **the Trunk Series**. Also now: orbital billboards
-  ("holoboards") established as real, system-wide infrastructure —
-  satellite-mounted display panels, not true freestanding holograms
-  (vacuum has nothing to scatter light off), the slang just outran
-  the mechanism — with Slayton's own sited neutrally at the original
-  wheel, cycling the Crossroads of Sol tagline, Trunk Series
-  schedules, and the Clean Slate's own build progress. Also now: a
+  has a name: **the Trunk Series**, with vac-ball's reigning champion
+  named — **the Redwards**, a Yard Division team (scorpion mascot,
+  industrial red-and-black). Above that now sits **the Sol Series**,
+  vac-ball's actual system-wide championship, station champion
+  against station champion, only in its twelfth annual year, hosted
+  at Slayton by default rather than by rule (it's the one piece of
+  ground everyone's own fans can reach about equally easily) — the
+  Redwards standing in as Slayton's permanent entry, with the first
+  real opponent pinned down: **the Ceres Eagles**, Ceres's own
+  vac-ball champion, proof the sport has genuinely spread past
+  Slayton. Also now: orbital billboards ("holoboards") established
+  as real, system-wide infrastructure — a polyglass panel lit by one
+  compact, remotely-reprogrammable projector (rear-projection/
+  Pepper's-ghost logic at orbital scale, not a true freestanding
+  hologram), with Slayton's own board a free-floating satellite
+  stationed where inbound traffic converges rather than attached to
+  the wheel, cycling the Crossroads of Sol tagline, Trunk Series and
+  Sol Series schedules, and the Clean Slate's own build progress.
+  Also now: a
   Spotter network (small detection/tracking satellites reporting into
   Traffic Control, since the Kirkwood gap is only relatively cleared)
   and an independent Breaker fleet (small contractors working the

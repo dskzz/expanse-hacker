@@ -378,8 +378,8 @@ free-floating satellite platform of its own, stationed out where
 inbound traffic genuinely converges rather than bolted to any one
 piece of the wheel or either trunk — neutral in a way that predates
 the Yard/Port split entirely — cycling through the station's own
-name, the Crossroads of Sol tagline in full, Trunk Series schedules,
-and whatever the *Clean Slate*'s own construction milestones
+name, the Crossroads of Sol tagline in full, Trunk Series and Sol
+Series schedules, and whatever the *Clean Slate*'s own construction milestones
 currently are. Commissioned jointly by Lodestar and the Residents'
 Council, one of the few things both genuinely agree is worth the
 expense: real civic pride and real commercial sense in the same
@@ -836,9 +836,30 @@ recreational version of what they already do for work.
 station's own established trunk vocabulary rather than inventing
 something unrelated, the same shape as a real Subway Series. An
 annual cross-Division championship, best Yard team against best Port
-team, in whichever sport is in season. No specific teams or league
-names pinned down yet, left open for whenever a scenario actually
-wants one.
+team, in whichever sport is in season. Vac-ball's reigning Trunk
+Series champion, and by extension the whole station's vac-ball flag
+carrier, is **the Redwards** — a Yard Division team, scorpion
+mascot, the industrial red-and-black of the Yard's own safety
+livery, the name itself just Yardsider slang (red + yards) worn
+proudly rather than explained.
+
+**Above the Trunk Series sits something bigger, and newer: the Sol
+Series** — vac-ball's actual system-wide championship, station
+champion against station champion, now that the sport has spread far
+enough past Slayton's own Yard that it needed one. Only in its
+twelfth annual year, which tells its own story: the Trunk Series has
+been settling Yard-versus-Port bragging rights for generations, but a
+real interstation league structure is recent, still consolidating,
+still mostly an open question which stations' leagues even count yet.
+Slayton hosts it by default rather than by rule — nobody had to
+legislate it, "the Crossroads of Sol" being the one piece of ground
+every station's own fans can reach roughly as easily as everyone
+else's — with the Redwards standing in as Slayton's own permanent
+entry against whichever station sends its champion that year. The
+first name genuinely established on the other side of that fixture:
+**the Ceres Eagles**, Ceres's own vac-ball champion, proof the sport
+is already a real system-wide thing and not just a Slayton
+curiosity.
 
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
@@ -872,6 +893,11 @@ competing with everywhere else for population rather than just labor.
   closes, matches its official intake list — deliberately left open,
   the single sharpest live hook this file produces. A natural
   `storyline-hooks.md` entry.
+- The Sol Series has only two sides pinned down so far (the Redwards
+  and the Ceres Eagles) and no fixed field of entrants — which other
+  stations' leagues count as real Sol Series contenders, how a
+  station qualifies, and whether it's single-elimination or a real
+  series format are all open for whenever a scenario needs them.
 - No named figures anywhere in the governance ladder: Lodestar's
   board, the CFO/CSO/CIO, the Head of Security and both deputies, the
   Yard Flotilla Commander, the Traffic Control Director, the Clean
