@@ -534,8 +534,13 @@ personal/PNI layer.
 ### Lodestar Shipyards — shipbuilding integrator (Belt)
 
 **Sells:** full-ship construction and integration — owns **Slayton
-Construction Yards** as one of its facilities, run day-to-day by Elias
-Voss, corporately owned by Lodestar's board.
+Construction Yards** ("Slayton Station," `slayton-construction-yards.md`)
+as one of its facilities, run day-to-day by Elias Voss, corporately
+owned by Lodestar's board. Unlike every other major tenant in this
+corpus, security stays entirely in-house rather than contracted to
+Palisade, Bastion, Redline, or the Picket — **the Yard Watch** on the
+ground, **the Yard Flotilla** for convoy escort and anti-piracy,
+sized for exactly that and not a rival navy.
 
 **How they make money:** faster turnaround and lower bids than
 Anchorpoint; the yard everyone *without* a joint UN/MDR contract

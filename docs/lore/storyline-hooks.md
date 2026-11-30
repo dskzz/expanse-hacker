@@ -129,6 +129,14 @@ finished prose.
   suspicion he can never quite prove — to find out whether the
   official intake list is the only one that exists.
   (`slayton-construction-yards.md`, `os-lineages.md`)
+- **A real voice, or just a suggestion box.** Slayton's own non-
+  Lodestar population — families, small businesses, people who moved
+  there and never worked a yard shift — wants real input into how a
+  company town that's outgrown its own workforce actually gets run.
+  Get hired by that push to find genuine leverage over Lodestar's
+  board, or by the board itself to make the push look smaller and
+  less organized than it actually is.
+  (`slayton-construction-yards.md`)
 - **Who actually runs Vesta.** Get hired by the distant,
   Trust-affiliated portfolio holder to undermine the legitimacy of
   the ASA-aligned worker councils actually running the rock day to

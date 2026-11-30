@@ -231,34 +231,56 @@ necessity first. It becomes a waypoint clinic for transiting Belt and
 Jupiter-bound traffic second, purely because of where the yard
 already sits.
 
-## The housing cylinder: lower gravity is the easier engineering problem, not the harder one
+## The cans: many, smaller, each tuned to a purpose
 
-**Yes, a genuinely large rotating drum at 0.3–0.5g is not just
-feasible, it's an easier target than what Cole Spindle Works already
-built for Ceres.** The Cole Standard already fixes one working
-answer: 0.75g at 1 RPM needs roughly a 670-meter radius (centripetal
-acceleration scales as the square of spin rate times radius, so
-hitting a lower gravity at the *same* radius just means spinning
-slower — more comfortable, not less — and hitting the *same* comfort
-rate at a lower gravity target needs proportionally *less* radius,
-not more). A 0.5g drum at a comfortable 1 RPM needs under 450 meters;
-a 0.3g drum needs even less. Lower-g housing is cheaper and easier to
-build than Ceres's own cylinders, not a stretch beyond them.
+**Not one giant cylinder — a growing cluster of smaller ones, and
+smaller is the right call, not a compromise.** The Cole Standard's
+own 0.75g at 1 RPM needs roughly a 670-meter radius (centripetal
+acceleration scales as spin rate squared times radius). Slayton has
+no reason to match that scale: a can a fraction of the size, on the
+order of 100–150 meters, still comfortably covers the whole 0.1–0.5g
+range Belters actually want at well under 2 RPM — smaller radius
+just means slightly faster spin for the same gravity, and this
+corpus's own Belters, generations deep in unusual accelerations
+already, don't need Ceres's own conservative margins. Smaller cans
+are also the better *commercial* choice regardless of comfort math:
+modular, incrementally buildable as the population actually grows
+rather than one monolithic bet, and each one's own rate can be tuned
+independently rather than forcing everyone onto a single number.
 
-**And there's a real in-universe reason to actually want the lower
-number, not just an engineering convenience.** Slayton's own
-population is about as deeply, purely Belter-adapted as this corpus's
-demographics get — generations deep, with none of Ceres's own
-heritage-mixed founding population pulling its own gravity choice
-toward a brokered compromise. A genuinely Belter-coded settlement
-choosing something closer to its own population's actual gravity
-comfort, rather than inheriting Ceres's own negotiated 0.75g
-politics, is the honest version of what a true Belter settlement
-would pick if nobody from the inner system were in the room arguing
-for anything higher. Plausibly built by **Cole Spindle Works** itself
-(`corporations.md`) — reusing the same proven Cole Standard tooling
-and expertise already subcontracted here once before (above), rather
-than inventing new spin-habitat engineering from scratch.
+**"Welcoming to all Belters" means a real menu, not a mandate.**
+Multiple habitat cans spin at different rates — up to 0.5g at the
+high end, lower options alongside it — so residents actually choose
+their own comfort level rather than inheriting Ceres's own single
+negotiated compromise. Industrial cans run their own independent
+rates too, chosen for process needs as much as worker comfort: some
+fabrication work genuinely wants a little gravity to settle molten
+material and handle heavy parts safely, the same real reason the
+low-g factories above specifically want the opposite. A real menu of
+industrial gravities, not one standard imposed everywhere.
+
+**Each can's own deck layout follows the same real spin-habitat
+logic throughout:** effective gravity rises with distance from the
+spin axis, so the outermost ring holds genuinely spacious habs (full
+comfort, the gravity residents actually chose); the next decks in
+hold commerce — shops, markets, the real consumer variety the
+Crossroads role already produces; and the innermost decks, nearest
+the axis where gravity drops toward zero, hold storage, environmental
+systems, and infrastructure that was never going to care about
+gravity anyway and benefits from easy zero-g access regardless.
+
+**Plausibly built by Cole Spindle Works** (`corporations.md`) across
+the whole cluster — reusing the same proven Cole Standard tooling and
+expertise already subcontracted here once before (above), scaled
+down rather than reinvented, and "cans" itself is the same real
+Belter slang already in use at Ceres's own Twin Cans — shared
+vocabulary, not a coincidence worth hiding.
+
+**And people are actually moving here for it.** Belters system-wide,
+not just Slayton's own workforce, are starting to look at Slayton as
+a real, permanent address rather than somewhere to work a contract
+and leave — low tax, genuine modernity, real medical care, and an
+actual choice of gravity most Belt stations never offer at all.
 
 ## What's actually here now
 
@@ -278,9 +300,9 @@ have:**
 - **Repair slips**, doing for damaged ships passing through what the
   main yards do for new construction — the transshipment role's own
   natural extension.
-- **Low-g sports and recreation**, sited nearer the housing cylinder's
-  own spin axis where effective gravity drops toward zero — the
-  classic, genuinely real spin-habitat perk, not wasted space.
+- **Low-g sports and recreation**, sited nearer a can's own spin axis
+  where effective gravity drops toward zero — the classic, genuinely
+  real spin-habitat perk, not wasted space.
 - **Greenhouses**, feeding a population this size the same real way
   every other dome or can in this corpus has to.
 - **A concert hall and auditorium, schools, and the frontier
@@ -331,6 +353,62 @@ the way the real Slayton/Slayton naming clash was; it's a small,
 plausible texture of a setting this populated; not worth forcing a
 connection where none exists.
 
+## Politics: corporate, self-contained, and armed enough to matter
+
+**Slayton runs under its own auspices, and that's not new — it's
+just finally explicit.** The same practical reach that made it
+corporate-by-default at founding (above) still holds: neither the UN
+nor MDR actually administers the place, the Frontier Opportunity
+Program is a funded relationship with Lodestar's own chosen manager,
+not a jurisdiction. Lodestar's board sets policy; Voss runs it
+day-to-day with three decades of earned authority behind him. A
+company town in the oldest, most literal sense, not a political
+entity pretending otherwise.
+
+**Security stays entirely in-house, a deliberate choice rather than
+the default this corpus runs everywhere else.** Every other major
+tenant in this corpus contracts Palisade, Bastion, Redline, or the
+Picket (`corporations.md`); Slayton doesn't, and it's consistent with
+everything already established about the place — Voss's own earned
+wariness of outside institutions holding leverage over something
+this valuable, and Lodestar's own commercial logic once a facility is
+large and valuable enough that paying an outsider's margin stops
+making sense. Ground security goes by the same plain, functional
+naming register as everything else here: **the Yard Watch.**
+
+**A small escort/anti-piracy flotilla follows directly from what the
+yard already is, not a new capability bolted on.** A shipyard builds
+its own patrol and escort craft the same way it builds anything
+else — real commercial motive, not military ambition: Slayton's own
+cargo and the traffic that makes its transshipment economy work are
+worth defending directly rather than trusting entirely to OSL's own
+Picket, which exists because OSL itself has no standing force
+(`belt-political-structure.md`). Called, with the same deliberate
+plainness, **the Yard Flotilla** — sized for convoy escort and
+point defense, not a rival navy, and Voss has every reason to keep it
+that way: anything grander invites exactly the kind of inner-system
+scrutiny his own thirty years have been spent avoiding. OSL notices
+it anyway, with mild, unresolved institutional unease rather than
+real friction — nobody else in the Belt runs an armed force entirely
+outside OSL's own umbrella, even one this modestly scoped.
+
+**Not a strife-filled station, and deliberately not a boring one
+either — the real tension is success outgrowing its own government,
+not conflict.** The same classic, real company-town friction applies
+once a population grows this far past the original workforce it was
+built to house: residents who aren't Lodestar employees, raising
+families and running their own small businesses, have a real and
+growing case for some actual voice in how the place is run, against
+a corporate authority that still answers only to its own board.
+Nothing here has escalated to crisis, and it's deliberately not
+meant to — the same surface-tension register already locked in for
+Ganymede, just produced by a company town's own real growing pains
+rather than Big Ag's licensing fights. And Slayton's own pull is
+starting to matter beyond its own gates: other Belt institutions are
+beginning to notice a real, if quiet, drift of Belters choosing
+Slayton over home, the first station in this corpus genuinely
+competing with everywhere else for population rather than just labor.
+
 ## Open threads
 
 - Whether the Clean Slate's final passenger manifest, once selection
@@ -340,16 +418,22 @@ connection where none exists.
 - No named figures beyond Voss himself: whoever actually runs
   Lodestar's board, the Clean Slate's own chief engineer or project
   lead, whoever currently represents the UN/MDR/H&V sponsors' own
-  interests on-site, whoever actually runs the trauma center, and
-  whoever built or now manages the housing cylinder if it's distinct
-  from Voss's own office, all added to `people-pass-queue.md`.
+  interests on-site, whoever actually runs the trauma center,
+  whoever commands the Yard Watch and the Yard Flotilla, and whoever
+  built or now manages the can cluster if distinct from Voss's own
+  office, all added to `people-pass-queue.md`.
 - No current population figure is pinned down — large enough to
   support schools, a concert hall, and real civic life, but not sized
   relative to Ceres or Ganymede yet; open for whenever a scenario
   needs a specific number.
-- The housing cylinder has no name of its own yet — plausibly worth
-  one once a scenario actually needs to refer to it as somewhere
-  specific rather than just "the cylinder."
+- No individual can has a name of its own yet — plausibly worth it
+  once a scenario needs to refer to one specifically rather than just
+  "a can."
+- Whether the growing non-Lodestar population's push for real voice
+  ever produces an actual institution (something as concrete as
+  Ganymede's Admin, or nothing formal at all) is deliberately left
+  open — the natural next question once this thread gets picked up
+  again, not resolved here.
 - Vishvakarma's own future revisit pass should pick up the explicit
   mirror with Slayton from its own side (Earth-ward vs. Belt-ward)
   rather than this file carrying the whole comparison alone.

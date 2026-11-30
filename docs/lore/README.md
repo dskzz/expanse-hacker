@@ -335,7 +335,21 @@ any existing or future name that turns out just as hard to place.
   (ZBLAN fiber-optic manufacturing), a major comms relay hub, repair
   slips, schools, a concert hall, and light supplementary ore
   refining. Explicitly named as Vishvakarma's own Belt-ward mirror
-  (Earth-ward vs. Belt-ward, same basic shape).
+  (Earth-ward vs. Belt-ward, same basic shape). Revisited a third
+  time the same day: the single housing cylinder became **many
+  smaller cans** instead, each independently spun (up to 0.5g,
+  genuinely easier at smaller radius, not harder) for both habitat
+  comfort and industrial process need, real Belters system-wide now
+  looking at Slayton as a permanent address rather than just a
+  contract. Politics made explicit: corporate, under Lodestar's own
+  auspices, with security kept entirely in-house for the first time
+  in this corpus — **the Yard Watch** on the ground, **the Yard
+  Flotilla** for escort/anti-piracy, deliberately scoped short of a
+  real navy. Deliberately not strife-filled, but not boring either:
+  the real tension is a company town outgrowing its own government,
+  non-Lodestar residents wanting real voice, and other Belt
+  institutions starting to notice Slayton's own quiet pull on
+  population.
 - **`rickover-naval-yards.md`** — the physical place behind
   `corporations.md`'s Earth military-industrial decline arc: Luna
   plus dispersed orbital facilities, `UN:LUNA:RICKOVER`.
