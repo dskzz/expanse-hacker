@@ -394,8 +394,11 @@ any existing or future name that turns out just as hard to place.
   Earth baseball (no breaking pitches, re-speced ball and bat,
   fifteen-foot leaping catches, pressure-suit uniforms, an eerie
   thin-and-wrong version of sound rather than true silence); and
-  zero-g 3D lacrosse, Port Division's own, played in open volume
-  rather than on a field. Each side's preference is secretly a
+  **the Crosse**, Port Division's own zero-g 3D sport (named from
+  lacrosse's own real etymology, *la crosse*, the stick itself; in
+  Rock Talk, the Belter pidgin, it loses its article entirely and is
+  just "Crosse"), played in open volume rather than on a field. Each
+  side's preference is secretly a
   recreational version of its own day job (Yard already lives in
   pressure suits for hull work, Port already does real 3D
   maneuvering for tug and cargo work), both Divisions run leagues in

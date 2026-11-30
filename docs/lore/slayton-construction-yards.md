@@ -822,15 +822,31 @@ the same dexterity base to absorb a pitch arriving at full,
 undecayed velocity at close range — exactly why catcher's gear
 already reads as visibly bulkier.
 
+**Port Division's own answer: the Crosse** — officially "zero-g
+lacrosse" on whatever paperwork Port Division bothers to file, but
+nobody on the dock floor calls it that, and in Rock Talk it loses
+its article entirely and is just **Crosse**, the same official-name-
+versus-lived-name split the station itself already has. Played in a
+genuinely open volume rather than on a flat field — goals mounted
+at multiple points around the arena's own interior, not just two
+opposite ends, so a player's own "up" is relative to whoever they're
+facing rather than fixed. The name itself reaches back to the real
+sport's own etymology (*la crosse*, French for the stick), which
+reads as a deliberate reclamation once you notice there's no actual
+grass or cross-check penalty left in it — just the stick, the net,
+and a genuinely three-dimensional game built around the same
+tug-drone and cargo-handling 3D maneuvering Port's own workforce
+already does for a living.
+
 **The real reason the preference splits the way it does: it's each
 side's own day job, recreational.** Yard's own workforce already
 lives in pressure suits doing real hull and exterior fabrication
 work, so vac-ball is a natural extension of a competency they
 already have. Port's own workforce already does real 3D maneuvering
 for a living — tug-drone piloting, zero-g cargo handling — so
-zero-g lacrosse (above) is the same thing for them. Not an arbitrary
-cultural assignment; each side's favorite sport is secretly a
-recreational version of what they already do for work.
+Crosse is the same thing for them. Not an arbitrary cultural
+assignment; each side's favorite sport is secretly a recreational
+version of what they already do for work.
 
 **The rivalry has a real name: the Trunk Series** — reusing the
 station's own established trunk vocabulary rather than inventing

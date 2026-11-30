@@ -152,7 +152,7 @@ finished prose.
   dirt, or by Voss himself to keep it from turning into more than
   needling. (`slayton-construction-yards.md`)
 - **Fixing the feeder system.** A Yard vac-ball farm team and a Port
-  zero-g lacrosse club are both fighting for the same hab set's own
+  Crosse club are both fighting for the same hab set's own
   loyalty and the same scarce arena time. Get hired to throw a game,
   expose a fixed one, or settle which side actually gets the slot —
   the biggest rivalry on the station, running entirely through sports
