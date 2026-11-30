@@ -718,6 +718,29 @@ over gear, catchers visibly bulkier and more reinforced given what
 they're catching at close range — genuine room for teams to compete
 on suit design as its own bragging right.
 
+**The one piece of gear that genuinely had to be invented rather
+than adapted: the fielding glove.** A standard gas-pressurized EVA
+glove fights the wearer constantly — internal pressure wants to
+balloon the fingers straight, a real, well-documented problem for
+actual pressure-suit work — and would make a competitive catch-and-
+transfer basically impossible. Yard's own glove instead builds a real
+baseball glove's pocket-and-webbing shape (which already does most of
+the catching passively) into a mechanical-counter-pressure sealed
+layer rather than a gas-pressurized one — real existing spacesuit
+research (MIT's actual BioSuit work), not invented technology,
+holding the pressure boundary through a tight, mechanically-
+restraining fit instead of inflation, which is what actually gives
+fielders the dexterity the sport needs. The rest of the suit stays
+closer to ordinary vacuum-work gear, since running, jumping, and
+throwing are gross motor work a normal joint already handles — only
+the hand needed real invention, and the people who invented it are
+the same workforce that already lives in pressure suits for a living,
+one more genuine point of craft pride rather than just equipment.
+Catchers' gloves go further still, layering real impact padding onto
+the same dexterity base to absorb a pitch arriving at full,
+undecayed velocity at close range — exactly why catcher's gear
+already reads as visibly bulkier.
+
 **The real reason the preference splits the way it does: it's each
 side's own day job, recreational.** Yard's own workforce already
 lives in pressure suits doing real hull and exterior fabrication
