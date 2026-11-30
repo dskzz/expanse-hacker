@@ -616,6 +616,21 @@ any existing or future name that turns out just as hard to place.
   own ring of hydroponic farms, and a mass driver originally built to
   launch grain down to Earth before its later regolith-to-orbit
   repurposing above.
+- **`spitzer-station.md`** (NEW) — closes the corpus's clearest
+  remaining gap: Spitzer Station, Earth-orbital, sited above the Van
+  Allen belts, where the actual fusion-torch confinement physics gets
+  cracked (~2090s–2115, Phase 0, `frontier-timeline.md`), with
+  Korolev Propulsion and Vernadsky Systems clustering around it on
+  early H&V financing. Large as a built complex, small and closed as
+  a population — a technical elite on rotating tours, never a
+  settlement. Superseded for cutting-edge physics by Mercury's Deep
+  Ring (~2190–2200) but not decommissioned: survives as Korolev's and
+  Vernadsky's own closed applied-engineering and certification
+  campus, which is why H&V's quiet equity in both still pays out. Most
+  load-bearing fact: Spitzer's own early technical elite is plausibly
+  who actually organizes the real council that becomes Ceres's own
+  Rada in the 2140s — the birthplace of Ceres's oldest institution, two
+  centuries before "Hetman" was ever a title there.
 
 ## Saturn
 

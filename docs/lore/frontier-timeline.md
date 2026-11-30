@@ -261,8 +261,10 @@ place in the whole corpus: it genuinely is.
   refinery" both stay unnamed, open for a future people/location pass.
 - The Pacific, broader-Asian, and South American diaspora colonies
   from ~2180–2200 are flagged but unsited.
-- Spitzer Station's current (~2350) status — still operating in a
-  reduced, legacy capacity, or fully superseded and decommissioned by
-  Mercury's much larger Deep Ring — isn't decided.
+- Resolved: Spitzer Station now has its own file
+  (`spitzer-station.md`) — superseded by Mercury's Deep Ring for
+  cutting-edge physics (~2190–2200), but not decommissioned; it
+  survives as Korolev Propulsion's and Vernadsky Systems' own closed,
+  rotating-crew applied-engineering and certification campus.
 - No named figures anywhere in this file yet — added to
   `people-pass-queue.md`.

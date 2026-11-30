@@ -130,6 +130,12 @@ here).
 - **Ganymede's dome construction** (`ganymede-condominium.md`) —
   Ganymede Dome Works' and Quickshell Construction's own founders,
   and whoever currently holds the Dome Safety Inspector post.
+- **Spitzer Station** (`spitzer-station.md`) — the original
+  confinement breakthrough's own lead physicist or team; the founding
+  academic consortium's own name and administrator; Spitzer's current
+  (~2350) chief engineer or station director; and whoever actually
+  organized the real council that left Spitzer to found the Rada on
+  Ceres.
 - **Callisto / the Jovian Development Company** (`callisto.md`) —
   the JDC's current administrator; the Callisto Home Rule League's
   leadership and the United Moons wing's leadership (possibly the
