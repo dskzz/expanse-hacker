@@ -261,6 +261,20 @@ finished prose.
   that data is ever delayed, withheld, or simply wrong at exactly the
   wrong moment. (`earth-political-structure.md`)
 
+## Flagged for the first short-story push
+
+- **The showcase story: a "Casey at the Bat" for vac-ball.** A
+  Trunk Series game, a packed arena, a 3-2 count, and the eerie
+  near-silence where a real crowd roar should be — the first natural
+  candidate for the open-setting short-story push discussed this
+  session (2026-11-30), specifically because it needs zero corpus
+  knowledge to land. Open choice not yet made: play the beat straight
+  (the hometown hero misses, same gut-punch as the real poem) or
+  subvert it, given the real tension here isn't just the swing, it's
+  everything already built around it (Yard-vs-Port civic stakes, the
+  MCP glove, the sound that shouldn't be there). Not drafted yet.
+  (`slayton-construction-yards.md`)
+
 ## Still open
 
 - A corpus-wide sweep has now been done once (2026-11-29), converting
