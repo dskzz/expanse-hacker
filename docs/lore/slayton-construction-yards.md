@@ -391,6 +391,22 @@ stand on but more empty space and whatever ship got there first.
 **Beyond the forges and machine shops the yard was always going to
 have:**
 
+- **The shipyard itself splits into two distinct spaces, not one.**
+  Most of the actual fabrication — forges, machine shops, interior
+  fit-out, the half-built hull's own interior — happens inside a
+  pressurized assembly hall, built zero-g on purpose: moving and
+  positioning hull sections the size of the *Clean Slate*'s own frame
+  is dramatically easier without gravity fighting every crane and
+  winch the whole time. A handful of small rotating can-modules are
+  built right into that same hall's floor plan, though — self-
+  contained spin sections for the specific processes that genuinely
+  want gravity to work properly, foundry pours and casting chief
+  among them, where molten metal actually needs a consistent "down"
+  to settle and shape correctly rather than forming floating blobs in
+  zero-g. The exterior hull-closing and final structural welding, by
+  contrast, happens out on the open-framework gantry (above) —
+  genuinely exposed to vacuum, EVA suits only, no pressurized hall at
+  all out there.
 - **Low-g factories** — manufacturing that genuinely benefits from
   microgravity conditions, the real-world-grounded example being
   ZBLAN fiber-optic cable, which actually does come out with fewer
