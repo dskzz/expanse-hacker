@@ -37,6 +37,55 @@ and biggest permanent industrial anchor was building at a moment when
 India was genuinely ascendant on Earth, and the name reflects that
 directly rather than coincidentally.
 
+## A living craft culture, not just a borrowed name
+
+The name isn't just a plaque — Vishvakarma genuinely lives like a
+station whose founding workforce brought real craft tradition with
+them rather than importing a word and leaving the substance behind.
+
+**Vishwakarma Puja, transplanted whole.** A real, contemporary,
+living festival — the day India's own factory and machine-shop
+workers stop and ritually honor their tools and machinery — survived
+the trip off-world more or less intact, because it was always the
+one holiday actually built for a place like this. On the day itself,
+every tenant's own floor pauses: equipment gets cleaned, inspected,
+and genuinely cared for as much as blessed, new machinery or a
+refitted ship section gets a small ceremony before it ever runs load-
+bearing work, and the maze's usual jurisdictional fragmentation
+dissolves for exactly one day into something that looks, briefly,
+like a shared station-wide identity.
+
+**Workshop shrine corners.** The same real, ordinary thing many
+actual Indian machine shops keep today — a small shrine to
+Vishwakarma tucked near the heavy equipment, a lit lamp, real
+flowers grown in whatever hydroponic corner a tenant can spare —
+shows up throughout the maze's older wings, patched into decades-old
+industrial clutter rather than standing apart from it. Newer tenants
+without the tradition sometimes keep one anyway, the same way a
+building keeps a founder's portrait up long after anyone remembers
+why.
+
+**Guild lineages, not a hierarchy — skill passed hand to hand.**
+Vishvakarma's own real historical craft-guild traditions (temple-
+building sthapathis, metalworking and shipbuilding lineages) map
+cleanly onto the station's fragmented, tenant-by-tenant labor
+culture: apprenticeship, trade secrets held close, a master's own
+name meaning something specific within one wing whether or not
+anyone outside it has heard of them. A second real thread sits
+alongside it rather than competing with it — Indonesia's own Bugis
+shipbuilding tradition, a genuinely respected, non-caricatured craft
+culture that fits naturally next to a structure this old and this
+shipyard-adjacent, giving the maze's population real diversity rather
+than one imported monoculture standing in for "Indian."
+
+**Language carries some of this too**, the same way Rock Talk already
+borrowed `chai`, `guru`, and `karma` — Vishvakarma's own local creole,
+denser and older than a Belter pidgin given how long the place has
+had multiple tenants stacked on top of each other, pulls craft and
+trade vocabulary from Hindi, Bengali, Tamil, and Bahasa specifically,
+not spice-market dressing but words for tools, debts, and obligations
+between guilds. Not yet built out word by word — flagged below.
+
 ## A maze with no coherent plan, because it was never built to one
 
 Forges, refineries, factories, chemical labs, metallurgical works,
@@ -191,3 +240,7 @@ in place on their own.
   structure — a maze this old plausibly has sections nobody currently
   operating there even fully maps — is a live possibility, not yet
   decided.
+- Vishvakarma's own local creole (above) isn't built out word by
+  word yet — a real craft-and-trade vocabulary distinct from Rock
+  Talk's own Belter pidgin, left open for whenever a scenario needs
+  actual dialogue from it.
