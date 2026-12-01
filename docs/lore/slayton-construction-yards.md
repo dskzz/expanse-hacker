@@ -451,7 +451,11 @@ have:**
   exterior holoboards, just scaled down), and it's where the station
   actually sends its newest hires and its simplest routine traffic —
   genuinely useful work, just not the room anyone with seniority is
-  fighting to transfer into. Asking a veteran controller which room
+  fighting to transfer into. Voss keeps a second office right off
+  this one too, not just his original — a real, visible bet on his
+  own part that this is where Traffic Control actually ends up
+  someday, whatever the current pecking order says. Asking a veteran
+  controller which room
   is "the real one" gets the same answer every time, and it isn't the
   clean one.
 - **An independent Breaker fleet**, not Lodestar's own — small
