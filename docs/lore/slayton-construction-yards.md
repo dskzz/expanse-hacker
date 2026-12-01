@@ -457,6 +457,24 @@ have:**
   old gear and don't love watching their own floor get automated out
   from under them — but which way this is actually heading isn't
   seriously in question.
+
+  The most likely endpoint isn't closure, though — it's
+  **rededication**. As general traffic finishes its migration to the
+  new room, the old one is the natural candidate to become a
+  dedicated dockyard-operations center instead: narrower in scope,
+  but a real, permanent function rather than a slow fade into
+  disuse, especially once the yard's own footprint has grown enough
+  from building the *Clean Slate* to need that kind of focused
+  monitoring on its own. Both upgrades trace back to the same money:
+  building the *Clean Slate* forced a genuine expansion of the yard's
+  own industrial capacity, and that expanded capacity turned out to
+  have real value beyond just the one ship — enough outside
+  shipbuilding and repair contracts flowing through it to have paid
+  off its own materials and infrastructure costs by now, with real
+  profit left over. The new Traffic Control room, and the old one's
+  coming rededication to dockyard ops, are the first visible things
+  that money is actually buying — not an abstract line in Lodestar's
+  own books.
 - **An independent Breaker fleet**, not Lodestar's own — small
   contractor outfits (designated AB-01 and up, same plain register)
   working the denser rock just outside the cleared gap and selling
