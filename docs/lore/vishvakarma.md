@@ -86,6 +86,41 @@ trade vocabulary from Hindi, Bengali, Tamil, and Bahasa specifically,
 not spice-market dressing but words for tools, debts, and obligations
 between guilds. Not yet built out word by word — flagged below.
 
+## Sport: Carom, and whatever else rotates through
+
+**Carom** — reduced-gravity, near-vacuum cricket, the same underlying
+formula as Slayton's own vac-ball (`slayton-construction-yards.md`):
+thin atmosphere kills swing and seam bowling outright, but spin
+survives, since it's a bounce-friction technique off the pitch itself
+rather than an aerodynamic one, which actually makes spin bowling
+matter *more* here than in real cricket, not less. A denser, re-speced
+ball and bat keep hits from clearing the boundary trivially in low
+gravity, and fielders reuse the same mechanical-counter-pressure
+glove technology already solving the identical dexterity problem on
+Slayton rather than reinventing it. This is Vishvakarma's own real
+signature sport, for the same reason the station's own name is real
+rather than borrowed: whoever built this place brought a genuine,
+living passion for the game with them, not a curiosity.
+
+**Teams form by tenant wing, the same way everything else here
+fragments — and it's one of the only things that regularly pulls the
+maze's own fragmentation back together instead of reinforcing it.**
+An inter-wing Carom match is a far more frequent version of what
+Vishwakarma Puja does once a year: two tenants who otherwise run
+entirely separate security, law, and infrastructure showing up to the
+same pitch and actually agreeing on a shared set of rules for an
+afternoon. The inter-tenant council (below) is the natural body that
+ends up scheduling and refereeing the bigger matches, not because
+anyone assigned it that job, but because it's already the one
+structure built for exactly this kind of cross-tenant coordination.
+
+**Whether Vishvakarma fields its own team in the wider Crosse scene
+is an open, likely question rather than a settled one** — Crosse has
+already proven itself a real system-wide sport, not a Slayton
+curiosity (the Ceres Eagles, `slayton-construction-yards.md`), and a
+station this size and this old plausibly has its own entry somewhere
+in that scene, even if no specific team name is pinned down yet.
+
 ## A maze with no coherent plan, because it was never built to one
 
 Forges, refineries, factories, chemical labs, metallurgical works,
@@ -287,3 +322,8 @@ in place on their own.
   word yet — a real craft-and-trade vocabulary distinct from Rock
   Talk's own Belter pidgin, left open for whenever a scenario needs
   actual dialogue from it.
+- Whether a baseball tradition also exists at Vishvakarma is a real
+  possibility, not yet decided — plausibly brought by a different
+  slice of the station's own Earth/Luna-sourced rotational workforce
+  than the one that plays Carom, given the rotation is drawn broadly
+  rather than from one single population.
