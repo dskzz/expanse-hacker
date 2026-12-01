@@ -361,6 +361,17 @@ backbone for hulls and legacy systems, still employs enormous numbers
 of people — but it's losing ground on the thing that actually matters
 in a fight, a real gradient rather than a flat replacement.
 
+**One of those "several orbital facilities" is Vishvakarma's own main
+shipwright presence** (`vishvakarma.md`) — a fitting pairing rather
+than a coincidence: the oldest, most institutionally entrenched
+shipbuilder in Sol operating out of the oldest, most patched-together
+station in Sol, both still genuinely massive, both visibly losing
+ground to newer rivals without being anywhere close to irrelevant.
+Rickover Shipyards runs out of Vishvakarma's one modern docking
+complex specifically, not the ancient maze proper — the one part of
+the station built recently enough and rationally enough to actually
+suit a company this size.
+
 **A civilian division, same company, Boeing's actual real pattern:**
 Rickover didn't need a separate civilian builder invented alongside
 it — a large, old operation losing ground on cutting-edge military
