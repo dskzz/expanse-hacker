@@ -166,6 +166,21 @@ Simple, standard, and the one part of each tenant's own otherwise
 inconsistent design that actually looks the same everywhere, because
 the physics leaves no real room to do it differently.
 
+**One structure doesn't fit that improvised pattern at all.** A
+single, genuinely modern docking complex, recent enough to take up
+roughly an eighth of the outer ring's own circumference, where
+someone actually solved the docking problem properly instead of
+bolting one more single-axis boom onto one more module — real berths
+accepting ships from three directions at once, up, down, and
+straight out from the ring's own surface. It's also home to
+Vishvakarma's own tug drone fleet and their hangar bay, dispatched
+from here to actually guide an arriving ship to wherever its real
+destination is buried in the maze, since no visiting captain could
+realistically find one specific tenant's own tiny boom on their own
+in a structure this old and this chaotic. The one place on the whole
+station where arriving genuinely feels like arriving somewhere,
+rather than threading a needle.
+
 **Industrial and work space, especially the older wings, mostly
 doesn't spin at all.** Forges, machine shops, and ship-construction
 slots have no inherent need for gravity, and adding it costs real
