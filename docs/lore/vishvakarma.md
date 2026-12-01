@@ -105,6 +105,41 @@ asset. That also explains the mazelike, no-coherent-plan physical
 character better than a single owner ever could: nobody was ever in
 a position to demand the whole place make sense at once.
 
+## Gravity: solved locally, over and over, never once
+
+Nobody ever built Vishvakarma a spin solution the way Slayton has its
+one deliberate wheel. Every tenant who needed gravity solved it for
+themselves, separately, with whatever budget and era's technology
+they had — the result is dozens of independent, inconsistent answers
+to the same problem rather than one shared design.
+
+**Habs: a static outer shell, pill-shaped or boxy, with an
+independently rotating drum inside it.** Cheap, bolt-on-anywhere, and
+structurally honest about the fact that nobody who built one was
+thinking about anyone else's — proportions, build quality, and even
+basic dimensions vary wing to wing, because they do. On the small
+side throughout, nothing close to Slayton's own hab arms: a tenant
+solving its own immediate housing problem had no reason to build
+bigger than its own current headcount needed, and the maze's own
+chaotic footprint rarely offers room for anything larger anyway.
+
+**Industrial and work space, especially the older wings, mostly
+doesn't spin at all.** Forges, machine shops, and ship-construction
+slots have no inherent need for gravity, and adding it costs real
+money and structural complexity neither the original builders nor
+most of the tenants who came after ever had a reason to spend — so
+the default, especially in anything built before recent decades, is
+simply zero-g. Gravity shows up only where a specific function
+genuinely demands it: casting and foundry work, the same real reason
+Slayton built small spin-gravity pockets into its own otherwise
+zero-g shipyard assembly hall (`slayton-construction-yards.md`) —
+molten metal needs a consistent "down" to settle and shape correctly,
+not a floating blob. A tenant running that kind of work carves out
+its own small rotating bay for exactly that purpose and leaves
+everything else around it in zero-g, the same localized-gravity-
+pocket logic showing up independently on both stations because it's
+the same real physics, not a shared design choice.
+
 ## Ownership: formal UN authority over a byzantine real mess
 
 The UN holds ultimate jurisdiction over the Earth-Moon system itself,
