@@ -122,6 +122,14 @@ side throughout, nothing close to Slayton's own hab arms: a tenant
 solving its own immediate housing problem had no reason to build
 bigger than its own current headcount needed, and the maze's own
 chaotic footprint rarely offers room for anything larger anyway.
+Docking booms extend outward from both ends of the drum's own spin
+axis, real orbital-mechanics logic rather than decoration — the axis
+itself doesn't share the rim's own spin, so a ship can dock there
+without matching rotation at all, then crew and cargo pass down the
+boom through a despun junction into the spinning section proper.
+Simple, standard, and the one part of each tenant's own otherwise
+inconsistent design that actually looks the same everywhere, because
+the physics leaves no real room to do it differently.
 
 **Industrial and work space, especially the older wings, mostly
 doesn't spin at all.** Forges, machine shops, and ship-construction
