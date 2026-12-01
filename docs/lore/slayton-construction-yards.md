@@ -435,6 +435,24 @@ have:**
   is only *relatively* cleared, not swept empty, and a crossroads
   watching this much traffic cross through genuinely can't rely on
   one platform doing all the looking.
+- **Traffic Control's own history is really two rooms, not one.**
+  The original, much smaller Traffic Control room survives right
+  where the station's governance has always lived, near the original
+  wheel itself — the same wing that holds Voss's own Executive
+  Officer's office, worn CRT-green-and-amber consoles patched
+  together over decades, screens still plainly labeled (DT-01 and up)
+  rather than ever replaced with anything flashier. Actual day-to-day
+  ship traffic monitoring migrated outward years ago to the newer,
+  far larger platform above — a spacious, far more capable room built
+  once the old one's own volume of traffic genuinely outgrew it,
+  centered on a holographic-style sector display showing the
+  station's own silhouette and live traffic lines (the same glass-
+  and-projector trick as Slayton's exterior holoboards, just scaled
+  down). The old room never closed, though — Voss still keeps his
+  actual office there, and a standing skeleton crew still watches a
+  secondary DT-01 feed out of simple institutional habit, the same
+  reason a real company keeps its original headquarters building even
+  after most of the real work has moved elsewhere.
 - **An independent Breaker fleet**, not Lodestar's own — small
   contractor outfits (designated AB-01 and up, same plain register)
   working the denser rock just outside the cleared gap and selling
