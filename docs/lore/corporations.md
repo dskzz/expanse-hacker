@@ -370,7 +370,13 @@ ground to newer rivals without being anywhere close to irrelevant.
 Rickover Shipyards runs out of Vishvakarma's one modern docking
 complex specifically, not the ancient maze proper — the one part of
 the station built recently enough and rationally enough to actually
-suit a company this size.
+suit a company this size. Civilian work only — the same civilian
+division already established above, not the naval/military half.
+A station this fragmented, with no single security authority and
+real jurisdictional gaps between tenants, is exactly the kind of
+place naval procurement would never allow anywhere near a warship
+contract; Rickover's actual military yards stay on Luna and Earth,
+where the UN and MRN can actually secure them.
 
 **A civilian division, same company, Boeing's actual real pattern:**
 Rickover didn't need a separate civilian builder invented alongside

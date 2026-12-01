@@ -325,9 +325,12 @@ in place on their own.
   hold space inside Vishvakarma today is partly settled now: Rickover
   Shipyards runs the station's main shipwright presence out of the
   modern docking complex specifically, one of its own established
-  "several orbital facilities" (`corporations.md`). Which of the Sol
-  Industrial Trust's or other independents' operations hold space in
-  the older maze proper is still open.
+  "several orbital facilities" (`corporations.md`) — civilian work
+  only, never naval or military, since a station this fragmented with
+  no single security authority is exactly what real naval procurement
+  would refuse to put anywhere near a warship contract. Which of the
+  Sol Industrial Trust's or other independents' operations hold space
+  in the older maze proper is still open.
 - No specific founding date relative to the rest of the timeline has
   been pinned down beyond "predates the Seven Day War" — left
   deliberately vague given its sheer age.
