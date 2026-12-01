@@ -436,31 +436,27 @@ have:**
   watching this much traffic cross through genuinely can't rely on
   one platform doing all the looking.
 - **Traffic Control's own history is really two rooms, not one —
-  and the old one never stopped being the primary room.** The
-  original Traffic Control room is still in full daily use: worn
-  CRT-green-and-amber consoles patched together over decades, screens
-  still plainly labeled (DT-01 and up) rather than ever replaced with
-  anything flashier, a real working floor rather than a kept-for-
-  nostalgia museum piece. Notably, there's no office for Voss
-  attached to it at all — his actual Executive Officer's office sits
-  elsewhere entirely, nowhere near it. The newer, spacious room
-  (above) was built alongside
-  it purely as **overflow capacity**, once traffic volume genuinely
-  outgrew what one room could handle — not a replacement, and not
-  where the real authority sits. It's centered on a holographic-style
-  sector display showing the station's own silhouette and live
-  traffic lines (the same glass-and-projector trick as Slayton's
-  exterior holoboards, just scaled down), and it's where the station
-  actually sends its newest hires and its simplest routine traffic —
-  genuinely useful work, just not the room anyone with seniority is
-  fighting to transfer into. Voss does keep a dedicated office right
-  off this room, though — the only Traffic-Control-adjacent office he
-  has at all — a real, visible bet on his own part that this is where
-  Traffic Control actually ends up someday, whatever the current
-  pecking order says. Asking a veteran
-  controller which room
-  is "the real one" gets the same answer every time, and it isn't the
-  clean one.
+  and they're headed in opposite directions.** The original room is
+  hot, cramped, and stuffed full of gear: decades of patched-together
+  CRT-green-and-amber consoles, screens still plainly labeled (DT-01
+  and up) rather than ever replaced with anything flashier, a dense,
+  manual-intensive floor that genuinely needs this many stations and
+  this many hands precisely because none of it is automated. The
+  newer room is the station's actual future — built around an
+  updated holotank-style sector display (the same glass-and-projector
+  trick as Slayton's exterior holoboards, scaled down and refined),
+  genuinely automated, which is exactly why it looks sparser: fewer
+  consoles and fewer staff doing the same work, or more. Operations
+  keep migrating over to it as that automation expands, not the
+  other way around, and it already includes a large, airy dedicated
+  office with its own hardware linkups built specifically for Voss —
+  the station's real seat of power is visibly, deliberately here now,
+  not a hedge on an uncertain future. The old room isn't dead yet —
+  real skilled work still happens there, and there's a real
+  nostalgia-and-status tangle among veteran staff who came up on the
+  old gear and don't love watching their own floor get automated out
+  from under them — but which way this is actually heading isn't
+  seriously in question.
 - **An independent Breaker fleet**, not Lodestar's own — small
   contractor outfits (designated AB-01 and up, same plain register)
   working the denser rock just outside the cleared gap and selling
