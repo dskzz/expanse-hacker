@@ -437,12 +437,14 @@ have:**
   one platform doing all the looking.
 - **Traffic Control's own history is really two rooms, not one —
   and the old one never stopped being the primary room.** The
-  original Traffic Control room, right alongside Voss's own Executive
-  Officer's office, is still in full daily use: worn CRT-green-and-
-  amber consoles patched together over decades, screens still plainly
-  labeled (DT-01 and up) rather than ever replaced with anything
-  flashier, a real working floor rather than a kept-for-nostalgia
-  museum piece. The newer, spacious room (above) was built alongside
+  original Traffic Control room is still in full daily use: worn
+  CRT-green-and-amber consoles patched together over decades, screens
+  still plainly labeled (DT-01 and up) rather than ever replaced with
+  anything flashier, a real working floor rather than a kept-for-
+  nostalgia museum piece. Notably, there's no office for Voss
+  attached to it at all — his actual Executive Officer's office sits
+  elsewhere entirely, nowhere near it. The newer, spacious room
+  (above) was built alongside
   it purely as **overflow capacity**, once traffic volume genuinely
   outgrew what one room could handle — not a replacement, and not
   where the real authority sits. It's centered on a holographic-style
@@ -451,10 +453,11 @@ have:**
   exterior holoboards, just scaled down), and it's where the station
   actually sends its newest hires and its simplest routine traffic —
   genuinely useful work, just not the room anyone with seniority is
-  fighting to transfer into. Voss keeps a second office right off
-  this one too, not just his original — a real, visible bet on his
-  own part that this is where Traffic Control actually ends up
-  someday, whatever the current pecking order says. Asking a veteran
+  fighting to transfer into. Voss does keep a dedicated office right
+  off this room, though — the only Traffic-Control-adjacent office he
+  has at all — a real, visible bet on his own part that this is where
+  Traffic Control actually ends up someday, whatever the current
+  pecking order says. Asking a veteran
   controller which room
   is "the real one" gets the same answer every time, and it isn't the
   clean one.
