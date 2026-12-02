@@ -7,29 +7,35 @@ chaos): a single, glossy, tightly-run corporate monopoly built
 entirely around vice — and, underneath that, around something more
 valuable than anything the tables pay out.
 
-## Real facts: Venus's cloud deck, borrowed physics, no new rules needed
+## Real facts: free orbit, not the cloud deck — Venus's own international waters
 
-Sited in the same 50–60 km cloud-deck altitude band as Landis
-Habitat (`venus.md`) — Earth-normal pressure and temperature, ordinary
-breathable air genuinely buoyant in the surrounding CO2 atmosphere, no
-exotic lifting gas required. All of Landis's established hazard
-physics carries over directly rather than needing reinvention:
-station-keeping against atmospheric drift as the real operational
-risk, no safe fallback if a platform loses buoyancy, since the
-atmosphere below the cloud deck is exactly as lethal as the surface.
+Not inside Landis Habitat's cloud-deck band at all. A conventional
+spin-gravity station in free orbit around the planet — the same
+rotating-wheel engineering already solved independently at every
+other station in this corpus (Slayton, Vishvakarma), just built small,
+and built for privacy rather than industrial scale.
 
-**Deliberately not tethered into the Landis cluster's own mutual-
-support network.** Landis's platforms are physically linked
-specifically so a platform in trouble has somewhere nearby to go
-(`venus.md`). Babylon Station skips that on purpose — genuinely
-isolated, no redundancy partner, which makes its own "no safe
-fallback" hazard sharper than anywhere else at Venus, and which
-happens to serve its actual business perfectly: nothing about this
-place is supposed to be easy to reach, observe, or leave in a hurry.
+**The real legal gap this exploits, not a manufactured one.**
+Earth/UN's administrative reach over Venus (`venus.md`) covers Landis
+Habitat specifically — a chartered research-and-resort project
+confined to one defined altitude band. Nobody's ever formally claimed
+the open orbital volume around the planet the way Landis's own charter
+claims its altitude band, which is close to a literal maritime
+"international waters" situation: the surface and the one inhabited
+layer above it are spoken for, the empty space around the whole planet
+genuinely isn't. Threshold Arbitration's own charter here (below)
+exploits exactly that real gap rather than inventing one from nothing.
 
-**LocationChain:** `VENUS:CLOUD-DECK:BABYLON` — same altitude band and
-naming logic as Landis's own chain, deliberately parallel rather than
-subordinate to it.
+**A natural chokepoint, not a detour.** Every ship making the
+Earth-Venus run has to pass through Venus orbit before any shuttle
+ever takes it down into the cloud deck itself, under Landis's own
+hub-and-spoke spaceport model (`venus.md`). Babylon Station sits right
+at that chokepoint, skimming traffic that was already coming this way
+rather than asking anyone to go out of their way for it.
+
+**LocationChain:** `VENUS:ORBIT:BABYLON` — same planet, deliberately
+distinct chain segment from Landis's own `VENUS:CLOUD-DECK:LANDIS`,
+reflecting the real physical and legal separation between them.
 
 ## The name is the brand, not a disguise
 
@@ -95,16 +101,18 @@ place.
 
 ## Docking: privacy as the first thing sold
 
-Private slips, fully enclosed, deliberately angled away from both
-Venus itself and the Landis cluster's own sightlines — no clean line
-of sight from anywhere else in the system to see who's arriving or
-departing. No public arrival manifest. This is real architecture doing
-real work, not set dressing: discretion starts before a guest ever
-reaches the lobby, and it's the one amenity that matters more than any
-other on the menu. A sharp, deliberate contrast to Landis's own
-hub-and-spoke spaceport (`venus.md`), built for mutual support and
-visible, routine traffic — Babylon Station's docking exists to make
-sure nobody else ever has to know a given ship was here at all.
+Private slips, fully enclosed, angled away from the main Earth-Venus
+transit corridor so an arriving or departing ship is never silhouetted
+against the traffic everyone else in the system is watching. No public
+arrival manifest. A dedicated, deliberately undocumented shuttle runs
+down to Landis's own Embassy Platform for guests who want the
+connection — the one route that never appears on Landis's own
+spaceport manifest (`venus.md`), which is exactly how a diplomat
+manages to have been nowhere, officially, for an entire evening. A
+sharp, deliberate contrast to Landis's own hub-and-spoke spaceport,
+built for mutual support and routine, visible traffic — Babylon
+Station's docking exists to make sure nobody else ever has to know a
+given ship was here at all.
 
 ## Surveillance: the house's actual product line
 
@@ -116,12 +124,12 @@ monitored as thoroughly as guests, since Nova Court needs the people
 running the recording apparatus itself bound by the same leverage
 everyone else is.
 
-**The physics gives the leverage real teeth, not just metaphorical
-ones.** This is a sealed, isolated, floating platform with no safe
-fallback below it (above) — whoever controls docking, air, and the
-recordings controls a guest or an indebted staffer in a way no Earth
-casino ever could, because there is nowhere to walk out to. The exits
-are a hundred kilometers of lethal atmosphere in every direction.
+**The isolation gives the leverage real teeth, not just metaphorical
+ones.** This is a small, sealed station in open orbit, reachable only
+through the same private slips that logged nothing on the way in —
+whoever controls docking, transit, and the recordings controls a
+guest or an indebted staffer in a way no Earth casino ever could,
+because there is no ride home except the one the house arranges.
 
 ## Clientele and the menu
 
@@ -148,12 +156,14 @@ already have on the person who owes.
 The Landis cluster's stakeholders' council (`venus.md`) runs its own
 platforms like a reputation-conscious homeowners' association —
 exactly the kind of body that resents a seedy, free-riding operation
-sitting in the same neighborhood and dragging down the brand they've
-spent two generations building. They can't touch it: separate
-charter, independently floating, no part of their own tethered
-network or governance. The same fragmentation-by-design logic already running Vishvakarma
-(no single authority with a clean claim) shows up again here, on a
-much smaller and far more deliberate scale.
+parked in the same system, trading on "Venus" as a destination while
+dragging down the glamorous brand they've spent two generations
+building. They can't touch it: different charter, different legal
+volume entirely, no part of their own governance or jurisdiction,
+sitting in orbital space nobody's administration actually claims. The
+same fragmentation-by-design logic already running Vishvakarma (no
+single authority with a clean claim) shows up again here, on a much
+smaller and far more deliberate scale.
 
 ## Open threads
 

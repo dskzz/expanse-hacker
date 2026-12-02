@@ -573,20 +573,24 @@ any existing or future name that turns out just as hard to place.
 - **`babylon-station.md`** (NEW) — Babylon Station, lived name "Sin
   Station": a fourth deliberate contrast alongside Slayton,
   Vishvakarma, and Sylvia's Reach — a single, glossy corporate
-  monopoly built around vice, floating independently in Venus's own
-  cloud-deck band but deliberately not tethered into the Landis
-  cluster. Nova Court (`corporations.md`) runs it, same hidden Trust
-  ownership as its Callisto Strip property; Threshold Arbitration
-  brokered its actual law, a private arbitration charter rather than
-  any government's flag of convenience. The gambling revenue is real,
-  but the actual product is kompromat on the diplomats and executives
-  who slip over from Venus's own Embassy Platform — enclosed, private
-  docking slips angled away from both Venus and the Landis cluster
-  make discretion the first thing sold, and pervasive surveillance
-  (staff included) does the rest. Landis's own stakeholders' council
-  resents it and can't evict it, the same fragmentation-by-design
-  logic already running Vishvakarma, on a smaller and far more
-  deliberate scale.
+  monopoly built around vice, in free orbit around Venus rather than
+  inside Landis Habitat's cloud deck, sitting right at the chokepoint
+  every Earth-Venus ship already passes through. Exploits a real
+  jurisdictional gap rather than a manufactured one: Earth/UN's
+  administration covers Landis's own charter zone, not the open orbital
+  volume around the planet, close to a literal maritime "international
+  waters" situation. Nova Court (`corporations.md`) runs it, same
+  hidden Trust ownership as its Callisto Strip property; Threshold
+  Arbitration brokered its actual law, a private arbitration charter
+  rather than any government's flag of convenience. The gambling
+  revenue is real, but the actual product is kompromat on the
+  diplomats and executives who take an undocumented shuttle over from
+  Venus's own Embassy Platform — enclosed, private docking slips
+  angled away from the main transit corridor make discretion the
+  first thing sold, and pervasive surveillance (staff included) does
+  the rest. Landis's own stakeholders' council resents it and can't
+  evict it, the same fragmentation-by-design logic already running
+  Vishvakarma, on a smaller and far more deliberate scale.
 
 ## Earth
 
