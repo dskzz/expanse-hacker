@@ -387,6 +387,47 @@ the way everything else on the station does, so "the rough cans" is a
 standing feature of Vishvakarma's economy, not a label fixed to any one
 of its real-world-coded communities.
 
+## The Station's Veto: when the hardscrabble cans actually kill people
+
+At least three mass-casualty incidents over Vishvakarma's long history
+have struck its most neglected, orphaned hab cans — explosive
+decompression, carbon-monoxide buildup from a failed scrubber, the
+kind of life-support failure that kills a few dozen people at once
+instead of one at a time. Each one has deepened the same folklore:
+that the station itself has a say in who gets to stay. There's no
+single agreed name for it — depending on who's telling it, it's "the
+spirit of the station," "the station votes," or just "the station's
+veto," and residents of a hab with flickering power or a sour smell in
+the recyclers will say, half-joking, that they're "on the ballot" this
+cycle. Equal parts gallows humor and genuine unease, old enough and
+consistent enough across unrelated, unconnected hab clusters to count
+as real lived culture rather than one community's invention.
+
+The mundane, correct explanation most serious people reach for is
+survivorship, not vengeance: an orphaned hab's life support runs on
+whatever threadbare legacy-maintenance obligation is still attached to
+its dormant holding entity (Ownership, above), chronically
+under-resourced, and eventually something fails. Centuries of that
+arithmetic, across a maze this size, is plenty on its own to produce
+the handful of real disasters the folklore grew from.
+
+What a hacker who actually goes looking might find is less tidy. At
+least two of those incidents stop looking like simple neglect once the
+maintenance logs, insurance filings, and old lease records get lined
+up against each other — a work order filed and then quietly
+cancelled, a disputed lease resolving itself within weeks of the hab
+in question losing most of its population, a payout that reads less
+like bad luck than like an outcome somebody wanted. Nothing that
+cleanly proves who, or how far up it goes. The Sol Industrial Trust's
+own slow, patient accumulation of Vishvakarma's tangled old legal
+claims (Ownership, above) sits uncomfortably close to more than one of
+those dates — which is either a real motive, or just what two hundred
+years of paperwork nobody ever meant to be read end to end will
+produce if you go looking hard enough for a pattern. Left deliberately
+unresolved here: a lead a scenario can take anywhere from "grim
+coincidence" to "quietly covered-up mass killing" without this file
+committing to either.
+
 ## Why this stays fragmented instead of consolidating over centuries
 
 Specific to Vishvakarma's own particular circumstances — its extreme
@@ -463,6 +504,10 @@ in place on their own.
 - The guild roster above (shipwright, environmental/life-support,
   metalworking, trade) is a starting set, not necessarily complete,
   and no guild has an actual name yet beyond its function.
+- The Station's Veto (above) is deliberately left unresolved: which
+  specific hab cans, exactly how many incidents, how deep any Sol
+  Industrial Trust involvement actually goes (if at all) — open for a
+  scenario to decide, not settled canon.
 - Whether a baseball tradition also exists at Vishvakarma is a real
   possibility, not yet decided — plausibly brought by a different
   slice of the station's own Earth/Luna-sourced rotational workforce
