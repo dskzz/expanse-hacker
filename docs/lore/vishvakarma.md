@@ -275,6 +275,118 @@ whose whole business model is resolving disputes where no single
 government has clean jurisdiction — a natural third major venue for
 its caseload, alongside Ganymede and Ceres.
 
+## Who actually lives here: an Indian-majority core, with real enclaves
+
+Day-to-day life runs on an Indian-majority culture large and cohesive
+enough that the corporate tenants and the UN's own paper authority
+mostly just let it run itself — not because anyone granted it that
+role, but because a population that homogeneous and that
+well-organized is cheaper to leave alone than to manage. That's the
+backdrop the craft culture and Vishwakarma Puja (above) actually sit
+on top of: not a monoculture by accident, but the path of least
+resistance for whoever's nominally in charge.
+
+It isn't the whole population. Smaller enclaves fill in specific wings
+and habs, each one largely one culture to a can the same way the
+Indian-majority core is — including a newer West African and Haitian
+community, recruited a few generations back as contract labor by one
+of the newer corporate tenants building out fresh ring capacity. Worth
+noticing, and worth underplaying rather than narrating: it's a rough
+mirror of the real historical indentured-labor diaspora that once
+carried Indian labor to the Caribbean and East Africa, run in reverse.
+The two communities arrived here with no shared history and no
+inherited grudge — genuinely unfamiliar with each other rather than
+old rivals, which is the more interesting case, not the lesser one.
+Their own hab is building a real Kreyòl-rooted pidgin, distinct from
+both Rock Talk and whatever craft-vocabulary creole Vishvakarma's own
+older core eventually grows (Open threads, below).
+
+Religion here is heritage, not a fault line, and deliberately so. Trade
+cultures that have to keep doing business with each other tomorrow
+tend to compartmentalize imported grievances better than the places
+they came from — a real, observed pattern, not wishful thinking — and
+a station this fragmented already has sharper, more immediate things
+to fight about (below). So: a gurdwara as ordinary neighborhood life,
+not a faction banner; a small, specific Dawoodi Bohra or Ismaili
+merchant-and-craft community rather than a generic religious bloc,
+since that's a real trade-diaspora tradition that fits VK's guild
+culture better than an invented one would; a small Coptic Christian
+enclave, specific and genuinely distinct; the West African/Haitian
+community's own Vodou-and-Catholic syncretic practice, carried intact
+rather than flattened into generic "spirituality." All of it played as
+lived texture worth honoring, none of it played as a conflict's setup.
+
+## Freestakers: the habs nobody can evict
+
+Most of Vishvakarma is corporate leasehold — a tenant corp put up the
+capital, residents work for or rent from it, and the arrangement can
+in principle be unwound. A handful of habs aren't: bought outright,
+generations back, with pooled community capital rather than a
+corporate sponsor standing behind them. Freestaker status is a real
+legal difference, not just older money — those blocs pay the station's
+nominal UN fee and otherwise answer to nobody, and the inter-tenant
+council treats a Freestaker bloc closer to a sovereign party at the
+table than a tenant with a grievance. The largest and oldest Freestaker
+bloc traces back to the Indian core's own founding generation, but it
+isn't a single ethnicity's special status — a few other blocs, smaller
+and younger, bought their own way into the same standing since.
+
+It's also the one ladder nobody new can climb anymore. The capital it
+took to buy a can outright a century ago is nothing like what the same
+move costs today, so Freestaker status has effectively calcified into
+a closed class — exactly the kind of resentment that doesn't need
+ethnicity or religion to explain it, just arithmetic.
+
+## Guilds: the loyalty that cuts across everything else
+
+Layered on top of both the ethnic enclaves and the Freestaker/leasehold
+divide: occupational guilds, built around VK's real industries —
+a shipwright guild (the craft lineage Rickover Shipyards draws its
+local labor from, not the corp itself), an environmental and
+life-support guild, a metalworking and casting guild descended from
+the original sthapathi tradition (above), a trade-and-merchant guild.
+Membership passes by apprenticeship, independent of which corporate
+tenant currently signs the paycheck, and it recruits across every
+enclave on the station rather than staying inside one.
+
+That cuts both ways, on purpose. A guild can bind together people who
+share nothing else — a West African environmental-systems apprentice
+and a Hindu one have a real professional loyalty to each other that
+neither has any particular reason to feel toward the other's
+community otherwise, exactly the kind of cross-cutting bond the
+enclave system alone wouldn't produce. And it can just as easily split
+a community that outsiders would assume is unified: one Hindu hab's
+households in the shipwright guild and its households in the
+environmental guild drift into genuinely separate social and
+political orbits, each with a working loyalty to its own guild-mates
+elsewhere on the station that outweighs the loyalty they'd otherwise
+owe their own neighbors. Guild politics, not ethnic politics, is where
+most of Vishvakarma's actual coalition-building happens.
+
+## The hardscrabble cans: crime without a single villain
+
+Every new wave arrives poor, crowded into whatever leasehold space was
+cheapest to build, and most climb out within a generation or two —
+into a guild wage, into enough saved capital to matter, sometimes (rarely,
+now) into Freestaker standing. The genuinely dangerous cans aren't the
+newest arrivals; they're the ones that tried to climb and fell back
+instead, usually because the corporate tenant that originally sponsored
+them went bankrupt or pulled out, stranding the community without the
+employer, the guild standing, or the capital that would have let it
+climb — an orphaned hab, leasehold with no landlord left to answer to
+and no sponsor's security force to cover it either (the same
+jurisdictional gaps `Policing`, above, already describes, at their
+worst). Petty gangs, protection rackets, and shoplifting-grade theft
+fill the vacuum a failed sponsor leaves behind, same as they would
+anywhere.
+
+Crucially, this isn't permanent to any one group. A hab's bad
+reputation can easily outlive whichever population was actually living
+there when it fell — the composition turns over across the centuries
+the way everything else on the station does, so "the rough cans" is a
+standing feature of Vishvakarma's economy, not a label fixed to any one
+of its real-world-coded communities.
+
 ## Why this stays fragmented instead of consolidating over centuries
 
 Specific to Vishvakarma's own particular circumstances — its extreme
@@ -338,10 +450,19 @@ in place on their own.
   structure — a maze this old plausibly has sections nobody currently
   operating there even fully maps — is a live possibility, not yet
   decided.
-- Vishvakarma's own local creole (above) isn't built out word by
-  word yet — a real craft-and-trade vocabulary distinct from Rock
-  Talk's own Belter pidgin, left open for whenever a scenario needs
-  actual dialogue from it.
+- Vishvakarma's older core has its own local creole brewing (above) —
+  a real craft-and-trade vocabulary distinct from Rock Talk's own
+  Belter pidgin — and now a second one, the West African/Haitian
+  community's own Kreyòl-rooted pidgin. Neither is built out word by
+  word yet, nor is how much the two cross-pollinate through shared
+  guild work; left open for whenever a scenario needs actual dialogue.
+- Freestaker blocs beyond the oldest Indian-founding one are referenced
+  but not named or detailed — how many exist, which communities hold
+  them, and whether any two have ever disputed a boundary are all
+  open.
+- The guild roster above (shipwright, environmental/life-support,
+  metalworking, trade) is a starting set, not necessarily complete,
+  and no guild has an actual name yet beyond its function.
 - Whether a baseball tradition also exists at Vishvakarma is a real
   possibility, not yet decided — plausibly brought by a different
   slice of the station's own Earth/Luna-sourced rotational workforce
