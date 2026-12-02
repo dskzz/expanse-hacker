@@ -387,6 +387,48 @@ the way everything else on the station does, so "the rough cans" is a
 standing feature of Vishvakarma's economy, not a label fixed to any one
 of its real-world-coded communities.
 
+## Health: free to control plague, grudging for everything else
+
+One function reliably rises above the usual fragmentation: free
+vaccination, diagnostics, quarantine enforcement, and regular hab
+inspections, running across every tenant's wing regardless of whose
+jurisdiction it otherwise is. It's billed, and widely believed, as
+station-wide philanthropy — the one thing everyone agrees to despite
+sharing almost nothing else. It isn't philanthropy. A maze this old,
+this crowded, and this physically interconnected is one serious
+outbreak away from a catastrophe that costs every tenant corp money
+and lives regardless of whose wing it started in, so paying for
+universal disease control is simply the cheapest insurance policy
+available — self-interest wearing a charitable face, same as
+everywhere else here. It's also one of the only functions the UN's
+otherwise-dormant formal authority (Ownership, above) is actually
+allowed to exercise without resistance: even tenants who fight every
+other kind of central intervention don't fight this one, because the
+downside of losing the argument is the same for all of them.
+
+Medicine itself has had centuries to get very good at exactly this
+job. Of every science and industry Sol-wide, it's arguably the one
+that has advanced furthest and most evenly, since an outbreak anywhere
+threatens everywhere and no single power center has ever had a reason
+to gatekeep contagious-disease treatment the way almost everything
+else gets gatekept — quarantine and infectious-disease care, in
+particular, is cheap, fast, and genuinely excellent almost anywhere a
+person can get to. (Likely true well beyond Vishvakarma specifically —
+a candidate for Sol-wide canon rather than a local quirk, if this
+corpus wants to pick that up elsewhere.)
+
+None of that generosity extends to anything that can't spread.
+Treatment for chronic illness, injury, and ordinary non-infectious
+disease on Vishvakarma is bottom-barrel and grudgingly given at the
+free tier — real care means paying for it, through a guild's own
+health fund, a Freestaker bloc's pooled resources, or straight out of
+pocket. The same hab inspections that keep plague in check are
+exactly what the orphaned, hardscrabble cans (above) can least rely on
+getting taken seriously: a structural fault gets logged the same way a
+disease case does, but only one of those findings reliably gets acted
+on — a quiet, deniable crack an inspector's own report could have
+caught, if anyone with the budget to fix it had been reading closely.
+
 ## The Station's Veto: when the hardscrabble cans actually kill people
 
 At least three mass-casualty incidents over Vishvakarma's long history
@@ -508,6 +550,11 @@ in place on their own.
   specific hab cans, exactly how many incidents, how deep any Sol
   Industrial Trust involvement actually goes (if at all) — open for a
   scenario to decide, not settled canon.
+- Whether medicine being Sol's single most advanced, most evenly
+  distributed science/industry (Health, above) is true everywhere or
+  just a Vishvakarma-specific observation is open — a candidate for
+  promotion to broader, non-station-specific canon if this corpus
+  wants to pick it up elsewhere.
 - Whether a baseball tradition also exists at Vishvakarma is a real
   possibility, not yet decided — plausibly brought by a different
   slice of the station's own Earth/Luna-sourced rotational workforce
