@@ -632,6 +632,20 @@ same way "little green men" became shorthand for SETI's search for
 intelligent life even though no serious SETI researcher is actually
 looking for little green men.
 
+**The real irony: actual birds already live here, and nobody hunting
+the Cloud-Dancer gives them a second look.** It would only take a
+handful of ordinary Earth songbirds getting loose inside one of the
+garden domes — stowed away in imported soil, somebody's escaped pet,
+or quietly released on purpose for the birdsong and the pest control —
+for a small, self-sustaining population to take root in a sealed
+ecosystem with food, water, and no predators. Nobody agrees on how it
+actually started, and nobody's bothered to find out: sparrows and
+pigeons working the hedges along Embassy Row or hopping around a
+garden-dome bench are real, unremarkable, and completely beneath the
+notice of hobbyists who'll spend a fortune chasing a species that may
+not exist. The genuine Earth life gets ignored for being ordinary; the
+probably-imaginary cloud life gets chased for being exotic.
+
 **The scale is the real difference from its closest real-world
 analog — the user's own framing lands exactly right: like the Loch
 Ness hunt, but mobile.** Loch Ness is one fixed lake; Venus's cloud
