@@ -365,19 +365,19 @@ bragging-rights stat and an honest safety figure at once:
   to a real, known-risky high Andean pass or an Everest Base Camp
   approach — genuine altitude-sickness-adjacent territory for the
   unacclimatized, become part of the course's own mystique rather than
-  a secret. A long par-4 here plays around 849 yards at roughly
+  a secret. A long par-4 here plays around 729 yards at roughly
   14,500 ft effective altitude.
 - **High Sulphur Links** — named honestly for the real sulfuric acid
   already in these clouds. Aggressive thinning, comparable to real
   Cusco or La Paz — genuinely thin air, cities where millions of
   people actually live permanently without real health risk, stopping
-  well short of Embassy's own territory. Roughly 682 yards at about
+  well short of Embassy's own territory. Roughly 670 yards at about
   9,800 ft effective altitude.
 - **Ishtar Highlands** — named for Ishtar Terra, the real northern
   highland region home to Venus's actual highest point. The
   comfortable, social end of the roster, pegged to the same real
   Denver altitude already cited above as golf's own natural precedent
-  — barely noticeable, nowhere near anyone's limit. Roughly 571 yards
+  — barely noticeable, nowhere near anyone's limit. Roughly 600 yards
   at about 6,200 ft effective altitude.
 
 **Why the thinning varies by course at all, not just the yardage.**
@@ -407,19 +407,25 @@ Sulphur Links and Ishtar Highlands, stay conventional single-dome
 layouts, keeping Embassy Links' own extravagance a real outlier rather
 than the new house style.
 
-**849 isn't just a flex number — it's the hole calibrated to the exact
-edge of what still counts as a Par 4 at all.** On Earth, 849 yards is
-unambiguously a Par 6; a strong player's real "reach the green in two
-shots" ceiling tops out around 500–550 yards (a big drive plus a long
-approach, pushed). The thin air doesn't only boost the tee shot — every
-shot gets roughly the same proportional lift, an approach iron included
-— so that same 500–550 yard ceiling scales by roughly 1.6–1.7x at
-Embassy Links' own air density, landing almost exactly on 849. That
-factor sits right at the upper edge of what air thinned to the genuine
-limit of safe breathability can plausibly buy, which is the real reason
-the hole plays as a Par 4 at all rather than a Par 5 or 6: the course
-isn't just long, it's tuned to the precise physical limit where calling
-it a Par 4 stops being a stretch.
+**729 isn't just a flex number — it's the hole calibrated to the exact
+edge of what still counts as a Par 4 at all, and the scaling factor
+behind it is calibrated to something real rather than guessed.** Real
+Denver golf data gives the actual anchor point: its documented ~10%
+distance boost at ~5,280 ft corresponds to roughly a 15–17% reduction
+in air density, meaning distance gain runs at only about 0.6x the
+density reduction, not a 1:1 relationship. Applying that same real
+ratio to Embassy Links' own ~14,500 ft effective altitude (a real
+~40% density reduction via the barometric formula) gives roughly a
+24% distance gain from the thin air alone, stacked with the ~10%
+gravity boost already established — a combined **~1.37x** factor, not
+a looser eyeballed 1.6–1.7x. On Earth, 729 yards is a Par 5; a strong
+player's real "reach the green in two shots" ceiling tops out around
+500–550 yards (a big drive plus a long approach, pushed), and the
+thin air lifts every shot roughly the same proportion, approach iron
+included — so that same 500–550 yard ceiling scaled by Embassy's own
+real ~1.37x factor lands almost exactly on 729, the precise point
+where calling it a Par 4 stops being a stretch rather than an
+arbitrary boast.
 
 **The air really is shaded down to that minimum, and hypoxia on the
 back nine is a genuine, known risk, not a rumor.** Most players carry a
@@ -431,17 +437,17 @@ round on the course's own air, light-headed or not.
 
 **"Whose record drive is longer" (above) is a genuinely different
 number from hole yardage, not the same stat relabeled.** A course's
-own longest hole (Embassy Links' 849, the number carved on the
+own longest hole (Embassy Links' 729, the number carved on the
 yardage rock) is the full tee-to-green distance, same convention as
 any Earth scorecard. The record drive is the single longest tee shot
 anyone has ever actually hit there — the one legendary swing, not an
 average good one. Scaling a realistic ~420-yard elite single-drive
-baseline by each course's own air-thinning factor gives Embassy Links
-a real record drive of roughly **690 yards**, High Sulphur Links
-roughly **570**, and Ishtar Highlands roughly **470** — each
-genuinely absurd by Earth standards, and each meaningfully smaller
-than that course's own hole-length figure, exactly as a real drive
-should be against a real scorecard.
+baseline by each course's own real, Denver-calibrated air-thinning
+factor (above) gives Embassy Links a real record drive of roughly
+**575 yards**, High Sulphur Links roughly **545**, and Ishtar
+Highlands roughly **495** — each genuinely absurd by Earth standards,
+and each meaningfully smaller than that course's own hole-length
+figure, exactly as a real drive should be against a real scorecard.
 
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
