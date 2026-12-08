@@ -496,6 +496,40 @@ resistant lineage keeps getting reused here: Venus's cloud deck at
 this altitude is genuinely sulfuric acid droplets, the exact hazard
 Alclad's real cladding was invented to resist in the first place.
 
+**Not locally sourced — Venus's surface rules that out categorically.**
+No surface operation of any kind exists anywhere in this corpus's
+Venus content (above), robotic or otherwise: 92 bar, 465°C, and
+sulfuric acid rain would destroy a mining robot's mechanics and
+electronics long before it could extract anything, let alone boost
+ore back up to orbit. The alloy stock comes from Earth instead, the
+same way every drop of the colony's water does (above) — Earth-Venus
+transit is explicitly a casual run, cheap and frequent compared to
+Mercury's own real delta-v trap, so there's no economic reason to
+source metal anywhere more exotic than the supply line already
+carrying everything else here.
+
+**Built at Earth or Luna, not at Venus.** Venus has a luxury-wellness
+platform, a research platform, a working/maintenance platform, and a
+spaceport — no heavy manufacturing base, consistent with being the
+newest and least developed major colony in the corpus (above). A Tin
+Blimp is a luxury consumer product built for Earth's wealthy, which
+argues for building it the way a real custom yacht or private aircraft
+gets built: at a proper shipyard near the money and the expertise,
+most plausibly Earth itself or Luna's own established industrial base
+at Armstrong City, not at the destination. The complete, compact
+finished vessel then makes the casual Earth-Venus run, aerocaptures
+into Venus orbit, and flies itself down into the cloud deck for a
+final controlled descent — no orbital assembly step needed at this
+small a scale.
+
+**What the maintenance platform actually does locally: patches, not
+hulls.** Routine upkeep and repair using imported alloy sheet stock,
+not full fabrication — consistent with the working platform's own
+established job of keeping the cluster's existing infrastructure
+aloft, not building new vessels from scratch. A full replacement hull,
+like the unnamed original *Halcyon* giving way to the *Halcyon II*,
+means ordering a new complete vessel from Earth, not a local rebuild.
+
 ## Earth-Venus transit: a casual run, close to the opposite of Mercury's
 
 **Venus is literally Earth's nearest planetary neighbor, and the
