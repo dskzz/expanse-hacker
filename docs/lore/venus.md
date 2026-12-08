@@ -1100,6 +1100,54 @@ DC/Congress model or Ceres's Hetman system (`armstrong-city.md`,
 homeowners' association than a government, a sharp, consistent
 expression of "mostly corporate" ownership rather than a new mechanic.
 
+**Spelled out in the usual three-branch terms, on purpose, since the
+gaps are as informative as what's actually there.**
+
+- **Executive:** Dual and external, not local at all — the UN Space
+  Survey Directorate runs the research side, Off-World Development
+  runs the resort/economic side (above), each answering to its own
+  Earth-based chain of command rather than to each other or to
+  anyone on Venus. The stakeholders' council itself is the closest
+  thing to a local executive, and even that is thin: a coordinating
+  body for cluster-wide shared infrastructure (the tethers,
+  causeways, the reservoir's own distribution network) that nobody
+  else owns, run by negotiated consensus among the platform operators
+  who sit on it, not command authority. Its seat is a plain
+  administrative building on the central platform, by design — the
+  **Council House**, a business-park office with a lobby directory
+  board listing every operator with a seat, not a capitol.
+- **Legislative:** None. Nothing fills this gap because nothing
+  needs to — there's no citizenship here and no electorate to
+  represent, so there's no separate lawmaking body to invent. Rules
+  get set by whichever operators are already in the room at the
+  Council House.
+- **Judicial:** None locked, and that's a deliberate gap rather than
+  an oversight. No stated court, no stated legal code of Venus's own.
+  Disputes plausibly default to whichever jurisdiction a given
+  resident or worker actually holds citizenship in — UN law, Martian
+  Republic law, whichever Earth bloc issued their passport — the same
+  extraterritorial patchwork the Embassy Platform's own diplomatic
+  presence already implies, rather than a Venus-local legal system
+  nobody has ever had reason to build.
+
+**One concrete platform operator, named rather than left abstract:
+Cytherian Holdings runs the luxury-wellness platform itself**, its
+own name drawing on the same Cytherian epithet already used
+throughout this register (the *Cytherian Star*, above). Its own HQ is
+a corporate office on its platform, not a town hall — reporting
+upward to its own shareholders and to the stakeholders' council,
+nothing else.
+
+**The one organized counter-power sits entirely outside this
+structure, which is the whole point of it:** the maintenance crew's
+cross-platform organizing effort, backed by The New International
+(above), meets in the under-levels at what's formally the **Landis
+Cluster Workers Alliance** and informally just **Trim Hall** to the
+people who actually built it out of spare under-levels space — a
+plain, lived-in meeting hall, not a shadow government, existing
+specifically because nothing above it was ever built to represent
+them.
+
 **The cluster flies its own banner anyway, despite not being a
 government — the same real logic as a free port, a cruise line, or a
 tourism board having a flag without being a state.** Warm amber-gold
@@ -1175,11 +1223,12 @@ campaign rather than staying purely abstract.
 
 ## Open threads
 
-- No company or specific administrative body named for running the
-  maintenance/working habitat, the reservoir platform, any golf
-  platform, Mars's own modest facilities, the weather university, the
-  stakeholders' council, or the research platform's own professional
-  birding expeditions — deferred.
+- The luxury-wellness platform now has a named operator (Cytherian
+  Holdings, above); no company or specific administrative body is yet
+  named for the maintenance/working habitat, the reservoir platform,
+  any golf platform, Mars's own modest facilities, the weather
+  university, or the research platform's own professional birding
+  expeditions — deferred.
 - No named figures for the UN embassy's own cover staff, MRN
   Intelligence's own post at the research platform, Hauptmann &
   Voskuijlen's Venus banking liaison, or OSL's own gravity-
