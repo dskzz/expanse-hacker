@@ -488,6 +488,17 @@ distance: engineering effortless conditions is the easy, everyday
 version of this colony's weather control, engineering a genuinely
 hard day on purpose, once a year, is the expensive, rare one.
 
+**A programmed wind is a leakable wind, and nobody involved pretends
+otherwise.** Weather is unpredictable because nobody's in charge of
+it; the regatta's own gusts and shifts are a schedule somebody wrote
+down, which means somebody always knows the exact plan before the
+starting gun, and that knowledge has a real price. A wealthy entrant
+bribing an engineer for advance notice of the day's wind pattern isn't
+a hypothetical — it's the obvious failure mode of engineering the
+weather in the first place, the same way a programmed sporting
+condition is always one leaked schedule away from a fixed result. Open
+whether it's ever actually been caught.
+
 **Fishermen on the same water split the same way everything else here
 does.** Recreational anglers fish the reservoir for sport alongside
 the rowboats and sunbathers — catch-and-release, mostly, given what a
