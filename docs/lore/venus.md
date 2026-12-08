@@ -125,6 +125,22 @@ living near it is already an established Atlantic Zone theme; Venus
 gives it an actual physical address, guests in one habitat and the
 people keeping them aloft in another.
 
+**That same address splits vertically within a single platform, not
+just habitat to habitat — and the logic needs no new trick, since
+Ceres's own radial-gravity gradient (`ceres.md`) doesn't apply to a
+flat buoyant envelope.** Topside gets the light, the view, and the
+sell: gardens, domes, the beach, the golf platforms. The hull's own
+structural volume underneath — ribbing, ballast tanks, gas cells,
+machinery bays — is space that was never going to compete with
+premium view real estate anyway, so that's where crew quarters and a
+plain working-tier of bars, cheap eateries, and a modest card room
+actually sit: cramped, artificially lit, genuinely functional rather
+than scenic. The same real reason cruise ship crew live deep in the
+hull while passengers get the window decks. Workers come up a lift
+shaft to the surface for a shift and go back down after — "the under
+city" is the plain name for it, when anyone bothers to name it at
+all.
+
 **Altitude-keeping's real stakes, stated plainly rather than left
 implicit:** there is no safe fallback. Losing buoyancy control doesn't
 mean an emergency descent to some tolerable lower altitude — the
@@ -263,6 +279,19 @@ somebody else's sushi dinner live in a more pristine, better-regulated
 environment than they do. It's survived as something close to a
 standing joke among the crew, bitter rather than funny, and it
 happens to be exactly true.
+
+**One sliver of the beach isn't walled off, and it isn't generosity.**
+The harvest crew needs real physical access to the water's edge to
+tend the clam beds, check intake and ballast machinery, and haul nets
+(above) — nobody can wall off the one stretch where the platform's
+actual working infrastructure meets the surface without breaking the
+infrastructure itself. That access point doubles, off the clock, as
+the one patch of beach crew can actually sit on, exactly the real
+dynamic behind a public beach easement squeezed between walled private
+frontage on Earth's own Jersey Shore. It isn't a courtesy from anyone
+who owns the rest of the sand — it's the ugliest stretch, intake pipes
+and service ladders included, which is precisely why nobody ever
+bothered fencing it.
 
 ## Earth's sprawl, Mars's toehold
 
