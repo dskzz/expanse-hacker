@@ -1043,11 +1043,17 @@ Aphrodite's crown, one each for Earth, Mars, and the Belt — the three
 civilizations Venus hosts as genuinely neutral ground (Embassy
 Platform's Earth/Mars diplomacy, the Belt's own Down-the-Well
 presence, above), not a generic flourish. Beneath the figure, a
-simple Latin motto in a shallow arc: **Stella Communis** — "the
-shared star," the real astronomical fact that Venus is visible from
-every one of those three civilizations' own worlds, belonging to none
-of them. The whole design argues its own neutrality rather than just
-asserting it.
+Latin motto in a shallow arc: **Ex Nihilo, Sui Generis** — "out of
+nothing, of its own kind." Both halves earn their place: *ex nihilo*
+states the literal truth that every drop of water, every breath of
+air, every scrap of the ecosystem here was imported or engineered
+onto a planet that offered nothing hospitable on its own (above);
+*sui generis* is the phrase that runs through nearly everything else
+about this platform cluster — a ring built like nowhere else in the
+colony, gravity math uniquely suited among every other retirement
+option in this corpus, the one genuinely pleasant place in the entire
+system. Recognizable to an English speaker without translation, which
+matters for a motto meant to actually be read rather than footnoted.
 
 ## The Belt's own presence: gravity remediation, tied to Down the Well
 
