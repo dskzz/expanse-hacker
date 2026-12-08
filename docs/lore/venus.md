@@ -491,13 +491,16 @@ wind is custom-tuned for whoever's paying, same lake the rowboats and
 sunbathers already use.
 
 **An annual regatta flips that same engineering the other way, for
-one day, on the very same water.** Every other day the reservoir's
-own wind runs calm and forgiving, tuned for comfort; once a year,
-operators deliberately crank the reservoir's engineered wind into
-something genuinely difficult instead — real gusts, real shifts, an
-actual tactical course rather than a pleasant breeze. Swimmers and
-sunbathers sit that one day out, watching from the shore instead, the
-same way a real beach clears for a surfing competition. The same
+one day, on the very same water.** Every other day the reservoir
+keeps a gentle, steady engineered breeze going — not dead calm, just
+reliably pleasant, enough for casual pleasure sailboats to be out on
+the water on any ordinary afternoon without anyone needing a special
+occasion for it. Once a year, operators deliberately crank that same
+wind into something genuinely difficult instead — real gusts, real
+shifts, an actual tactical course rather than a pleasant breeze.
+Swimmers and sunbathers sit that one day out, watching from the shore
+instead, the same way a real beach clears for a surfing competition.
+The same
 "flex, not a freebie" logic already established for the golf
 platforms' thinned air (below), just aimed at difficulty instead of
 distance: engineering effortless conditions is the easy, everyday
