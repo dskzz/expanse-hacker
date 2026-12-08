@@ -103,6 +103,16 @@ an entire luxury-wellness dome. A platform never reads as a bare deck
 floating with no visible means of buoyancy; the float is always part
 of the silhouette.
 
+**Redundancy lives inside the hull, not on its surface.** A float's
+real buoyancy safety margin comes from multiple separate internal gas
+cells, the same real logic as a ship's watertight compartments — any
+one cell failing doesn't sink the whole structure. None of that shows
+as external bulges or segmentation; the outer hull stays one
+continuous, smoothly ribbed surface, since visible external
+compartmentalization would only add surface area and material for no
+structural benefit. The float's silhouette reads as a single
+unmistakable buoyant form, whatever redundancy it holds inside.
+
 **One platform is the deliberate exception to all of that: the
 spaceport stays open to the sky, not domed.** Every other platform in
 the cluster seals its own air behind a clear dome or envelope, but
@@ -513,6 +523,17 @@ the same genuine real-world "Embassy Row" naming convention (Washington
 DC's own Massachusetts Avenue) applied here on purpose. Small brass
 plaques rather than banners; hedges instead of walls. The one part of
 the complex built to be lived in rather than performed for.
+
+**The complex also has its own small landing port and its own comm
+center, both genuinely necessary rather than decorative.** Diplomatic
+traffic doesn't route through the main cluster spaceport and transfer
+in by shuttle — frequent VIP arrivals and departures justify a modest
+dedicated helipad/small-craft field on the complex itself. The comm
+center is the more interesting one: a legitimate, visible antenna and
+dish array earns its real keep handling the sheer bandwidth a working
+diplomatic platform actually needs, and conveniently gives DSS's own
+listening post (above) exactly the kind of equipment nobody would
+think twice about.
 
 **749 isn't just a flex number — it's the hole calibrated to the exact
 edge of what still counts as a Par 4 at all, and the scaling factor
