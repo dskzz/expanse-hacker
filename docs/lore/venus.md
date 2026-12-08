@@ -419,6 +419,20 @@ institutional backing (plausibly the UN Space Survey Directorate,
 because the real science is genuinely still open and the prize —
 actually finding it first — is enormous.
 
+**The hobby's own closest thing to a mascot: Cornelius Vane and the
+*Halcyon*.** More logged hours drifting the cloud deck than anyone
+else currently flying, piloting a personal airship (steampunk-
+inflected but worn and functional rather than ornate — a ribbed metal
+air-float slung beneath the hull rather than a balloon above,
+an enclosed glass-domed cabin forward, an open railed observation
+deck aft) named for the mythical kingfisher said to calm the seas
+around its own nest — fitting, for a man calmly hunting one impossible
+bird through someone else's storm. The field-guide plate of "the
+Cloud-Dancer" circulating through the hobby is entirely his own
+invention, by his own cheerful admission, and has become the closest
+thing amateur birding has to an official mascot despite nobody,
+Vane included, ever claiming it depicts a real specimen.
+
 ## Earth-Venus transit: a casual run, close to the opposite of Mercury's
 
 **Venus is literally Earth's nearest planetary neighbor, and the
