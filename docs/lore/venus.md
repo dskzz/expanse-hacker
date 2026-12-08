@@ -459,6 +459,29 @@ Sulphur Links and Ishtar Highlands, stay conventional single-dome
 layouts, keeping Embassy Links' own extravagance a real outlier rather
 than the new house style.
 
+**That ring shape answers a question the naming otherwise leaves
+open: why a golf course and a diplomatic platform share the same
+name at all.** They're not two separately-named places that happen to
+echo each other — the smaller, deliberately plain Embassy Platform
+(above) sits tethered at the exact center of Embassy Links' own ring,
+several spoke-like causeways radiating out from it to the ring itself.
+One combined complex, golf wrapped around diplomacy, which is exactly
+why both share the plain "Embassy" name rather than it being a
+coincidence of prestige-by-association. The contrast does real work
+visually too: glittering fairway on the outside, deliberately
+unglamorous muted architecture at the center, the one place on the
+whole ring that isn't trying to impress anyone.
+
+**Embassy Row runs along the Embassy Platform's own quiet side, away
+from the golf ring's noise.** A short, understated residential street
+of ambassador and senior-diplomat housing, each building reflecting
+its own faction's architectural taste within the platform's otherwise
+plain register — a real but deliberately low-key display of status,
+the same genuine real-world "Embassy Row" naming convention (Washington
+DC's own Massachusetts Avenue) applied here on purpose. Small brass
+plaques rather than banners; hedges instead of walls. The one part of
+the complex built to be lived in rather than performed for.
+
 **749 isn't just a flex number — it's the hole calibrated to the exact
 edge of what still counts as a Par 4 at all, and the scaling factor
 behind it is calibrated to something real rather than guessed.** Real
