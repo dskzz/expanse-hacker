@@ -1014,6 +1014,18 @@ DC/Congress model or Ceres's Hetman system (`armstrong-city.md`,
 homeowners' association than a government, a sharp, consistent
 expression of "mostly corporate" ownership rather than a new mechanic.
 
+**The cluster flies its own banner anyway, despite not being a
+government — the same real logic as a free port, a cruise line, or a
+tourism board having a flag without being a state.** Warm amber-gold
+field, matching the colony's own signature cloud-deck color used
+throughout, with the real classical astronomical symbol for Venus (a
+circle over a small cross) rendered simply in clean white at the
+center — no wreath, no stars, no heraldry. Deliberately plainer than
+the UN's or the Martian Republic's own flags (above): the point is
+that it represents the planet itself, not a claim to sovereignty over
+it, and the design says so by refusing to compete with an actual
+nation's register.
+
 ## The Belt's own presence: gravity remediation, tied to Down the Well
 
 OSL plausibly maintains or at least heavily uses a modest arrangement
