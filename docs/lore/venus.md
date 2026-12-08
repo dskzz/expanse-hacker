@@ -462,6 +462,40 @@ letting anyone on the reservoir tell at a glance, by color alone,
 whether running lights overhead belong to an inbound airship or
 whether they're looking at another boat on the same water.
 
+**"Tin Blimps": a metal hull with real 20th-century ancestry.** Venus's
+under-mount-balloon craft (the *Halcyon II* among them) carry rigid
+metal hulls rather than fabric envelopes — a real engineering lineage,
+not an invented material. The actual 1929 US Navy ZMC-2, nicknamed
+"the Tin Blimp," was a genuine all-metal rigid airship skinned in
+Alclad (a thin pure-aluminum cladding over a stronger aluminum-alloy
+core, engineered specifically for corrosion resistance), and flew
+successfully for over a decade before the approach was abandoned on
+Earth for being too heavy relative to fabric. "Tin Blimp" survives
+centuries later as this corpus's own affectionate slang for the entire
+Venus under-mount-balloon craft class, not just one vessel — the same
+real nickname, inherited rather than reinvented.
+
+**What's actually advanced since 1929 is the metallurgy, not the
+concept.** Modern aluminum-lithium-scandium alloys — real materials
+science already in aerospace use today, lighter and stronger than
+1929's Alclad while staying in the same corrosion-resistant
+aluminum-alloy family — are the plausible multi-century evolution of
+the same lineage, not a new unobtanium material invented to make the
+physics work. The concept the ZMC-2 proved out; the metallurgy just
+kept improving in the centuries since.
+
+**Why the metal hull is actually more affordable here than it ever
+was on Earth.** Venus's cloud-deck atmosphere runs roughly
+Earth-normal pressure and temperature but is CO2, intrinsically denser
+than ordinary breathable air at the same conditions — meaning a sealed
+envelope of plain air floats on a bigger density gap than an Earth
+hot-air balloon ever gets from merely-warmer air (above). That extra
+buoyant margin is what makes a heavier, rigid metal hull worth
+carrying at all, and it's no coincidence this specific corrosion-
+resistant lineage keeps getting reused here: Venus's cloud deck at
+this altitude is genuinely sulfuric acid droplets, the exact hazard
+Alclad's real cladding was invented to resist in the first place.
+
 ## Earth-Venus transit: a casual run, close to the opposite of Mercury's
 
 **Venus is literally Earth's nearest planetary neighbor, and the
