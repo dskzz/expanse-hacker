@@ -407,6 +407,28 @@ Sulphur Links and Ishtar Highlands, stay conventional single-dome
 layouts, keeping Embassy Links' own extravagance a real outlier rather
 than the new house style.
 
+**849 isn't just a flex number — it's the hole calibrated to the exact
+edge of what still counts as a Par 4 at all.** On Earth, 849 yards is
+unambiguously a Par 6; a strong player's real "reach the green in two
+shots" ceiling tops out around 500–550 yards (a big drive plus a long
+approach, pushed). The thin air doesn't only boost the tee shot — every
+shot gets roughly the same proportional lift, an approach iron included
+— so that same 500–550 yard ceiling scales by roughly 1.6–1.7x at
+Embassy Links' own air density, landing almost exactly on 849. That
+factor sits right at the upper edge of what air thinned to the genuine
+limit of safe breathability can plausibly buy, which is the real reason
+the hole plays as a Par 4 at all rather than a Par 5 or 6: the course
+isn't just long, it's tuned to the precise physical limit where calling
+it a Par 4 stops being a stretch.
+
+**The air really is shaded down to that minimum, and hypoxia on the
+back nine is a genuine, known risk, not a rumor.** Most players carry a
+small spare O2 supplement in their bag for exactly this reason. Using
+it is also, quietly, the one thing that marks a visitor as not a
+serious player — the same unwritten rule as climbers who consider an
+unassisted summit the only one that counts. Real players finish the
+round on the course's own air, light-headed or not.
+
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
 **Gas yachting** — personal, pilot-it-yourself aerostats, a direct
