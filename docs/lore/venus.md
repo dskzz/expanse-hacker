@@ -437,6 +437,19 @@ admission, and has become the closest thing amateur birding has to an
 official mascot despite nobody, Vane included, ever claiming it
 depicts a real specimen.
 
+**A locked standard, not a one-off: any under-mount-balloon craft on
+Venus carries the same running lights and clearance the *Halcyon II*
+does.** Red to port, green to starboard — the same real maritime and
+aviation convention used on Earth, not an invented local quirk — one
+or more white spotlights forward for actual illumination, and a
+single blue light mounted on a mast above the hull, a locally
+distinctive marker rather than a universal signal. Craft of this
+type typically fly with a genuine 25–50% clearance between the
+hull's own lowest point and the main body of cloud below, keeping the
+air-float's silhouette visible against the deck rather than buried
+in it. Applies to any future under-mount-balloon vessel built out for
+this corpus, not just Vane's own.
+
 ## Earth-Venus transit: a casual run, close to the opposite of Mercury's
 
 **Venus is literally Earth's nearest planetary neighbor, and the
