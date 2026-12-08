@@ -88,7 +88,20 @@ operated platforms — a luxury-wellness platform for Earth's wealthy;
 a research platform working the phosphine question and broader
 atmospheric chemistry; a working platform housing the maintenance
 crew; a dedicated reservoir platform (below); and a central
-spaceport, functionally distinct from all of them.
+spaceport, functionally distinct from all of them — dozens of
+platforms in total, not a handful, once every function and every
+scale of operation gets counted.
+
+**Every platform in the cluster rides its own ribbed metallic
+air-float, the same Alclad-lineage hull language as the colony's
+personal Tin Blimp airships (above), just built at platform scale
+rather than vessel scale.** Not a separate design tradition —
+Venus's entire built environment shares one visual and engineering
+language for how a sealed structure floats on the density gap between
+plain air and the surrounding CO2, from a single-pilot airship up to
+an entire luxury-wellness dome. A platform never reads as a bare deck
+floating with no visible means of buoyancy; the float is always part
+of the silhouette.
 
 **Networking the platforms together solves the "no safe fallback"
 problem stated below, directly rather than by accident.** A single
