@@ -886,6 +886,23 @@ register as the spaceport and the reservoir, the one place both
 postings and whatever back-channel diplomacy happens around them
 actually concentrate.
 
+**Both flags flying over Embassy Row are real, system-wide designs,
+first properly depicted here rather than invented just for this
+scene.** The UN's own flag updates its real historical original —
+light-blue field, white emblem, the familiar olive-branch wreath kept
+intact — with one deliberate addition: a thin ring of small white
+stars orbiting the central globe like satellites, a quiet visual
+statement that UN jurisdiction stopped being an Earth-only concern
+generations ago. The Martian Republic's own flag is a deep rust-red
+field with a single pale-gold five-pointed star set left of center,
+encircled by a thin orbital ring rather than sitting flat on the
+field — a deliberate echo of the MRN's own real seat of power never
+being planetside (Admiralty House is always a rotating flagship,
+`mars-political-structure.md`): a Republic whose actual strength
+orbits rather than sits on the ground. A narrow dark-maroon band along
+the bottom edge reads as horizon and soil, grounding the design
+without cluttering it.
+
 ## A Swiss Bank: Hauptmann & Voskuijlen's own tendril, not a new entity
 
 **The registrar/tax-haven appeal here is a genuinely different model
