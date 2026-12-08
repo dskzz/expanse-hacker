@@ -369,8 +369,10 @@ caviar and a modest but genuine Venusian trout-based sushi trade round
 out the menu, served at the same wellness platform the beach itself
 sits on.
 
-**A handful of small satellite agriculture domes ring the Embassy
-Platform itself, not just the reservoir's own aquaculture.**
+**Small satellite agriculture domes are scattered across the
+cluster's platforms generally, not just the reservoir's own
+aquaculture — the Embassy Platform's own cluster of them is simply
+the one visitors actually see.**
 Cloud-deck altitude is already Earth-normal pressure and
 temperature, and Venus sits closer to the Sun than Earth does — a
 glass dome up here receives more usable daylight than an equivalent
@@ -383,8 +385,9 @@ anywhere else in this corpus.
 
 **The cluster's actual food math, stated plainly: roughly a quarter
 seafood, a quarter grown locally, the rest imported.** The
-reservoir's aquaculture and the Embassy Platform's ag domes between
-them now cover about half of what the cluster eats, split evenly —
+reservoir's aquaculture and the ag domes scattered across the
+cluster's platforms between them now cover about half of what the
+cluster eats, split evenly —
 genuinely meaningful, not a decorative gesture, though importing the
 other half is still cheaper and easier than most people assume given
 how casual the Earth-Venus transit already is (above). Expanding the
@@ -402,7 +405,7 @@ water and fuel synthesis, the same real Sabatier-reaction chemistry
 NASA already uses. Nitrogen, a trace 3.5% of that same atmosphere,
 gets pulled and routed two ways: topping up the breathable air inside
 the domes, cutting how much fresh air actually needs shipping in, and
-feeding the Embassy Platform's own ag domes (above) as fertilizer.
+feeding the cluster's own ag domes (above) as fertilizer.
 Sulfur comes out the same way, recovered from the sulfuric acid cloud
 layer by the same corrosion-mitigation systems that already have to
 filter it out of everything exposed to open air — scrubbed as a
