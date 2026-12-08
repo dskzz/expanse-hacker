@@ -1023,11 +1023,18 @@ government — the same real logic as a free port, a cruise line, or a
 tourism board having a flag without being a state.** Warm amber-gold
 field, matching the colony's own signature cloud-deck color used
 throughout, with a classical line-art figure of Aphrodite herself
-rendered in clean white at the center — draped robe, a staff, a
-radiating crown, in the same woodcut-style personification tradition
-as Britannia, Columbia, or Marianne on real historical flags and
-seals. A deliberate choice over any astronomical or astrological
-symbol, which risks being misread as something else entirely; a
+rendered in clean black for real contrast against the gold — a sci-fi
+update on the real heraldic convention of a personification holding a
+staff: hers is topped with a rocket, nose cone and small fins
+unmistakable, a decorative ribbon trailing separately down the staff
+below it (not wrapped around it — that reading looks like a caduceus,
+which isn't the intent). A simple halo arc behind her head, three
+small black stars arranged above it, same ink as the rest of the
+design, in the same woodcut-style
+personification tradition as Britannia, Columbia, or Marianne on real
+historical flags and seals. A deliberate choice over any astronomical
+or astrological symbol, which risks being misread as something else
+entirely; a
 mythological figure reads as art and naming heritage instead, and
 ties directly to the same Aphrodite register already used throughout
 (Lake Anadyomene, the Cytherian epithet). Deliberately plainer than
