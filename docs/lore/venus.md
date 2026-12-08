@@ -1022,13 +1022,17 @@ expression of "mostly corporate" ownership rather than a new mechanic.
 government — the same real logic as a free port, a cruise line, or a
 tourism board having a flag without being a state.** Warm amber-gold
 field, matching the colony's own signature cloud-deck color used
-throughout, with two or three stylized pale-gold or white cloud bands
-running horizontally across the lower portion — directly
-representing the real cloud deck the entire colony is built around,
-rather than an astronomical or astrological symbol liable to be
-misread as something else entirely. No wreath, no stars, no heraldry.
-Deliberately plainer than the UN's or the Martian Republic's own flags
-(above): the point is that it represents the planet itself, not a
+throughout, with a classical line-art figure of Aphrodite herself
+rendered in clean white at the center — draped robe, a staff, a
+radiating crown, in the same woodcut-style personification tradition
+as Britannia, Columbia, or Marianne on real historical flags and
+seals. A deliberate choice over any astronomical or astrological
+symbol, which risks being misread as something else entirely; a
+mythological figure reads as art and naming heritage instead, and
+ties directly to the same Aphrodite register already used throughout
+(Lake Anadyomene, the Cytherian epithet). Deliberately plainer than
+the UN's or the Martian Republic's own flags (above) in every other
+respect: the point is that it represents the planet itself, not a
 claim to sovereignty over it, and the design says so by refusing to
 compete with an actual
 nation's register.
