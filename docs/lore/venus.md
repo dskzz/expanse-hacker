@@ -391,6 +391,36 @@ how casual the Earth-Venus transit already is (above). Expanding the
 ag domes further is an active, ongoing effort, not a finished
 project — the ratio is a current snapshot, not a ceiling.
 
+**The platforms already process enormous volumes of Venus's own
+atmosphere for buoyancy and life-support reasons, and extracting CO2,
+nitrogen, and sulfur rides along as a genuine byproduct of systems
+that already exist, not a dedicated industry built from scratch.**
+CO2 itself is nearly free feedstock — it's 96.5% of what's outside
+the dome — split off as raw carbon for construction plastics and
+composite stock, or combined with imported/recycled hydrogen for
+water and fuel synthesis, the same real Sabatier-reaction chemistry
+NASA already uses. Nitrogen, a trace 3.5% of that same atmosphere,
+gets pulled and routed two ways: topping up the breathable air inside
+the domes, cutting how much fresh air actually needs shipping in, and
+feeding the Embassy Platform's own ag domes (above) as fertilizer.
+Sulfur comes out the same way, recovered from the sulfuric acid cloud
+layer by the same corrosion-mitigation systems that already have to
+filter it out of everything exposed to open air — scrubbed as a
+maintenance necessity, kept because throwing it away would be
+wasteful.
+
+**Neither nitrogen nor sulfur is an export, and that's a deliberate
+distinction from the reservoir's luxury aquaculture (above).** Bought
+in bulk, both are cheap, unglamorous commodities anywhere closer to
+Earth or Mars — genuinely cheaper to import at scale than to build
+dedicated extraction infrastructure for. What makes local extraction
+worth doing anyway is that the infrastructure already exists for
+other reasons: the marginal cost of pulling nitrogen and sulfur out
+of air the platforms are processing regardless is close to free,
+even though shipping either one in from off-world would be cheaper in
+isolation. It's self-sufficiency bought as a byproduct, not a cash
+crop — the opposite economic logic from the clams and caviar.
+
 **The bitterest line on the whole platform, and it isn't subtle.**
 The maintenance crew keeping this system aloft — plausibly drawn from
 the Atlantic Zone's own declining industrial cities (above) — live
