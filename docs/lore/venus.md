@@ -369,6 +369,20 @@ caviar and a modest but genuine Venusian trout-based sushi trade round
 out the menu, served at the same wellness platform the beach itself
 sits on.
 
+**A handful of small satellite agriculture domes ring the Embassy
+Platform itself, not just the reservoir's own aquaculture.**
+Cloud-deck altitude is already Earth-normal pressure and
+temperature, and Venus sits closer to the Sun than Earth does — a
+glass dome up here receives more usable daylight than an equivalent
+greenhouse back home, not less, the same real engineering logic that
+makes the whole cluster livable in the first place. Modest in scale
+next to the reservoir's aquaculture, these domes grow real vegetables
+and herbs under glass rather than just the lawns and ornamental
+plantings the rest of the cluster's garden domes (below) are known
+for — one more thing imported water and borrowed sunlight make
+possible here that isn't possible almost anywhere else in this
+corpus.
+
 **The bitterest line on the whole platform, and it isn't subtle.**
 The maintenance crew keeping this system aloft — plausibly drawn from
 the Atlantic Zone's own declining industrial cities (above) — live
