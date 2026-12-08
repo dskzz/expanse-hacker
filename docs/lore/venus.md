@@ -237,6 +237,33 @@ reservoir does the opposite: keeps the mass, builds a beach on top of
 it, flaunts it. Same underlying engineering concern, opposite culture
 built on top of it.
 
+**A working aquaculture system underneath the beach, not just sand
+and standing water.** A reservoir this large and this expensive to
+have imported can't just sit static — real aquaculture, fish, seaweed
+beds, filter-feeding clam beds, does genuine, tightly regulated
+biological filtration work keeping the whole system's water chemistry
+stable, the same real logic behind any closed-system aquarium or
+constructed wetland, just scaled up and dressed as a beach. Small,
+non-gas-powered rowboats (above) share the water with all of it.
+
+**That same system doubles as the platform's second luxury export,
+not merely an engineering footnote.** Venusian clams in particular
+command an absurd price — grown in water this pristine and this
+expensive to have shipped here in the first place, they're
+effectively the costliest shellfish in the system by weight. Venusian
+caviar and a modest but genuine Venusian trout-based sushi trade round
+out the menu, served at the same wellness platform the beach itself
+sits on.
+
+**The bitterest line on the whole platform, and it isn't subtle.**
+The maintenance crew keeping this system aloft — plausibly drawn from
+the Atlantic Zone's own declining industrial cities (above) — live
+with a real, often-repeated complaint: the fish being raised for
+somebody else's sushi dinner live in a more pristine, better-regulated
+environment than they do. It's survived as something close to a
+standing joke among the crew, bitter rather than funny, and it
+happens to be exactly true.
+
 ## Earth's sprawl, Mars's toehold
 
 **Earth's dominance stays exactly what proximity already explains**
