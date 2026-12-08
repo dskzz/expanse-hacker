@@ -342,6 +342,27 @@ Earth's own unpredictable weather, is a consistent extension rather
 than a new kind of claim: there's no bad sailing day inside a Venus
 dome, the wind is custom-tuned for whoever's paying.
 
+**An annual regatta flips that same engineering the other way.**
+Everyday sailing on the reservoir runs calm and forgiving, tuned for
+comfort; once a year, operators deliberately program the sailing
+dome's engineered wind into something genuinely difficult instead —
+real gusts, real shifts, an actual tactical course rather than a
+pleasant breeze. The same "flex, not a freebie" logic already
+established for the golf platforms' thinned air (below), just aimed
+at difficulty instead of distance: engineering effortless conditions
+is the easy, everyday version of this colony's weather control,
+engineering a genuinely hard day on purpose is the expensive, rare
+one.
+
+**Fishermen on the same water split the same way everything else here
+does.** Recreational anglers fish the reservoir for sport alongside
+the rowboats and sunbathers — catch-and-release, mostly, given what a
+Venusian trout actually costs. A separate, plainly dressed harvest
+crew works the reservoir's own clam beds and fish stock (above) on a
+working schedule, the same aquaculture system that keeps the water
+clean doubling as actual labor most guests never think to notice is
+happening a hundred meters down the same beach.
+
 ## Health and rehabilitation: a second real economic pillar, not a flourish
 
 **This follows directly from medicine already established rather
