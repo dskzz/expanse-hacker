@@ -429,6 +429,20 @@ serious player — the same unwritten rule as climbers who consider an
 unassisted summit the only one that counts. Real players finish the
 round on the course's own air, light-headed or not.
 
+**"Whose record drive is longer" (above) is a genuinely different
+number from hole yardage, not the same stat relabeled.** A course's
+own longest hole (Embassy Links' 849, the number carved on the
+yardage rock) is the full tee-to-green distance, same convention as
+any Earth scorecard. The record drive is the single longest tee shot
+anyone has ever actually hit there — the one legendary swing, not an
+average good one. Scaling a realistic ~420-yard elite single-drive
+baseline by each course's own air-thinning factor gives Embassy Links
+a real record drive of roughly **690 yards**, High Sulphur Links
+roughly **570**, and Ishtar Highlands roughly **470** — each
+genuinely absurd by Earth standards, and each meaningfully smaller
+than that course's own hole-length figure, exactly as a real drive
+should be against a real scorecard.
+
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
 **Gas yachting** — personal, pilot-it-yourself aerostats, a direct
