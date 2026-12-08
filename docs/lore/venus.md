@@ -439,16 +439,28 @@ depicts a real specimen.
 
 **A locked standard, not a one-off: any under-mount-balloon craft on
 Venus carries the same running lights and clearance the *Halcyon II*
-does.** Red to port, green to starboard — the same real maritime and
-aviation convention used on Earth, not an invented local quirk — one
-or more white spotlights forward for actual illumination, and a
-single blue light mounted on a mast above the hull, a locally
-distinctive marker rather than a universal signal. Craft of this
-type typically fly with a genuine 25–50% clearance between the
-hull's own lowest point and the main body of cloud below, keeping the
-air-float's silhouette visible against the deck rather than buried
-in it. Applies to any future under-mount-balloon vessel built out for
-this corpus, not just Vane's own.
+does.** Green to port (left), red to starboard (right) — a deliberate
+local reversal of Earth's own real maritime and aviation convention
+(port red, starboard green), worth stating plainly as an intentional
+quirk of this craft class rather than an error — plus one or more
+white spotlights forward for actual illumination, and a single blue
+light mounted on a mast above the hull, a locally distinctive marker
+rather than a universal signal. Craft of this type typically fly with
+a genuine 25–50% clearance between the hull's own lowest point and
+the main body of cloud below, keeping the air-float's silhouette
+visible against the deck rather than buried in it. Applies to any
+future under-mount-balloon vessel built out for this corpus, not just
+Vane's own.
+
+**The reversal is specific to flying craft, not boats.** Anything
+actually floating on the reservoir's own lake (above) — rowboats, the
+regatta's sailboats — keeps Earth's real, unreversed maritime
+convention, red to port, green to starboard, since those genuinely
+are boats on real water, not an aerial novelty. The inversion exists
+on the aerial side alone, which has the practical side effect of
+letting anyone on the reservoir tell at a glance, by color alone,
+whether running lights overhead belong to an inbound airship or
+whether they're looking at another boat on the same water.
 
 ## Earth-Venus transit: a casual run, close to the opposite of Mercury's
 
