@@ -1043,7 +1043,9 @@ Aphrodite's crown, one each for Earth, Mars, and the Belt — the three
 civilizations Venus hosts as genuinely neutral ground (Embassy
 Platform's Earth/Mars diplomacy, the Belt's own Down-the-Well
 presence, above), not a generic flourish. Beneath the figure, a
-Latin motto in a shallow arc: **Ex Nihilo, Sui Generis** — "out of
+Latin motto in a shallow arc: **Ex Nihilō, Suī Generis** (long
+vowels marked properly — the ablative "nihilō" and the genitive
+"suī" each carry a macron in correct classical Latin) — "out of
 nothing, of its own kind." Both halves earn their place: *ex nihilo*
 states the literal truth that every drop of water, every breath of
 air, every scrap of the ecosystem here was imported or engineered
