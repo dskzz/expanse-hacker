@@ -172,6 +172,20 @@ shaft to the surface for a shift and go back down after — "the under
 city" is the plain name for it, when anyone bothers to name it at
 all.
 
+**Keeping a float in trim is a real skilled trade, not unskilled
+maintenance work, and it carries its own apprenticeship ladder.** Two
+real historical maritime trades port over almost unchanged: Leadsmen
+read the instruments — buoyancy gauges, gas-cell pressure, trim angle —
+the direct descendants of a ship's leadsman calling out depth soundings
+with a sounding line; Trimmers act on those readings, adjusting ballast
+and gas-cell venting to keep a float level, the same job and the same
+name as the coal trimmers who shoveled bunker coal to keep an ocean
+liner balanced, just working water ballast and gas valves instead of
+coal. Both trades share one apprenticeship ladder — Mate, then Leadsman
+or Trimmer, then Master (Chief, for whoever runs trim on an entire
+platform) — a real guild structure, not a euphemism for unskilled
+labor.
+
 **The real story here is wealth imbalance and labor organizing, not
 destitution — worth stating plainly so nobody overcorrects into
 poverty porn.** The cluster is newer than almost anywhere else in this
