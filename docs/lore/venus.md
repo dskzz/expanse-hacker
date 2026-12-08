@@ -162,6 +162,21 @@ shaft to the surface for a shift and go back down after — "the under
 city" is the plain name for it, when anyone bothers to name it at
 all.
 
+**The real story here is wealth imbalance and labor organizing, not
+destitution — worth stating plainly so nobody overcorrects into
+poverty porn.** The cluster is newer than almost anywhere else in this
+corpus and easy enough to resupply (water and every other import move
+on the same casual Earth-Venus transit, above); nothing about the
+under-city is falling apart or barely surviving. Crew quarters and the
+bars and card rooms below decks should read as lower-middle-class
+Earth — plain, clean, modest, a little worn from honest use, genuinely
+lived-in rather than miserable. The actual grievance is comparative,
+not absolute: these workers are not starving or abused, they're
+watching people a hundred meters away enjoy a beach built from water
+that cost a fortune, on wages that will never buy them a ticket to
+sit on it. That gap, not squalor, is what the opposition (below)
+organizes around.
+
 **Altitude-keeping's real stakes, stated plainly rather than left
 implicit:** there is no safe fallback. Losing buoyancy control doesn't
 mean an emergency descent to some tolerable lower altitude — the
