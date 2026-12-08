@@ -622,6 +622,19 @@ admission, and has become the closest thing amateur birding has to an
 official mascot despite nobody, Vane included, ever claiming it
 depicts a real specimen.
 
+**Vane's own craft is the working enthusiast's end of the hobby, not
+its only register.** Further up the price scale fly the *Aurelia*,
+registered out of Ishtar Highlands and known on sight for a
+hand-painted nose portrait her owner commissions fresh every few
+years, and the *Cytherian Star*, her hull given over entirely to a
+painted starfield that costs more to maintain than most people's
+entire home. Both read as a single smooth, liveried hull rather than
+the plainer two-piece cabin-and-float silhouette — cabin and float
+smoothed into one continuous structure, deck stacked on deck behind
+glass — the same real split as a classic wooden racing yacht next to
+a fiberglass dinghy: both float on the same principle, only one of
+them was ever meant to be looked at.
+
 **A locked standard, not a one-off: any under-mount-balloon craft on
 Venus carries the same running lights and clearance the *Halcyon II*
 does.** Green to port (left), red to starboard (right) — a deliberate
