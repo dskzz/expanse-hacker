@@ -241,6 +241,22 @@ wellness platform specifically, not shared casually with the
 research or maintenance crews — the workers keeping the whole system
 aloft don't get to swim in the thing they maintain.
 
+**The reservoir isn't just this platform's own amenity — it's the
+cluster's real water source, which is exactly why the workers
+maintaining it carry real stakes.** One platform's reservoir realistically
+can't be the only water on hand for every other platform's own life
+support, irrigation, and drinking supply; water this expensive to
+import gets shared, not duplicated. It moves the same way everything
+else does between independently-floating platforms: through flexible
+utility conduits bundled alongside the structural tethers and
+causeways already linking the cluster together (above), with flexible
+coupling joints at each platform's own end rather than rigid piping —
+a rigid connection would crack the first time two platforms shifted
+even slightly against each other, the same real reason a floating
+dock's own utility hookups use flexible hose, not fixed pipe. Workers
+can be barred from the beach and still be the reason every other
+platform has water at all.
+
 **A large standing body of water also does real structural work, the
 same category of engineering already established for Mercury, with a
 deliberately opposite relationship to it.** Water mass is genuinely
