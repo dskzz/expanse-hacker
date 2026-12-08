@@ -365,7 +365,7 @@ bragging-rights stat and an honest safety figure at once:
   to a real, known-risky high Andean pass or an Everest Base Camp
   approach — genuine altitude-sickness-adjacent territory for the
   unacclimatized, become part of the course's own mystique rather than
-  a secret. A long par-4 here plays around 729 yards at roughly
+  a secret. A long par-4 here plays around 749 yards at roughly
   14,500 ft effective altitude.
 - **High Sulphur Links** — named honestly for the real sulfuric acid
   already in these clouds. Aggressive thinning, comparable to real
@@ -407,7 +407,7 @@ Sulphur Links and Ishtar Highlands, stay conventional single-dome
 layouts, keeping Embassy Links' own extravagance a real outlier rather
 than the new house style.
 
-**729 isn't just a flex number — it's the hole calibrated to the exact
+**749 isn't just a flex number — it's the hole calibrated to the exact
 edge of what still counts as a Par 4 at all, and the scaling factor
 behind it is calibrated to something real rather than guessed.** Real
 Denver golf data gives the actual anchor point: its documented ~10%
@@ -418,12 +418,12 @@ ratio to Embassy Links' own ~14,500 ft effective altitude (a real
 ~40% density reduction via the barometric formula) gives roughly a
 24% distance gain from the thin air alone, stacked with the ~10%
 gravity boost already established — a combined **~1.37x** factor, not
-a looser eyeballed 1.6–1.7x. On Earth, 729 yards is a Par 5; a strong
+a looser eyeballed 1.6–1.7x. On Earth, 749 yards is a Par 5; a strong
 player's real "reach the green in two shots" ceiling tops out around
 500–550 yards (a big drive plus a long approach, pushed), and the
 thin air lifts every shot roughly the same proportion, approach iron
 included — so that same 500–550 yard ceiling scaled by Embassy's own
-real ~1.37x factor lands almost exactly on 729, the precise point
+real ~1.37x factor lands almost exactly on 749, the precise point
 where calling it a Par 4 stops being a stretch rather than an
 arbitrary boast.
 
@@ -437,7 +437,7 @@ round on the course's own air, light-headed or not.
 
 **"Whose record drive is longer" (above) is a genuinely different
 number from hole yardage, not the same stat relabeled.** A course's
-own longest hole (Embassy Links' 729, the number carved on the
+own longest hole (Embassy Links' 749, the number carved on the
 yardage rock) is the full tee-to-green distance, same convention as
 any Earth scorecard. The record drive is the single longest tee shot
 anyone has ever actually hit there — the one legendary swing, not an
