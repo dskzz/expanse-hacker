@@ -103,6 +103,14 @@ an entire luxury-wellness dome. A platform never reads as a bare deck
 floating with no visible means of buoyancy; the float is always part
 of the silhouette.
 
+**One platform is the deliberate exception to all of that: the
+spaceport stays open to the sky, not domed.** Every other platform in
+the cluster seals its own air behind a clear dome or envelope, but
+nothing can launch or land vertically through glass — the spaceport's
+runway and docking apron have to be open air by necessity, the one
+place in the whole cluster where bare exposed structure is correct
+rather than a mistake.
+
 **Networking the platforms together solves the "no safe fallback"
 problem stated below, directly rather than by accident.** A single
 platform losing buoyancy is still catastrophic for that platform, but
