@@ -222,6 +222,17 @@ finished prose.
   push to quietly fail before it costs them real sovereignty.
   (`saturn.md`)
 
+## Venus
+
+- **The wind plan.** Embassy Links' annual regatta runs on genuinely
+  programmed gusts and shifts, not real weather, which means someone
+  on staff always knows the exact pattern before the starting gun.
+  Get hired by a wealthy entrant to bribe an engineer for advance
+  notice of the day's wind plan — or by the reservoir's own operators,
+  a suspicious rival skipper, or the stakeholders' council to prove a
+  past regatta result was fixed before this year's race runs on the
+  same system. Open whether it's ever actually been caught. (`venus.md`)
+
 ## Cross-cutting / Earth
 
 - **The cached credential.** The UN Fleet's entire rogue-command
