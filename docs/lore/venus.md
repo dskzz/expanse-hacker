@@ -366,19 +366,19 @@ bragging-rights stat and an honest safety figure at once:
   approach — genuine altitude-sickness-adjacent territory for the
   unacclimatized, become part of the course's own mystique rather than
   a secret. A long par-4 here plays around 749 yards at roughly
-  14,500 ft effective altitude.
+  4.4 km effective altitude.
 - **High Sulphur Links** — named honestly for the real sulfuric acid
   already in these clouds. Aggressive thinning, comparable to real
   Cusco or La Paz — genuinely thin air, cities where millions of
   people actually live permanently without real health risk, stopping
   well short of Embassy's own territory. Roughly 670 yards at about
-  9,800 ft effective altitude.
+  3.0 km effective altitude.
 - **Ishtar Highlands** — named for Ishtar Terra, the real northern
   highland region home to Venus's actual highest point. The
   comfortable, social end of the roster, pegged to the same real
   Denver altitude already cited above as golf's own natural precedent
   — barely noticeable, nowhere near anyone's limit. Roughly 600 yards
-  at about 6,200 ft effective altitude.
+  at about 1.9 km effective altitude.
 
 **Why the thinning varies by course at all, not just the yardage.**
 Status competition only works if the courses are actually different —
@@ -414,7 +414,7 @@ Denver golf data gives the actual anchor point: its documented ~10%
 distance boost at ~5,280 ft corresponds to roughly a 15–17% reduction
 in air density, meaning distance gain runs at only about 0.6x the
 density reduction, not a 1:1 relationship. Applying that same real
-ratio to Embassy Links' own ~14,500 ft effective altitude (a real
+ratio to Embassy Links' own ~4.4 km effective altitude (a real
 ~40% density reduction via the barometric formula) gives roughly a
 24% distance gain from the thin air alone, stacked with the ~10%
 gravity boost already established — a combined **~1.37x** factor, not
