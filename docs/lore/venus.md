@@ -483,6 +483,22 @@ visually too: glittering fairway on the outside, deliberately
 unglamorous muted architecture at the center, the one place on the
 whole ring that isn't trying to impress anyone.
 
+**Eighteen holes don't actually need the ring's full circumference,
+and the leftover footprint doesn't sit empty.** The ring's own
+structural logic (a compact, evenly-loaded annular footprint beats a
+long narrow dome, above) sized it for buoyant stability first and golf
+routing second, so once all eighteen fairways are laid in sequence,
+real ring footprint is still left over. That remainder fills with
+exactly the kind of residential housing a real country-club
+development builds around its own course — private homes with a
+fairway view, the same impulse that put mansions along a golf course
+on Earth repeated here without anyone having to invent a new reason
+for it. **Multiple spoke causeways, not one, connect the central
+Embassy Platform out to several different points around the ring** —
+real practical access, letting golfers and residents reach their own
+stretch of the ring directly rather than detouring through the
+clubhouse or walking the full circumference every time.
+
 **Embassy Row runs along the Embassy Platform's own quiet side, away
 from the golf ring's noise.** A short, understated residential street
 of ambassador and senior-diplomat housing, each building reflecting
