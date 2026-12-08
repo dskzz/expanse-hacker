@@ -473,15 +473,20 @@ than the new house style.
 **That ring shape answers a question the naming otherwise leaves
 open: why a golf course and a diplomatic platform share the same
 name at all.** They're not two separately-named places that happen to
-echo each other — the smaller, deliberately plain Embassy Platform
-(above) sits tethered at the exact center of Embassy Links' own ring,
-several spoke-like causeways radiating out from it to the ring itself.
-One combined complex, golf wrapped around diplomacy, which is exactly
-why both share the plain "Embassy" name rather than it being a
-coincidence of prestige-by-association. The contrast does real work
-visually too: glittering fairway on the outside, deliberately
-unglamorous muted architecture at the center, the one place on the
-whole ring that isn't trying to impress anyone.
+echo each other — the deliberately muted Embassy Platform (above) sits
+tethered at the exact center of Embassy Links' own ring, several
+spoke-like causeways radiating out from it to the ring itself. One
+combined complex, golf wrapped around diplomacy, which is exactly why
+both share the plain "Embassy" name rather than it being a coincidence
+of prestige-by-association. "Smaller" means relative to the ring's own
+footprint, not actually small — the center platform is substantial in
+its own right, with real internal variety: a lush green heart (the
+garden courtyard, above), Embassy Row's own residential housing, and
+the large UN and Martian Republic office compounds, all enclosed under
+the same dome as the ring. The contrast does real work visually too:
+glittering fairway on the outside, deliberately unglamorous muted
+architecture at the center, the one place on the whole ring that isn't
+trying to impress anyone — muted, not small.
 
 **Eighteen holes don't actually need the ring's full circumference,
 and the leftover footprint doesn't sit empty.** The ring's own
