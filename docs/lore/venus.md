@@ -375,13 +375,21 @@ Cloud-deck altitude is already Earth-normal pressure and
 temperature, and Venus sits closer to the Sun than Earth does — a
 glass dome up here receives more usable daylight than an equivalent
 greenhouse back home, not less, the same real engineering logic that
-makes the whole cluster livable in the first place. Modest in scale
-next to the reservoir's aquaculture, these domes grow real vegetables
-and herbs under glass rather than just the lawns and ornamental
-plantings the rest of the cluster's garden domes (below) are known
-for — one more thing imported water and borrowed sunlight make
-possible here that isn't possible almost anywhere else in this
-corpus.
+makes the whole cluster livable in the first place. These domes grow real vegetables and herbs under glass rather than
+just the lawns and ornamental plantings the rest of the cluster's
+garden domes (below) are known for — one more thing imported water
+and borrowed sunlight make possible here that isn't possible almost
+anywhere else in this corpus.
+
+**The cluster's actual food math, stated plainly: roughly a quarter
+seafood, a quarter grown locally, the rest imported.** The
+reservoir's aquaculture and the Embassy Platform's ag domes between
+them now cover about half of what the cluster eats, split evenly —
+genuinely meaningful, not a decorative gesture, though importing the
+other half is still cheaper and easier than most people assume given
+how casual the Earth-Venus transit already is (above). Expanding the
+ag domes further is an active, ongoing effort, not a finished
+project — the ratio is a current snapshot, not a ceiling.
 
 **The bitterest line on the whole platform, and it isn't subtle.**
 The maintenance crew keeping this system aloft — plausibly drawn from
