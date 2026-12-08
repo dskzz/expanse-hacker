@@ -348,12 +348,39 @@ barriers — so an errant drive doesn't put a ball through the
 comparatively delicate envelope wall, a genuine problem a course
 architect would actually have to solve.
 
-**The first of them named: Embassy Links.** Plain, prestige-by-
-association naming, the same register the Embassy Platform itself
-already uses (above) rather than anything flashier — color-coded tee
+**Four named courses, not identical twins — the competition only
+means something if the numbers actually differ.** Color-coded tee
 markers and a real yardage sign at every hole, the same genuine
 golf-course signage convention Earth courses use, scaled up to this
-colony's own absurd numbers.
+colony's own absurd numbers:
+
+- **Embassy Links** — plain, prestige-by-association naming, the same
+  register the Embassy Platform itself already uses (above). The
+  genuine record-holder and the one real outlier: air thinned right to
+  the edge of what's safely breathable without equipment, a real
+  altitude-sickness-adjacent risk by the back nine that's become part
+  of the course's own mystique rather than a secret. A long par-4 here
+  plays around 850 yards.
+- **High Sulphur Links** — named honestly for the real sulfuric acid
+  already in these clouds. Aggressive thinning, genuinely demanding,
+  stops short of Embassy's actual health risk. A comparable par-4
+  plays roughly 650–700 yards.
+- **Aphrodite Dune** — named for Aphrodite Terra, Venus's real
+  equatorial highland region, the larger of the planet's two named
+  "continents." Moderate thinning, a serious but safe round. Roughly
+  600–650 yards for the same hole.
+- **Ishtar Highlands** — named for Ishtar Terra, the real northern
+  highland region home to Venus's actual highest point. The
+  comfortable, social end of the roster — thinned enough to feel
+  genuinely absurd to an Earther, nowhere near anyone's limit. Roughly
+  550–600 yards.
+
+**Why the thinning varies by course at all, not just the yardage.**
+Status competition only works if the courses are actually different —
+uniform numbers across all four would mean nothing to brag about. The
+real spread also means a visitor can choose their own risk tolerance:
+a round at Ishtar Highlands and a round at Embassy Links are, by
+design, two different experiences wearing the same sport's name.
 
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
