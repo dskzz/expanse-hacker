@@ -387,6 +387,26 @@ real spread also means a visitor can choose their own risk tolerance:
 a round at Ishtar Highlands and a round at Embassy Links are, by
 design, two different experiences wearing the same sport's name.
 
+**Embassy Links' own architecture: a ring, not a single dome — and for
+a completely different reason than Ceres's or Vishvakarma's own
+rings.** A single dome long enough to hold a proper 18-hole routing at
+this course's own extreme yardage would be an awkward shape for a
+floating platform — a long, narrow structure handles real structural
+load far worse than a compact one. An annular ring wraps an enormous
+total fairway length into a far more compact, evenly-loaded footprint,
+the same structural logic spin habitats already use rings for
+elsewhere in this corpus, just repurposed here for buoyant stability
+and floor-space efficiency instead of rotation — nothing about this
+ring spins. Eighteen holes run sequentially around the ring's own
+inside, the clubhouse sitting at the single point where the eighteenth
+green loops back to the first tee. Standing at any tee, the fairway
+ahead visibly curves away in the distance, and the ring keeps curving
+behind the golfer too — the one piece of architecture on Venus that
+looks like nowhere else in the colony. The other two courses, High
+Sulphur Links and Ishtar Highlands, stay conventional single-dome
+layouts, keeping Embassy Links' own extravagance a real outlier rather
+than the new house style.
+
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
 **Gas yachting** — personal, pilot-it-yourself aerostats, a direct
