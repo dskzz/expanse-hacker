@@ -186,6 +186,19 @@ or Trimmer, then Master (Chief, for whoever runs trim on an entire
 platform) — a real guild structure, not a euphemism for unskilled
 labor.
 
+**A third trade sits above both, and the three form a real chain of
+command rather than three unrelated jobs.** Aerologists are the
+long-range planners — the actual meteorologists of Venus's cloud deck,
+reading fronts and pressure systems days out — and sit above both
+Leadsmen and Trimmers in that chain: a Leadsman tracks present
+conditions against the Aerologists' forecast, and a Trimmer executes
+on whatever order comes down from the Leadsman above them. The same
+forecaster/navigator/deckhand split any real ship or airfield already
+runs, just with its own vocabulary — and one visible class line baked
+right into the career ladder itself: Aerologists come up through a
+college science course, where Leadsmen and Trimmers apprentice into
+the trade.
+
 **The real story here is wealth imbalance and labor organizing, not
 destitution — worth stating plainly so nobody overcorrects into
 poverty porn.** The cluster is newer than almost anywhere else in this
