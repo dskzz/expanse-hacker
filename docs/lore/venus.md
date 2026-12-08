@@ -255,6 +255,15 @@ not a duplicate.
 
 ## The reservoir-beach: precious imported water, flaunted rather than conserved
 
+**The reservoir has a real name, not just a function: Lake
+Anadyomene** — Aphrodite Anadyomene, "rising from the sea," the
+classical epithet for the goddess born from sea foam, a deliberate,
+knowing choice for the one body of water on a planet that lost all of
+its own billions of years ago. Everyone still just calls it "the
+reservoir" day to day; the name is on the signage and the maps, not in
+casual conversation, the same way most people say "the lake" and not
+whatever a real reservoir's official name happens to be.
+
 **The real irony underneath this is sharper than it first looks:**
 Venus's atmosphere is actually one of the driest in the solar
 system — the real planet lost most of its primordial water billions
@@ -332,18 +341,20 @@ environment than they do. It's survived as something close to a
 standing joke among the crew, bitter rather than funny, and it
 happens to be exactly true.
 
-**One sliver of the beach isn't walled off, and it isn't generosity.**
-The harvest crew needs real physical access to the water's edge to
-tend the clam beds, check intake and ballast machinery, and haul nets
-(above) — nobody can wall off the one stretch where the platform's
-actual working infrastructure meets the surface without breaking the
-infrastructure itself. That access point doubles, off the clock, as
-the one patch of beach crew can actually sit on, exactly the real
-dynamic behind a public beach easement squeezed between walled private
-frontage on Earth's own Jersey Shore. It isn't a courtesy from anyone
-who owns the rest of the sand — it's the ugliest stretch, intake pipes
-and service ladders included, which is precisely why nobody ever
-bothered fencing it.
+**One stretch of shoreline isn't manicured, and it isn't generosity —
+it's just the far shore, across the water from the marina, where
+nobody with money ever bothered building anything.** The harvest crew
+needs real physical access to the water's edge to tend the clam beds,
+check intake and ballast machinery, and haul nets (above), and that
+infrastructure was always going to go on whichever shore wasn't the
+one being sold to guests — the same real logic behind any resort
+lake's utility access sitting on its own unscenic far bank, out of
+sight of the clientele. That access point doubles, off the clock, as
+the one patch of beach crew can actually sit on: hazy and distant from
+the manicured side, visible across the water if a sunbather bothers to
+look that far, intake pipes and service ladders included. Nobody
+walled it off because nobody with money ever needed to — the
+real-estate logic did the sorting on its own, no wall required.
 
 ## Earth's sprawl, Mars's toehold
 
