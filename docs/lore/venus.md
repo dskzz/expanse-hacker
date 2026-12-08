@@ -463,26 +463,30 @@ to the cloud deck instead of open water.
 as everything else here, pushed as far as engineering allows.** Small
 rowboats on the reservoir lake are the obvious, low-tech extension of
 the beach already established. **Engineered wind for actual sailboats
-inside the luxury domes is the more interesting one** — these are
-already deliberately controlled atmospheric environments (the golf
-platforms' own thinned air proves the colony is willing to engineer
-atmosphere purely for sport), so directed air circulation purpose-
-built for sailing, tuned to ideal conditions rather than subject to
-Earth's own unpredictable weather, is a consistent extension rather
-than a new kind of claim: there's no bad sailing day inside a Venus
-dome, the wind is custom-tuned for whoever's paying.
+on the same open reservoir is the more interesting one, and it
+doesn't need a separate dome to work** — this is already a
+deliberately controlled atmospheric environment (the golf platforms'
+own thinned air proves the colony is willing to engineer atmosphere
+purely for sport), so directed air circulation purpose-built for
+sailing, tuned to ideal conditions rather than subject to Earth's own
+unpredictable weather, is a consistent extension rather than a new
+kind of claim: there's no bad sailing day on a Venus reservoir, the
+wind is custom-tuned for whoever's paying, same lake the rowboats and
+sunbathers already use.
 
-**An annual regatta flips that same engineering the other way.**
-Everyday sailing on the reservoir runs calm and forgiving, tuned for
-comfort; once a year, operators deliberately program the sailing
-dome's engineered wind into something genuinely difficult instead —
-real gusts, real shifts, an actual tactical course rather than a
-pleasant breeze. The same "flex, not a freebie" logic already
-established for the golf platforms' thinned air (below), just aimed
-at difficulty instead of distance: engineering effortless conditions
-is the easy, everyday version of this colony's weather control,
-engineering a genuinely hard day on purpose is the expensive, rare
-one.
+**An annual regatta flips that same engineering the other way, for
+one day, on the very same water.** Every other day the reservoir's
+own wind runs calm and forgiving, tuned for comfort; once a year,
+operators deliberately crank the reservoir's engineered wind into
+something genuinely difficult instead — real gusts, real shifts, an
+actual tactical course rather than a pleasant breeze. Swimmers and
+sunbathers sit that one day out, watching from the shore instead, the
+same way a real beach clears for a surfing competition. The same
+"flex, not a freebie" logic already established for the golf
+platforms' thinned air (below), just aimed at difficulty instead of
+distance: engineering effortless conditions is the easy, everyday
+version of this colony's weather control, engineering a genuinely
+hard day on purpose, once a year, is the expensive, rare one.
 
 **Fishermen on the same water split the same way everything else here
 does.** Recreational anglers fish the reservoir for sport alongside
@@ -811,7 +815,7 @@ the natural light doesn't actually have enough of**, plus correcting
 the color balance away from the hazy yellow cast — a genuinely
 bespoke feature only possible because this colony already engineers
 its own atmosphere and light for sport and leisure (the golf
-platforms' thinned air, the sailing domes' engineered wind), not a
+platforms' thinned air, the reservoir's own engineered wind), not a
 freebie.
 
 ## Governance: a stakeholders' council, not a government
