@@ -1037,6 +1037,18 @@ claim to sovereignty over it, and the design says so by refusing to
 compete with an actual
 nation's register.
 
+**Two final additions, both earning their place rather than
+decorating the design:** three small white stars arranged above
+Aphrodite's crown, one each for Earth, Mars, and the Belt — the three
+civilizations Venus hosts as genuinely neutral ground (Embassy
+Platform's Earth/Mars diplomacy, the Belt's own Down-the-Well
+presence, above), not a generic flourish. Beneath the figure, a
+simple Latin motto in a shallow arc: **Stella Communis** — "the
+shared star," the real astronomical fact that Venus is visible from
+every one of those three civilizations' own worlds, belonging to none
+of them. The whole design argues its own neutrality rather than just
+asserting it.
+
 ## The Belt's own presence: gravity remediation, tied to Down the Well
 
 OSL plausibly maintains or at least heavily uses a modest arrangement
