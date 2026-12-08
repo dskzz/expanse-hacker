@@ -603,7 +603,11 @@ wind is custom-tuned for whoever's paying, same lake the rowboats and
 sunbathers already use.
 
 **An annual regatta flips that same engineering the other way, for
-one day, on the very same water.** Every other day the reservoir
+one day, on the very same water.** It has a real name now too — the
+**Venusian Regatta**, hosted by **Anadyomene Platform** (the
+reservoir platform's own proper name, tying it directly to the lake
+it holds), numbered annually like any real sailing regatta rather than
+treated as a one-off novelty. Every other day the reservoir
 keeps a gentle, steady engineered breeze going — not dead calm, just
 reliably pleasant, enough for casual pleasure sailboats to be out on
 the water on any ordinary afternoon without anyone needing a special
