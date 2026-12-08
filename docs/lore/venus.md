@@ -1022,12 +1022,15 @@ expression of "mostly corporate" ownership rather than a new mechanic.
 government — the same real logic as a free port, a cruise line, or a
 tourism board having a flag without being a state.** Warm amber-gold
 field, matching the colony's own signature cloud-deck color used
-throughout, with the real classical astronomical symbol for Venus (a
-circle over a small cross) rendered simply in clean white at the
-center — no wreath, no stars, no heraldry. Deliberately plainer than
-the UN's or the Martian Republic's own flags (above): the point is
-that it represents the planet itself, not a claim to sovereignty over
-it, and the design says so by refusing to compete with an actual
+throughout, with two or three stylized pale-gold or white cloud bands
+running horizontally across the lower portion — directly
+representing the real cloud deck the entire colony is built around,
+rather than an astronomical or astrological symbol liable to be
+misread as something else entirely. No wreath, no stars, no heraldry.
+Deliberately plainer than the UN's or the Martian Republic's own flags
+(above): the point is that it represents the planet itself, not a
+claim to sovereignty over it, and the design says so by refusing to
+compete with an actual
 nation's register.
 
 ## The Belt's own presence: gravity remediation, tied to Down the Well
