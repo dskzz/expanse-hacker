@@ -348,6 +348,13 @@ barriers — so an errant drive doesn't put a ball through the
 comparatively delicate envelope wall, a genuine problem a course
 architect would actually have to solve.
 
+**The first of them named: Embassy Links.** Plain, prestige-by-
+association naming, the same register the Embassy Platform itself
+already uses (above) rather than anything flashier — color-coded tee
+markers and a real yardage sign at every hole, the same genuine
+golf-course signage convention Earth courses use, scaled up to this
+colony's own absurd numbers.
+
 ## Gas yachting, rowboats, and engineered wind: the full leisure-water picture
 
 **Gas yachting** — personal, pilot-it-yourself aerostats, a direct
