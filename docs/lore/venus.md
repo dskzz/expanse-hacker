@@ -348,36 +348,41 @@ barriers — so an errant drive doesn't put a ball through the
 comparatively delicate envelope wall, a genuine problem a course
 architect would actually have to solve.
 
-**Four named courses, not identical twins — the competition only
+**Three named courses, not identical twins — the competition only
 means something if the numbers actually differ.** Color-coded tee
 markers and a real yardage sign at every hole, the same genuine
 golf-course signage convention Earth courses use, scaled up to this
-colony's own absurd numbers:
+colony's own absurd numbers. Each course's own clubhouse scoreboard
+tracks two figures side by side, not just distance: yardage, and the
+course's own **effective altitude** — the real-Earth-altitude
+equivalent of how thin its air is actually cut, a genuine second
+bragging-rights stat and an honest safety figure at once:
 
 - **Embassy Links** — plain, prestige-by-association naming, the same
   register the Embassy Platform itself already uses (above). The
   genuine record-holder and the one real outlier: air thinned right to
-  the edge of what's safely breathable without equipment, a real
-  altitude-sickness-adjacent risk by the back nine that's become part
-  of the course's own mystique rather than a secret. A long par-4 here
-  plays around 850 yards.
+  the edge of what's safely breathable without equipment, comparable
+  to a real, known-risky high Andean pass or an Everest Base Camp
+  approach — genuine altitude-sickness-adjacent territory for the
+  unacclimatized, become part of the course's own mystique rather than
+  a secret. A long par-4 here plays around 849 yards at roughly
+  14,500 ft effective altitude.
 - **High Sulphur Links** — named honestly for the real sulfuric acid
-  already in these clouds. Aggressive thinning, genuinely demanding,
-  stops short of Embassy's actual health risk. A comparable par-4
-  plays roughly 650–700 yards.
-- **Aphrodite Dune** — named for Aphrodite Terra, Venus's real
-  equatorial highland region, the larger of the planet's two named
-  "continents." Moderate thinning, a serious but safe round. Roughly
-  600–650 yards for the same hole.
+  already in these clouds. Aggressive thinning, comparable to real
+  Cusco or La Paz — genuinely thin air, cities where millions of
+  people actually live permanently without real health risk, stopping
+  well short of Embassy's own territory. Roughly 682 yards at about
+  9,800 ft effective altitude.
 - **Ishtar Highlands** — named for Ishtar Terra, the real northern
   highland region home to Venus's actual highest point. The
-  comfortable, social end of the roster — thinned enough to feel
-  genuinely absurd to an Earther, nowhere near anyone's limit. Roughly
-  550–600 yards.
+  comfortable, social end of the roster, pegged to the same real
+  Denver altitude already cited above as golf's own natural precedent
+  — barely noticeable, nowhere near anyone's limit. Roughly 571 yards
+  at about 6,200 ft effective altitude.
 
 **Why the thinning varies by course at all, not just the yardage.**
 Status competition only works if the courses are actually different —
-uniform numbers across all four would mean nothing to brag about. The
+uniform numbers across all three would mean nothing to brag about. The
 real spread also means a visitor can choose their own risk tolerance:
 a round at Ishtar Highlands and a round at Embassy Links are, by
 design, two different experiences wearing the same sport's name.
