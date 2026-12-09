@@ -886,7 +886,15 @@ the cloud deck in open air. The tethers are real load-bearing
 infrastructure, not a built attraction (above), which is exactly the
 point: every thrill-seeker out here is trusting their actual life to a
 cable that was engineered for cargo and causeway traffic, not for
-them.
+them. **Rigged with a real horizontal-lifeline trolley, not a clip-
+and-reclip lanyard** — a small shuttle that rides the cable itself (or
+a thinner dedicated safety cable running parallel to it), connected to
+the harness by a short fixed line, the same real equipment category
+actual line workers and bridge inspectors use for long horizontal
+traverses today. Clip in once at the start, unclip once at the far
+end — continuous motion the whole run, which is what actually makes
+it *running* rather than a stop-and-reclip crawl between anchor
+points.
 
 **Hull surfing** — unpowered, no vehicle, no fan, just a rigid board.
 Flown exclusively outside the dome, same as the jetpack and the
