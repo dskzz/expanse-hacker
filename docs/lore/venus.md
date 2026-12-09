@@ -880,19 +880,33 @@ point: every thrill-seeker out here is trusting their actual life to a
 cable that was engineered for cargo and causeway traffic, not for
 them.
 
-**Hull surfing** — unpowered, no vehicle, no fan, just a rigid board
-and the same lightweight respirator/acid-suit gear as everything else
-out there. The "wave" is real: wherever a platform's own ribbed
-air-float meets the denser ambient CO2 directly, the two fluids
-sliding past each other at different densities throw up genuine,
-chaotic turbulence, the same basic physics that makes a real ocean
-wave break. A rider works that one specific, local patch of chaotic
-air right against the hull, using the interface's own energy instead
-of a motor — closer to bodysurfing than to the jetpack or the
-wingsuit (above), and tied to one place rather than flyable anywhere.
-Certain platforms, or certain exact spots on a given hull, develop
-real reputations as having a good break, the same way real surf spots
-do — not generic, not repeatable wherever you point a jetpack instead.
+**Hull surfing** — unpowered, no vehicle, no fan, just a rigid board.
+Flown exclusively outside the dome, same as the jetpack and the
+wingsuit (above): full respirator and acid-resistant gear required,
+no exception, since the whole sport only exists in Venus's own
+ambient atmosphere. The breathable air inside a platform's air-float
+stays sealed the entire time — the "wave" isn't two gases mixing at
+an open seam, it's the ambient CO2's own wake and vortex turbulence
+as it flows around the hull's exterior shape, the same real
+phenomenon as water churning around a rock or a ship's own hull. A
+rider works one specific, local patch of that chaotic wake right
+against the hull itself, riding the air's own energy instead of a
+motor — closer to bodysurfing than to the jetpack or the wingsuit,
+and tied to one place rather than flyable anywhere. Certain
+platforms, or certain exact spots on a given hull, develop real
+reputations as having a good break, the same way real surf spots do.
+
+**The real danger here isn't the long fall the other two sports
+share — it's getting driven into solid metal.** Where a jetpack or
+wingsuit failure means an open, empty sky to fall through, a hull-
+surfing wipeout happens with the hull right there: rivets, seams,
+maintenance rails, the same hard structure a tether runner or dome
+climber has to respect, except here the chaotic air itself is doing
+the throwing rather than a rider choosing to climb toward it. The
+closer, more realistic translation of real big-wave surfing's actual
+worst case (driven into rock or reef, held under) than "falling
+forever" — arguably the most dangerous of the three for exactly that
+reason, not a lesser version of the other two.
 
 **Dome climbing** — scaling the structural ribbing holding up a
 dome's own glass from the inside, hundreds of meters above a
