@@ -1142,11 +1142,18 @@ nothing else.
 structure, which is the whole point of it:** the maintenance crew's
 cross-platform organizing effort, backed by The New International
 (above), meets in the under-levels at what's formally the **Landis
-Cluster Workers Alliance** and informally just **Trim Hall** to the
-people who actually built it out of spare under-levels space — a
-plain, lived-in meeting hall, not a shadow government, existing
-specifically because nothing above it was ever built to represent
-them.
+Cluster Workers Alliance** — but the space itself is older than the
+Alliance, not named for it. **Trim Hall** was already the crew's own
+name for that stretch of spare under-levels space long before any
+organizing started — card games, off-shift gatherings, whatever the
+crew needed a room for, the same multi-generational under-levels
+culture already established above (the fish-live-better joke that
+stopped being funny generations ago). When the Alliance's campaign
+needed somewhere to actually meet, it didn't build a hall, it took
+over the one that already had the name and the trust built into it.
+So the nickname is the old, earned, permanent one; the formal name is
+the newer layer on top — the same informal-name-over-formal-name
+pattern Leadsmen and Trimmers (above) already carry as job titles.
 
 **The cluster flies its own banner anyway, despite not being a
 government — the same real logic as a free port, a cruise line, or a
