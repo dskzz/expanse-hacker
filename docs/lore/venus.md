@@ -304,14 +304,17 @@ Ganymede's 0.146g (above). Venus's 0.904g is close enough that a
 horse here moves, and gets ridden, essentially the way it would on
 Earth. No other body in this corpus's reach can make that claim.
 
-**Importing and maintaining actual livestock off-world is
-deliberately, ostentatiously expensive, and that's the whole point —
-the same wealth-flaunting logic already established for the
-reservoir's water and the aquaculture's own absurd shellfish prices
-(below), just with hooves instead of gills.** A horse is heavier,
-hungrier, and considerably harder to ship and keep alive than a fish
-tank ever was; that cost is exactly what makes keeping one here a
-real status marker rather than a pleasant hobby.
+**Keeping actual livestock off-world is still deliberately,
+ostentatiously expensive, even with the cluster's own ag domes
+(above) covering part of the feed bill — the same wealth-flaunting
+logic already established for the reservoir's water and the
+aquaculture's own absurd shellfish prices (below), just with hooves
+instead of gills.** A horse, a goat, or a cow is heavier, hungrier,
+and considerably harder to ship and keep alive than a fish tank ever
+was; the ag domes' own surplus and kitchen/garden scraps take the
+edge off the feed bill without coming close to eliminating it, which
+is exactly what keeps livestock here a real status marker rather
+than a pleasant, affordable hobby.
 
 **Housed on one of the cluster's garden-neighborhood platforms,
 purpose-built with stables, paddocks, and bridle paths through the
@@ -319,7 +322,33 @@ same lush landscaping already established elsewhere (the garden
 domes, Embassy Row).** Named **Paphos Stables** — Paphos being the
 real mythological site of Aphrodite's own birth from the sea, the
 same register already carrying Lake Anadyomene and the Cytherian
-epithet throughout this cluster.
+epithet throughout this cluster. Horses aren't the only animals kept
+there.
+
+**A small goat herd shares the same paddocks, and makes considerably
+more economic sense than the horses do.** A goat needs a fraction of
+a horse's space and feed, and goats famously eat almost anything —
+garden trimmings, ag-dome surplus, kitchen scraps the luxury
+restaurants don't want — closing a resource loop that matters a great
+deal on a platform where every imported calorie is already treated as
+precious. The herd earns its keep twice over: fresh Venusian chèvre
+for the wellness platform's own restaurants and the gala (above), and
+a modest trade in goat meat that never has to pretend it's the horses'
+equal in status to be worth keeping.
+
+**A handful of cattle, genuinely few in number, exist for one reason:
+Venusian beef is a real export, not just a local indulgence, and the
+pitch underneath the marketing happens to be real science.** Reduced
+gravity loading means less overall muscular exertion over an animal's
+whole life — the identical mechanism behind the bone/muscle atrophy
+risk this corpus already treats as a genuine medical hazard for
+people (`equipment-codex.md`'s Loadframe entry, above) turns into a
+selling point for livestock instead of a problem to engineer around:
+less-worked muscle is measurably more tender meat, the same real
+reason a cut like filet mignon — from a muscle that barely works —
+outprices a cut that does. "Cows taste better at 0.904g" is the
+actual advertising line, and for once the glamorous claim and the
+honest mechanism are the same sentence.
 
 **Not purely decorative, either — genuine equine therapy is real,
 documented medicine for elderly balance and mobility on Earth today,
@@ -398,13 +427,15 @@ constructed wetland, just scaled up and dressed as a beach. Small,
 non-gas-powered rowboats (above) share the water with all of it.
 
 **That same system doubles as the platform's second luxury export,
-not merely an engineering footnote.** Venusian clams in particular
-command an absurd price — grown in water this pristine and this
-expensive to have shipped here in the first place, they're
-effectively the costliest shellfish in the system by weight. Venusian
-caviar and a modest but genuine Venusian trout-based sushi trade round
-out the menu, served at the same wellness platform the beach itself
-sits on.
+not merely an engineering footnote.** Venusian clams and mussels in
+particular command an absurd price — grown in water this pristine and
+this expensive to have shipped here in the first place, they're
+effectively the costliest shellfish in the system by weight, and
+distinctively larger than their Earth counterparts, plausibly a real
+effect of growing under less gravity loading on their own shell
+structure rather than just selective breeding. Venusian caviar and a
+modest but genuine Venusian trout-based sushi trade round out the
+menu, served at the same wellness platform the beach itself sits on.
 
 **Small satellite agriculture domes are scattered across the
 cluster's platforms generally, not just the reservoir's own
