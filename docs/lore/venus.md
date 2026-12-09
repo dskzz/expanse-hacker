@@ -868,6 +868,28 @@ point: every thrill-seeker out here is trusting their actual life to a
 cable that was engineered for cargo and causeway traffic, not for
 them.
 
+**Dome climbing** — scaling the structural ribbing holding up a
+dome's own glass from the inside, hundreds of meters above a
+platform's deck with the whole cloud-lit volume open beneath the
+climber; or, for the genuinely reckless, the smooth exterior hull
+itself, exposed to open atmosphere, following (or deliberately
+leaving) the same maintenance access points Leadsmen and Trimmers
+actually use for work. The hull's deliberately smooth, continuous
+surface (above) was engineered specifically to deny anything a
+handhold, which is exactly what makes going off the official access
+route the real test rather than a technicality.
+
+**Urbex, Venus style** — the one entry on this list that isn't about
+luxury at all, and the cluster's own genuine two-stage history (above)
+is what makes it possible rather than invented wholesale: decades-old,
+mothballed sections of the original research platform's own early
+modules, and forgotten machinery bays left sealed inside any
+platform's structural volume as the colony kept rebuilding over
+itself for three centuries. The same stakes as everywhere else on
+Venus apply here without exception — altitude-keeping's "no safe
+fallback" (above) doesn't care whether the structure someone's
+standing in still counts as load-bearing.
+
 ## Health and rehabilitation: a second real economic pillar, not a flourish
 
 **This follows directly from medicine already established rather
