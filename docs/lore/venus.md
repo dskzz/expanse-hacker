@@ -290,6 +290,43 @@ have daily comfort now than long-term conditioning, even knowing that
 choice accelerates the same atrophy. Two honest, different pitches,
 not a duplicate.
 
+## Equestrianism: the gravity math made literal, four legs at a time
+
+**Real, living horses — actual Earth animals, not a synthesized or
+simulated substitute — and Venus's own near-Earth gravity is the
+specific, concrete reason this works here and nowhere else this
+corpus has built.** A horse's own skeleton, gait, and a rider's seat
+are both products of a few million years of evolution tuned for
+right around 1g; nothing in this corpus's inhabited gravity range
+below Venus could support one moving naturally, let alone carrying a
+rider without real injury risk — not Mars's 0.38g, and certainly not
+Ganymede's 0.146g (above). Venus's 0.904g is close enough that a
+horse here moves, and gets ridden, essentially the way it would on
+Earth. No other body in this corpus's reach can make that claim.
+
+**Importing and maintaining actual livestock off-world is
+deliberately, ostentatiously expensive, and that's the whole point —
+the same wealth-flaunting logic already established for the
+reservoir's water and the aquaculture's own absurd shellfish prices
+(below), just with hooves instead of gills.** A horse is heavier,
+hungrier, and considerably harder to ship and keep alive than a fish
+tank ever was; that cost is exactly what makes keeping one here a
+real status marker rather than a pleasant hobby.
+
+**Housed on one of the cluster's garden-neighborhood platforms,
+purpose-built with stables, paddocks, and bridle paths through the
+same lush landscaping already established elsewhere (the garden
+domes, Embassy Row).** Named **Paphos Stables** — Paphos being the
+real mythological site of Aphrodite's own birth from the sea, the
+same register already carrying Lake Anadyomene and the Cytherian
+epithet throughout this cluster.
+
+**Not purely decorative, either — genuine equine therapy is real,
+documented medicine for elderly balance and mobility on Earth today,
+reinforcing Venus's own established senior-housing niche (above)
+rather than sitting apart from it.** The same wealthy retirees drawn
+here for the gravity math get a second, more literal reason to ride.
+
 ## The reservoir-beach: precious imported water, flaunted rather than conserved
 
 **The reservoir has a real name, not just a function: Lake
