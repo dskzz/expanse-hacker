@@ -237,10 +237,18 @@ exactly why it can feel open and bright — large clear panels, real
 daylight, lawns under canopy — rather than claustrophobic, even
 though it's technically enclosed the whole time. Brief open-air
 balcony exposure is plausible too, with lightweight protective
-gear — a respirator, eye protection, an acid-resistant layer, not a
-full pressure suit — a genuinely distinct equipment niche of its own,
-lighter than the Sunbirds' solar gear or Peale's radiation suits
-(`mercury.md`, `peale-extraction.md`).
+gear — a sealed full-coverage helmet with a dark visor rather than a
+separate respirator-and-goggles combo (which leaves exposed skin at
+the temples and neck, a real problem given that the cloud layer is
+genuine sulfuric acid, not just unbreathable air), and a visibly
+coated or laminated acid-resistant suit rather than ordinary fabric
+(sulfuric acid genuinely degrades untreated cloth; the real precedent
+is actual industrial chemical-handling gear — neoprene, PVC, or
+Viton-coated material — not a label stuck on normal workwear). Still
+a flexible, form-fitting kit rather than a full rigid pressure suit —
+a genuinely distinct equipment niche of its own, lighter than the
+Sunbirds' solar gear or Peale's radiation suits (`mercury.md`,
+`peale-extraction.md`).
 
 **The phosphine question stays genuinely unresolved, with a cynical
 edge worth keeping:** an ambiguous, headline-grabbing result plausibly
