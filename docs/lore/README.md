@@ -957,6 +957,12 @@ any existing or future name that turns out just as hard to place.
   Trust, and Lunar resource depletion as a newly-identified root
   cause tying several of the others together. Add to it the same way
   as the people-pass queue.
+- **`interesting-facts.md`** (NEW) — the third leg alongside
+  `flashpoints.md` and `storyline-hooks.md`: a running queue of real-
+  world facts and trivia used to ground an invented detail, with no
+  political stakes and no mission hook of its own. Started from one
+  location's own recent pass (Venus) rather than a comprehensive
+  sweep; a full corpus-wide sweep is still open work.
 - **`equipment-codex.md`** — a growing reference for established
   technology that doesn't belong to one location file. First entry:
   the Loadframe, a gravity-compensation exoskeleton — active force
