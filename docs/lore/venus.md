@@ -427,7 +427,7 @@ constructed wetland, just scaled up and dressed as a beach. Small,
 non-gas-powered rowboats (above) share the water with all of it.
 
 **That same system doubles as the platform's second luxury export,
-not merely an engineering footnote.** Venusian clams, mussels, and oysters in
+not merely an engineering footnote.** Venusian clams and mussels in
 particular command an absurd price — grown in water this pristine and
 this expensive to have shipped here in the first place, they're
 effectively the costliest shellfish in the system by weight, and
@@ -436,6 +436,22 @@ effect of growing under less gravity loading on their own shell
 structure rather than just selective breeding. Venusian caviar and a
 modest but genuine Venusian trout-based sushi trade round out the
 menu, served at the same wellness platform the beach itself sits on.
+
+**Venusian oysters break the pattern, and that's the more interesting
+result than if they hadn't.** Clams and mussels scaled up exactly the
+way the working gravity-loading theory predicted; oysters instead
+came out smaller than their Earth stock, a result nobody's actually
+explained. If reduced shell-loading were really the whole mechanism,
+oysters should have scaled the same direction as everything else
+sharing the same water — the leading guess involves their cementing
+growth habit rather than the burrowing and byssal-thread habits
+clams and mussels use, but it's a guess, not a finding, and it's
+become a small, genuine research thread at the research platform
+(Helios Resources, above) in its own right. The same cynical edge
+already attached to the phosphine question applies here too, in
+miniature: "we don't know why" makes a far better line on a tasting
+menu than a settled answer ever would, so nobody serving them is in
+any particular hurry to see it resolved.
 
 **Small satellite agriculture domes are scattered across the
 cluster's platforms generally, not just the reservoir's own
