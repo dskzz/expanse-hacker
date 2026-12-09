@@ -880,6 +880,20 @@ point: every thrill-seeker out here is trusting their actual life to a
 cable that was engineered for cargo and causeway traffic, not for
 them.
 
+**Hull surfing** — unpowered, no vehicle, no fan, just a rigid board
+and the same lightweight respirator/acid-suit gear as everything else
+out there. The "wave" is real: wherever a platform's own ribbed
+air-float meets the denser ambient CO2 directly, the two fluids
+sliding past each other at different densities throw up genuine,
+chaotic turbulence, the same basic physics that makes a real ocean
+wave break. A rider works that one specific, local patch of chaotic
+air right against the hull, using the interface's own energy instead
+of a motor — closer to bodysurfing than to the jetpack or the
+wingsuit (above), and tied to one place rather than flyable anywhere.
+Certain platforms, or certain exact spots on a given hull, develop
+real reputations as having a good break, the same way real surf spots
+do — not generic, not repeatable wherever you point a jetpack instead.
+
 **Dome climbing** — scaling the structural ribbing holding up a
 dome's own glass from the inside, hundreds of meters above a
 platform's deck with the whole cloud-lit volume open beneath the
