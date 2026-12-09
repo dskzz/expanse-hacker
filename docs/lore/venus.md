@@ -1115,7 +1115,11 @@ gaps are as informative as what's actually there.**
   who sit on it, not command authority. Its seat is a plain
   administrative building on the central platform, by design — the
   **Council House**, a business-park office with a lobby directory
-  board listing every operator with a seat, not a capitol.
+  board listing every operator with a seat, not a capitol. Off-World
+  Development keeps a nameplate on that same board alongside the
+  actual platform operators, purely for coordination convenience —
+  it isn't one itself, it's just easier for visitors to find everyone
+  who matters in one lobby than to send them to a second building.
 - **Legislative:** None. Nothing fills this gap because nothing
   needs to — there's no citizenship here and no electorate to
   represent, so there's no separate lawmaking body to invent. Rules
@@ -1137,6 +1141,24 @@ throughout this register (the *Cytherian Star*, above). Its own HQ is
 a corporate office on its platform, not a town hall — reporting
 upward to its own shareholders and to the stakeholders' council,
 nothing else.
+
+**Four more operators, named rather than left as a standing open
+thread:** **Helios Resources** runs the research platform — a sun-
+and-atmosphere name fitting an outfit built around the phosphine
+question and broader atmospheric chemistry (above). **Aurelia Life
+Systems** runs the reservoir platform, Anadyomene Platform itself —
+"Life Systems" stated plainly, since water, aquaculture, and the
+cluster's own drinking supply are exactly that, and the name borrows
+the same golden/dawn register already carried by the pleasure
+airship *Aurelia* (above). **Redwood Logistics** runs the spaceport,
+a deliberately ordinary, real-world-style logistics-company name for
+the one platform that's genuinely just cargo and passenger transfer,
+dressed up by nothing. **Vesper Infrastructure** runs the
+maintenance/working habitat — Vesper being Venus's own other real
+epithet (the evening star, same planet as Cytherian's Aphrodite,
+just the unglamorous version), a quiet, deliberate contrast: the
+luxury platform gets the goddess of love, the people keeping
+everything aloft get the plainer, older name for the same star.
 
 **The one organized counter-power sits entirely outside this
 structure, which is the whole point of it:** the maintenance crew's
@@ -1261,12 +1283,13 @@ campaign rather than staying purely abstract.
 
 ## Open threads
 
-- The luxury-wellness platform now has a named operator (Cytherian
-  Holdings, above); no company or specific administrative body is yet
-  named for the maintenance/working habitat, the reservoir platform,
-  any golf platform, Mars's own modest facilities, the weather
-  university, or the research platform's own professional birding
-  expeditions — deferred.
+- The luxury-wellness, research, reservoir, spaceport, and
+  maintenance/working-habitat platforms now all have named operators
+  (Cytherian Holdings, Helios Resources, Aurelia Life Systems,
+  Redwood Logistics, Vesper Infrastructure, above); no company is yet
+  named for any golf platform, Mars's own modest facilities, the
+  weather university, or the research platform's own professional
+  birding expeditions — deferred.
 - No named figures for the UN embassy's own cover staff, MRN
   Intelligence's own post at the research platform, Hauptmann &
   Voskuijlen's Venus banking liaison, or OSL's own gravity-
