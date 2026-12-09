@@ -1155,6 +1155,37 @@ So the nickname is the old, earned, permanent one; the formal name is
 the newer layer on top — the same informal-name-over-formal-name
 pattern Leadsmen and Trimmers (above) already carry as job titles.
 
+**The New International backs Trim Hall, but doesn't brand it —
+off-world labor organizing flies under its own name, not the parent
+movement's Earth-political one.** The New International
+(`earth-political-structure.md`) is a real, deliberately-named echo of
+the actual historical Socialist/Communist Internationals, and that
+name and its Earth-bound political register stay intact — this isn't
+a corpus-wide rename. What operates specifically among off-world
+labor is **the New Intersolar**, publicly branded on the ground as the
+**Intersolar Union** (a black field, a stylized globe-and-wrench mark,
+the open, legal-facing half of the same open/underground structure
+already established for the parent movement) — the same real pattern
+as one international political movement running several differently-
+branded labor fronts depending on where and who it's actually
+organizing. Trim Hall itself is chartered as **Venus Local #242**, and
+the room's own specific trade bloc — the Leadsmen and Trimmers (above)
+— organizes under it as the **Interplatform Assoc. of Trimmers**, a
+real craft-specific sub-union the same way skilled maritime trades
+unionized separately from general labor in real history.
+
+**A real piece of the room's own graffiti, worth locking in as
+genuine under-levels vernacular rather than a typo:** painted on the
+wall in the same hand as the rest of Trim Hall's protest graffiti,
+**"Ex Nihlio to Nihlio"** — a deliberately corrupted, word-of-mouth
+version of the cluster's own official motto (Ex Nihilō, Suī Generis,
+above), stripped of its correct classical vowel marks and twisted from
+"out of nothing, of its own kind" into "from nothing, to nothing." The
+corruption itself is the point: the stakeholders' council gets the
+flag with its Latin rendered correctly; the crew gets the same phrase
+worn down by generations of actually saying it out loud, and uses the
+wear to make the opposite argument the original motto was proud of.
+
 **The cluster flies its own banner anyway, despite not being a
 government — the same real logic as a free port, a cruise line, or a
 tourism board having a flag without being a state.** Warm amber-gold
