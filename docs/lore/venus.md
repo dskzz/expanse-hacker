@@ -478,6 +478,26 @@ how casual the Earth-Venus transit already is (above). Expanding the
 ag domes further is an active, ongoing effort, not a finished
 project — the ratio is a current snapshot, not a ceiling.
 
+**Real agribusiness only recently joined the small, early domes
+Cytherian Holdings started with, and the delay is the realistic part,
+not an oversight.** Greenhollow Agricultural Systems
+(`corporations.md`) — already the dominant off-world agriculture
+operator at Ganymede's own Patchwork program — waited for the
+original boutique-scale domes to actually prove the economics out
+before committing real capital of its own. There's no sense building
+expensive off-world greenhouse capacity when Earth's own agriculture
+is sitting right next door, cheaper by any ordinary measure, unless
+the local market specifically pays a premium for food grown here
+rather than shipped in. Venus's own tourist/luxury premium turned out
+to be exactly that kind of case, and Greenhollow moved in once it was
+proven rather than before — which is also why its own domes read as a
+visibly newer addition to the cluster's skyline than almost anything
+else here, built onto an already-working idea rather than pioneering
+one. Riverstone Agritech, Greenhollow's own established rival at
+Ganymede (above), hasn't moved in yet — but the same economics that
+drew Greenhollow here work just as well for a competitor unwilling to
+concede an entire planet's premium market without a fight.
+
 **The platforms already process enormous volumes of Venus's own
 atmosphere for buoyancy and life-support reasons, and extracting CO2,
 nitrogen, and sulfur rides along as a genuine byproduct of systems
