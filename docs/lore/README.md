@@ -957,12 +957,28 @@ any existing or future name that turns out just as hard to place.
   Trust, and Lunar resource depletion as a newly-identified root
   cause tying several of the others together. Add to it the same way
   as the people-pass queue.
-- **`interesting-facts.md`** (NEW) — the third leg alongside
+- **`interesting-facts.md`** — the third leg alongside
   `flashpoints.md` and `storyline-hooks.md`: a running queue of real-
   world facts and trivia used to ground an invented detail, with no
   political stakes and no mission hook of its own. Started from one
-  location's own recent pass (Venus) rather than a comprehensive
-  sweep; a full corpus-wide sweep is still open work.
+  location's own recent pass (Venus); swept corpus-wide 2026-12-09
+  across every other lore file (skipping `vault/` and the Lang Belta
+  PDF), pulling in roughly 70 more facts across 27 locations/files —
+  real science and orbital mechanics (Mercury's solar-sail physics,
+  Ceres's spin-habitat impossibility, Saturn's helium rain, the
+  Laplace resonance), real history and etymology (the Titanic/SOLAS
+  origin of the Good Samaritan Compact, Dandridge Cole's 1964 spin-
+  habitat proposal, Datong's real Confucian roots, a dozen honorifics'
+  own deeper biographies), and real-world precedent for invented
+  mechanics (common ownership theory, flag-of-convenience
+  registration, heirs' property law). Demographics-, politics-, and
+  governance-heavy files (`demographics.md`, `earth-blocs.md`,
+  `frontier-timeline.md`, `mariner-valley.md`, `os-lineages.md`'s own
+  RFC design, most of `mars-political-structure.md` and
+  `earth-political-structure.md`) were deliberately left thin or
+  untouched — their real-world grounding is load-bearing thesis, not
+  incidental color. Growing this file from here goes back to organic
+  additions, not another comprehensive sweep.
 - **`equipment-codex.md`** — a growing reference for established
   technology that doesn't belong to one location file. First entry:
   the Loadframe, a gravity-compensation exoskeleton — active force
