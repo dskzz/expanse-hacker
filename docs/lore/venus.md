@@ -829,6 +829,45 @@ working schedule, the same aquaculture system that keeps the water
 clean doubling as actual labor most guests never think to notice is
 happening a hundred meters down the same beach.
 
+## Extreme sports: real hazards the cluster's own engineering makes possible
+
+**Dome BASE jumping** — leaping from a ring's own upper catwalks or
+the central spaceport's control tower, parachute or wingsuit, landing
+on a lower deck across the dome's own enclosed volume. The enclosure
+itself is the thrill as much as the fall: a hard ceiling and walls
+turn what would be open sky anywhere else into a genuinely tight,
+echoing box, with a real structural catwalk rail as the one hazard
+nobody wants to actually clip on the way down.
+
+**Paragliding the reservoir's own engineered gusts** — the same
+deliberately difficult wind the Regatta runs on (above), scheduled for
+gliders instead of sailboats on its off days. Real, unpredictable
+shear inside an enclosed dome rewards the same skill a real paraglider
+already needs, just with no actual weather behind it — someone in a
+kiosk is choosing exactly how hard this gets.
+
+**Cloud-deck wingsuit flying, outside the dome entirely, in Venus's
+own ambient atmosphere.** The one sport here with a genuine, specific
+physics hook: the outside CO2 air is measurably denser than the
+breathable air every dome is filled with (above), so a wingsuit flier
+in it gets more lift and a shallower glide than the same suit would
+manage on Earth — a real, flyable difference, not flavor text.
+Lightweight gear only (a respirator, eye protection, an acid-resistant
+layer, the same established equipment niche as any other brief
+open-air exposure, above), and the one actual rule that matters:
+altitude-keeping's "no safe fallback" (above) applies exactly as much
+to a wingsuit as to a whole platform. Losing altitude control here
+doesn't end in a bad landing, it ends in the same lethal lower
+atmosphere everything else on Venus is built to stay well clear of.
+
+**Tether running** — treating the structural tethers linking platform
+to platform as a by-the-book high-wire act, hundreds of meters above
+the cloud deck in open air. The tethers are real load-bearing
+infrastructure, not a built attraction (above), which is exactly the
+point: every thrill-seeker out here is trusting their actual life to a
+cable that was engineered for cargo and causeway traffic, not for
+them.
+
 ## Health and rehabilitation: a second real economic pillar, not a flourish
 
 **This follows directly from medicine already established rather
@@ -1089,6 +1128,39 @@ found, by a related but distinct averaging method, that Mercury is
 actually the closest planet to *every* other planet on average,
 including Earth — real, published, genuinely counterintuitive
 orbital-mechanics trivia in the same family as the question itself.
+
+## A quiet executive migration: C-suite, not just retirees
+
+**Venus didn't just become a retirement destination — it became
+where a working executive actually wants to be stationed, and the
+same comms math driving the senior-housing pitch (above) is most of
+the reason why.** Most of Venus's own orbital cycle gives it the
+fastest, cleanest communications window to Earth of anywhere
+off-world, inferior conjunction included (above) — genuinely better
+than Mars, let alone the Belt. The one real cost is predictable and
+schedulable rather than constant: superior conjunction's solar
+blackout, the same real risk already established for Mercury, blacks
+out a known window every cycle rather than degrading things
+continuously. A board that can work around one scheduled dead zone a
+cycle will take that trade for the rest of the cycle's near-Earth
+comms, prestige, and genuine comfort without hesitation.
+
+**Hauptmann & Voskuijlen's own private-banking presence here (above)
+is both cause and effect, not just a coincidence of timing.** It
+went in to serve Venus's existing wealthy retirees; once it was
+established, it became the reason a sitting executive's own wealth
+manager was already on-platform, which made basing here that much
+easier to justify to a board. **Korolev Propulsion and Vernadsky
+Systems** (`corporations.md`), both still quietly carrying H&V's own
+250-year-old equity, are the natural first movers — their senior
+leadership increasingly runs day-to-day from Venus rather than from
+Earth orbit, a short, comfortable, near-instant hop from the home
+office whenever an actual physical presence is unavoidable. Not every
+company's leadership makes this move, and most of the actual workforce
+never does — but for the specific tier right at and just below
+C-suite, Venus now reads as the smart, prestigious place to actually
+be stationed, not merely where you retire once you're done being
+useful.
 
 ## Spaceguard node and DSS listening post: Venus joins two networks already built
 
