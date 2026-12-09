@@ -839,12 +839,24 @@ turn what would be open sky anywhere else into a genuinely tight,
 echoing box, with a real structural catwalk rail as the one hazard
 nobody wants to actually clip on the way down.
 
-**Paragliding the reservoir's own engineered gusts** — the same
-deliberately difficult wind the Regatta runs on (above), scheduled for
-gliders instead of sailboats on its off days. Real, unpredictable
-shear inside an enclosed dome rewards the same skill a real paraglider
-already needs, just with no actual weather behind it — someone in a
-kiosk is choosing exactly how hard this gets.
+**Jet-fan flying** — a ducted-fan jetpack, not the tethered, hose-fed
+design a real water jetpack needs, because the reaction mass out here
+is the ambient atmosphere itself rather than a pumped-in fluid. Flown
+exclusively outside the dome, in Venus's own ambient CO2: inside a
+dome it's just an ordinary gadget in ordinary air, but outside, the
+same denser-air lift bonus the wingsuit gets (above) applies here too,
+and the fan-wash leaves a genuine, visible wake rippling through the
+surrounding cloud bank, the way a boat leaves one on water. Real
+tiered risk rather than one flat danger level: close to a platform or
+its tethers, a power failure is a bad landing, something to glide or
+fall toward; venture past any platform's reach into open, unsupported
+cloud deck, and the same failure becomes the colony's own "no safe
+fallback" problem (above) — nothing to catch it but the lethal lower
+atmosphere. The sport has its own sanctioned, spectator-facing side
+too: acrobatic jetpack airshows, choreographed routines flown for a
+paying crowd, the same leisure-class spectacle logic already
+established for the Regatta and the golf clubhouse's own record board
+(above), just airborne instead of on water or grass.
 
 **Cloud-deck wingsuit flying, outside the dome entirely, in Venus's
 own ambient atmosphere.** The one sport here with a genuine, specific
