@@ -427,7 +427,7 @@ constructed wetland, just scaled up and dressed as a beach. Small,
 non-gas-powered rowboats (above) share the water with all of it.
 
 **That same system doubles as the platform's second luxury export,
-not merely an engineering footnote.** Venusian clams and mussels in
+not merely an engineering footnote.** Venusian clams, mussels, and oysters in
 particular command an absurd price — grown in water this pristine and
 this expensive to have shipped here in the first place, they're
 effectively the costliest shellfish in the system by weight, and
