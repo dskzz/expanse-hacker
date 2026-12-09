@@ -60,6 +60,47 @@ medicine for returning astronauts. A Martian or Belter traveling to
 Earth without a Loadframe-class suit isn't just going to feel heavy —
 they're risking real injury.
 
+## Paper: a genuine, corpus-wide scarcity, not a Venus-specific detail
+
+**Paper is rare everywhere off-world, for the same boring logistics
+reason everywhere it's rare: there are no trees and no pulp mills
+anywhere but Earth.** Shipping processed paper off-world for
+something as disposable as a notice, a flyer, or a single sheet of
+scratch writing is a strange use of cargo mass compared to one
+durable, reusable display that does the same job indefinitely. This
+is true everywhere in this corpus, not just on Venus — it just
+happens to matter visibly wherever people would otherwise reach for
+a bulletin board, a sign, or a notepad.
+
+**The real off-world replacement is a cheap, ubiquitous flexible
+display skin, not a tablet or a kiosk.** The same embedded-display
+tech that ends up on ordinary consumer goods back on Earth (a
+housing, a pipe gauge, a kitchen pot) scales down just as easily into
+a thin, flexible sheet cheap enough to paper an entire wall with,
+touch- and stylus-sensitive so people write or sketch on it directly
+rather than typing into a form. **The point is that the social
+function of paper survives even though the material doesn't** — a
+bulletin board built this way still looks and behaves like a real
+corkboard: notices overlap, curl at the corners, get scrawled over
+and torn down, cluttered and personal rather than a clean app feed.
+Nothing about the interaction reads as a screen; it reads as a wall
+people actually write on.
+
+**Where it shows up patched rather than pristine, that's a status
+read, not just wear-and-tear.** A hand-me-down flex panel with a
+visibly cracked corner or a spliced seam between two salvaged sheets,
+still running fine, marks a working-class or make-do space (a crew
+common room, a union hall) the same way scuffed furniture does
+anywhere else — contrast with a wealthy platform's own flex displays,
+which would simply be new and seamless.
+
+**A real sheet of actual paper, on the rare occasion one shows up,
+reads as a small deliberate extravagance rather than the default** —
+a hand-written letter somebody carried from Earth, a printed photo,
+precisely because everything around it isn't paper. Worth using
+exactly once in a given scene for contrast, not as set dressing to
+repeat.
+
 ## Open threads
 
 - No manufacturer assigned yet — a plausible fit given established
