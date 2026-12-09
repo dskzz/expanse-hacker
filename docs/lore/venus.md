@@ -930,6 +930,30 @@ Venus apply here without exception — altitude-keeping's "no safe
 fallback" (above) doesn't care whether the structure someone's
 standing in still counts as load-bearing.
 
+**Across all six of these, there's a real, meaningful line between the
+sanctioned/semi-pro version and the free one, and the gear gap is
+exactly what makes it meaningful.** A sanctioned event — the jetpack
+airshows, an organized hull-surfing contest, an official BASE-jump
+meet — comes with real safety infrastructure: a small standby rescue
+craft on station, mandatory radio check-ins before and during a run,
+and redundant gear built into the rules rather than left to
+individual judgment — a reserve parachute in addition to the main
+one, a tethered recovery line for hull surfing, a spotter watching
+the whole run on an open channel. None of that is decorative; it's
+the same real logic behind a competition skydiver's reserve chute or
+a big-wave contest's jet-ski safety team.
+
+The free, unsanctioned version of each sport deliberately strips all
+of that away — no standby rescue, no check-ins, no reserve anything,
+by choice rather than by poverty. That absence is the actual point
+for the people who do it that way: stripping the safety net is what
+separates a thrill from a credential, the same real distinction that
+exists between a roped competition climb and a free solo. It's also
+exactly why the free version produces the real deaths and the real
+reputations, and why the Council House (above) has never managed to
+regulate it out of existence — there's nothing illegal about choosing
+to carry less gear, only about where you're allowed to do it.
+
 ## Health and rehabilitation: a second real economic pillar, not a flourish
 
 **This follows directly from medicine already established rather
