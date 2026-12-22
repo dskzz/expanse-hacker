@@ -1188,8 +1188,12 @@ character.
 - How the fight actually resolves — whether Piast's decree stands,
   gets walked back, or sparks something neither side intended — is
   deliberately left open rather than settled.
-- Ceres's own signature low-g sport is deliberately left unnamed —
-  the arena (above) exists before the game does.
+- Resolved — Ceres's own signature low-g sport is vac-ball, an
+  import from Slayton (`slayton-construction-yards.md`), not a
+  Ceres invention: the **Ceres Eagles** are already confirmed as
+  Ceres's own championship team in the system-wide Sol Series,
+  playing out of the arena above. Venus later fields its own entry
+  too, the Trimmers (`venus.md`), on the same imported sport.
 - Whether the Margins' unofficial, unmapped bores (above) are common
   local knowledge in Downtown or a closely-held smuggling secret a
   hacker could actually be hired to protect or expose is left open.
