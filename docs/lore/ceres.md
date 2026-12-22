@@ -127,6 +127,26 @@ module** (up to ~300k under normal conditions, ~500k with
 reconfiguration), for a planned total of roughly **one million** —
 though the project came in under that projection (below).
 
+**Digging a cavity this size is a genuinely different problem from
+boring a tunnel, and worth being precise about why.** A 670m-radius,
+1,500m-long void is well over a kilometer across — no rotating
+cutter head could ever exist at that diameter, structurally or
+otherwise; tunnel-boring machines are built for long, narrow,
+constant-diameter bores, not a cavity this size in one pass. The real
+method, the same one actual large underground caverns on Earth
+already use (hydroelectric powerhouse chambers, the biggest excavated
+rock spaces that exist, just at far smaller scale): Terebra Subsurface
+first bores a grid of narrower pilot tunnels tracing out the planned
+cavity's full outline, then removes the remaining rock core between
+them in repeated stages of blasting and mechanical rock-breaking,
+opening the void outward over a genuinely long construction timeline,
+not cutting it whole in a single operation. Ceres's own near-zero-g
+(~0.029g) actually helps here rather than hurting: broken rock drifts
+instead of needing to be caught before the whole mass collapses in on
+itself the way an Earth-scale excavation this size would risk, though
+it still has to be corralled and hauled out rather than left to drift
+forever.
+
 **Drive design: three rings per module, not one.** A single drive
 ring risks a localized fault building into real torsional stress
 before anyone downstream notices; two rings (one at each end) gives
