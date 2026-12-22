@@ -964,7 +964,7 @@ Venus apply here without exception — altitude-keeping's "no safe
 fallback" (above) doesn't care whether the structure someone's
 standing in still counts as load-bearing.
 
-**Across all six of these, there's a real, meaningful line between the
+**Across all seven of these, there's a real, meaningful line between the
 sanctioned/semi-pro version and the free one, and the gear gap is
 exactly what makes it meaningful.** A sanctioned event — the jetpack
 airshows, an organized hull-surfing contest, an official BASE-jump
@@ -987,6 +987,58 @@ exactly why the free version produces the real deaths and the real
 reputations, and why the Council House (above) has never managed to
 regulate it out of existence — there's nothing illegal about choosing
 to carry less gear, only about where you're allowed to do it.
+
+## Vac-ball: an import, not an invention, and the one team everyone else underrates
+
+**Venus didn't invent a sport; it joined one that already existed,
+and that's the more interesting story.** Vac-ball and Crosse are both
+established, Slayton-born sports (`slayton-construction-yards.md`) —
+vac-ball a near-vacuum, no-Magnus-effect game built around a
+signature 15-foot leaping catch, Crosse a genuinely open-volume
+"zero-g lacrosse" with goals on every side and no fixed up. Only one
+of them could ever come to Venus. Crosse's entire identity depends on
+true freefall, players orienting in whatever direction suits them —
+Venus's own 0.904g makes that structurally impossible, not just
+impractical, so Crosse simply doesn't translate here. Vac-ball's core
+mechanic is about the *vacuum*, not the gravity — no air means no
+curveballs, no drag means a clean ball travels absurd distances,
+neither of which cares what g the stadium happens to sit at. Venus
+can field a vac-ball team. It just can't do the leaping catch.
+
+**The team is called the Trimmers, and it didn't come from the
+platforms' own wealthy side — it came from the one place vac-ball's
+real-world inspiration always comes from.** The sport's own origin
+story at Slayton is explicitly company-sponsored industrial baseball,
+the same real history actual 20th-century factory towns had. Venus's
+own version of that is **Vesper Infrastructure** (above) sponsoring a
+team drawn straight out of **Trim Hall's own membership** — the
+maintenance crew's recreation turned into the maintenance crew's own
+system-wide representative, the identical logic already established
+for the dartboard's own record case and the under-levels taps (above),
+just with an actual league attached this time. Cytherian Holdings has
+never once sponsored a Trimmers jersey, and the wealthy side of the
+cluster mostly couldn't name a single player.
+
+**The arena is converted, not purpose-built — a sealed structural bay
+in Vesper's own working habitat, re-pressured down to near-vacuum by
+the same crew who maintain every other air-float cell on the cluster,
+not commissioned from outside.** Modest and industrial rather than
+glossy, the same register as Trim Hall itself next to the Council
+House. That's not a budget constraint being spun as charm — it
+genuinely is the charm, the one piece of cluster-wide recreation
+Cytherian Holdings' own polish never touched.
+
+**Venus's own style of play is real and distinct, not a watered-down
+version of someone else's game.** 0.904g kills the leaping catch that
+defines vac-ball everywhere else, so the Trimmers play flatter and
+more grounded than the Redwards or the Ceres Eagles (above) — and
+lean hard into the half of the sport's physics that gravity *doesn't*
+touch instead: a clean-hit ball still travels with zero drag no
+matter what the stadium's g reads, so the Trimmers' whole identity is
+raw, unchecked hitting distance over aerial fielding. Every other Sol
+Series fanbase calls it the one team in the league with no real
+outfield. The Trimmers have never once disputed it, because the
+complaint is also the boast.
 
 ## Health and rehabilitation: a second real economic pillar, not a flourish
 

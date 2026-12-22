@@ -931,7 +931,11 @@ entry against whichever station sends its champion that year. The
 first name genuinely established on the other side of that fixture:
 **the Ceres Eagles**, Ceres's own vac-ball champion, proof the sport
 is already a real system-wide thing and not just a Slayton
-curiosity.
+curiosity. Venus fields a team too, **the Trimmers** (`venus.md`) —
+maintenance-crew-sponsored rather than company-polished, and playing
+a flatter, no-leaping-catch style forced on them by Venus's own
+near-Earth gravity, the one entry in the league everyone else
+underrates for exactly that reason.
 
 **Not a strife-filled station, and deliberately not a boring one
 either — the real tension is success outgrowing its own government,
