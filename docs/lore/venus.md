@@ -1406,9 +1406,15 @@ gaps are as informative as what's actually there.**
   anyone on Venus. The stakeholders' council itself is the closest
   thing to a local executive, and even that is thin: a coordinating
   body for cluster-wide shared infrastructure (the tethers,
-  causeways, the reservoir's own distribution network) that nobody
+  causeways, the reservoir's own distribution network, the water
+  reclamation and atmospheric-extraction plants, above) that nobody
   else owns, run by negotiated consensus among the platform operators
-  who sit on it, not command authority. Its seat is a plain
+  who sit on it, not command authority. Crew who actually staff that
+  shared infrastructure wear a plain **LANDIS** badge rather than any
+  one operator's logo — they answer to no single corporate employer,
+  which not coincidentally makes them some of the easiest crew on the
+  cluster for Trim Hall (below) to organize across platform lines.
+  Its seat is a plain
   administrative building on the central platform, by design — the
   **Council House**, a business-park office with a lobby directory
   board listing every operator with a seat, not a capitol. Off-World
