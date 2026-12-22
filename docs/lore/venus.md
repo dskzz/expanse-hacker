@@ -871,14 +871,19 @@ own ambient atmosphere.** The one sport here with a genuine, specific
 physics hook: the outside CO2 air is measurably denser than the
 breathable air every dome is filled with (above), so a wingsuit flier
 in it gets more lift and a shallower glide than the same suit would
-manage on Earth — a real, flyable difference, not flavor text.
-Lightweight gear only (a respirator, eye protection, an acid-resistant
-layer, the same established equipment niche as any other brief
-open-air exposure, above), and the one actual rule that matters:
-altitude-keeping's "no safe fallback" (above) applies exactly as much
-to a wingsuit as to a whole platform. Losing altitude control here
-doesn't end in a bad landing, it ends in the same lethal lower
-atmosphere everything else on Venus is built to stay well clear of.
+manage on Earth — a real, flyable difference, not flavor text. Gear
+is the same standard as any other exterior exposure (above): a
+sealed, full-coverage helmet rather than a separate respirator-and-
+goggles combo, and a visibly coated or laminated acid-resistant suit
+rather than plain fabric. Fliers reach open air through a platform's
+own maintenance hatches — stenciled "authorized personnel only,"
+meant for exterior hull crews, not thrill-seekers — which makes the
+jump itself the first rule broken, before altitude ever becomes the
+problem. And altitude is the real rule that matters: "no safe
+fallback" (above) applies exactly as much to a wingsuit as to a whole
+platform. Losing altitude control here doesn't end in a bad landing,
+it ends in the same lethal lower atmosphere everything else on Venus
+is built to stay well clear of.
 
 **Tether running** — treating the structural tethers linking platform
 to platform as a by-the-book high-wire act, hundreds of meters above
@@ -898,9 +903,9 @@ points.
 
 **Hull surfing** — unpowered, no vehicle, no fan, just a rigid board.
 Flown exclusively outside the dome, same as the jetpack and the
-wingsuit (above): full respirator and acid-resistant gear required,
-no exception, since the whole sport only exists in Venus's own
-ambient atmosphere. The breathable air inside a platform's air-float
+wingsuit (above): the same sealed-helmet, coated-suit standard
+required, no exception, since the whole sport only exists in Venus's
+own ambient atmosphere. The breathable air inside a platform's air-float
 stays sealed the entire time — the "wave" isn't two gases mixing at
 an open seam, it's the ambient CO2's own wake and vortex turbulence
 as it flows around the hull's exterior shape, the same real
