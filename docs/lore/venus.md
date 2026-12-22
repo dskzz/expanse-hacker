@@ -341,8 +341,10 @@ restaurants don't want — closing a resource loop that matters a great
 deal on a platform where every imported calorie is already treated as
 precious. The herd earns its keep twice over: fresh Venusian chèvre
 for the wellness platform's own restaurants and the gala (above), and
-a modest trade in goat meat that never has to pretend it's the horses'
-equal in status to be worth keeping.
+a modest but genuine export trade in Venusian goat cheese and meat —
+smaller and less glamorous than the beef below, but the same logic
+in miniature: a scarce, provenance-stamped luxury good, not a bulk
+commodity.
 
 **A handful of cattle, genuinely few in number, exist for one reason:
 Venusian beef is a real export, not just a local indulgence, and the
@@ -485,6 +487,17 @@ other half is still cheaper and easier than most people assume given
 how casual the Earth-Venus transit already is (above). Expanding the
 ag domes further is an active, ongoing effort, not a finished
 project — the ratio is a current snapshot, not a ceiling.
+
+**Worth stating plainly so it isn't read the wrong way: this is a
+self-sufficiency effort, not a breadbasket, and nothing like
+Ganymede's own Patchwork program (`ganymede-condominium.md`).**
+Ganymede feeds other worlds in bulk; Venus's ag domes exist to feed
+Venus, narrowing its own import bill rather than building an export
+industry. The only food genuinely leaving this cluster in any volume
+is the opposite of bulk — Venusian beef, Venusian goat cheese and
+meat (above), clams and caviar (below), each one a scarce,
+provenance-stamped luxury good riding the same wealth-flaunting logic
+as everything else here, not a commodity crop.
 
 **Real agribusiness only recently joined the small, early domes
 Cytherian Holdings started with, and the delay is the realistic part,
