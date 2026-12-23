@@ -180,6 +180,36 @@ small independent haulers and bulk traders who'd rather not queue for
 a slot in the newer, better-supervised hub. That's also exactly the
 kind of entry point a dock-town vice economy grows up around.
 
+**Two tiers, not three — and no central hangar.** The Twin Cans never
+got anything like the Cole Standard's own radial zone stack (below),
+because there was never room for it. Built to Cole Spindle Works'
+original, cheaper spec rather than the Cole Standard's later,
+deliberately overspent comfort, each Twin Can spins fast enough —
+something like 3 RPM, rather than the ~1 RPM the Cole Standard later
+settled on for genuine passenger comfort — to hit a real 0.3–0.7g at
+barely a few dozen meters of radius, not 670. That's the actual reason
+they read as small: a fast, cheap, noticeably more disorienting spin
+rate bought in exchange for a fraction of the structure. At that scale
+there's no room for New Ceres's three zones, three buffer layers, and
+a dedicated 260m Core Complex — just two bands instead. An outer
+residential tier at the can's own full local gravity, Canward and
+everyday life both packed into it together, and a lower-gravity inner
+tier near the spin axis for industrial space and bulk storage, sitting
+right alongside the shaft-and-hub dock's own non-rotating coupling.
+Same logic as New Ceres — down toward the axis is down in both gravity
+and class — just compressed to two tiers because there was never
+enough radius for more.
+
+Each Twin Can also has no equivalent of New Ceres's own Core
+Complex — no integrated docking-and-traffic hangar built into the
+hub. The shaft-and-hub dock (above) is the whole of it: a mast, a
+despun coupling, a small docking hub at the tip, nothing like an
+interior bay ships actually fly into. Anything that needs real
+interior hangar space — heavy industrial handling, bulk storage —
+happens in the lower-gravity inner tier instead, fed by cargo moving
+down the shaft from the dock at the tip, not through its own dedicated
+docking collar.
+
 **Canward, or Downtown.** The district built up around the Twin Cans'
 own docks — gambling halls, brothels, the kind of trade every real
 naval or garrison town eventually grows once enough transient traffic
