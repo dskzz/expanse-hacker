@@ -467,6 +467,59 @@ excavation. Worth being precise about: it's the real dividing line
 between "something Terebra Subsurface bored" and "something Cole
 Spindle Works built."
 
+**The Long Quay, Terminals, and the wayfinding convention passengers
+actually use.** None of the engineering terms above — Core Complex,
+main spinal tube, inter-module connector tunnel — are what a passenger
+reads on a wall sign or a printed map. The whole continuous corridor,
+every module's own central spinal tube plus the Terebra-bored
+connector tunnels carrying it hub-to-hub through the Margins, reads to
+the public as one uninterrupted thing: **the Long Quay**. It isn't a
+separate structure from what's described above, just the public name
+for it — the same corridor, the same ~260m Core Complex radius,
+running the full length of the New Ceres chain rather than stopping at
+any one module's own boundary. The Twin Cans were never tied into it;
+Old Ceres's own shaft-and-hub docks (above) predate the Long Quay
+entirely and were never retrofitted to join it.
+
+**Terminals, not hubs.** Wayfinding signage doesn't say "hub" either —
+each module's own stationary end-cap, where the rotating structure
+meets the Long Quay and the bypass tubes, is a **Terminal**, and every
+New Ceres module has two: an **East Terminal** and a **West Terminal**.
+East and West here are station-local, not true compass headings — the
+same convention a subway map uses for "uptown" and "downtown" rather
+than true north. For the main line, East consistently means "toward
+the surface and the Twin Cans"; West means "further along the chain,
+away from the surface."
+
+**North Tube, South Tube.** The non-rotating bypass tube (above) isn't
+a single line in practice — redundancy demands at least two, run
+radially opposite each other across a module's own rim so a closure or
+fault on one side never strands traffic. Wayfinding signage calls them
+the **North Tube** and **South Tube**, again a station-local
+convention rather than a true heading, each a straight run connecting
+every module's Terminals in sequence. The North Tube carries the one
+exception to "straight run, main line only": a branch past Royal
+Warsaw's own West Terminal reaching the Twin Cans' Spindle Two, the
+Twins' only link into the rest of the station besides their own
+exterior shaft-and-hub dock.
+
+**Exterior Docks, and Traffic Control.** Nothing new in either case,
+just public names for things already established above. The Twin
+Cans' own shaft-and-hub docking mast — Cole Spindle Works' original,
+too-small-for-the-Cole-Standard answer to docking, now the Twins' only
+surface-facing access — reads on a wayfinding map simply as
+**Exterior Docks**, Spindle One's own outermost Terminal continuing
+straight out past Ceres's own surface. Royal Warsaw's own East
+Terminal has no equivalent dock — new construction never needed one,
+with the Long Quay doing that job internally — but it does carry a
+small approach-control mast reaching out past the surface at the same
+point, a deliberate exception to the rule that ordinary shafts land in
+the Margins rather than at a hub directly (above): arriving traffic
+needs a sightline and a signal right where the main line actually
+meets daylight, not routed through a buffer tunnel. Everyone just
+calls it **Traffic Control** — equal parts navigation beacon and the
+first thing anyone coming in from the surface actually sees.
+
 **Water, surface, and listening-post tunnels.** Dedicated bores run
 from the Margins and the module buffers out to subsurface water
 deposits, including pipes running up to Ceres's own polar ice
