@@ -607,6 +607,18 @@ gaps between each spoke. You can see straight past this framework into
 the lit depths beyond it; it bridges the gap, it never blocks the
 view down.
 
+**The threshold itself is the actual property line.** The flattened
+surface apron around any shaft mouth — the generic docking buildings,
+the shared signage, the directory listing every can's own name in
+order — is common ground, nobody's specific territory. That changes
+the instant you cross the rim: the checkered delineator band and the
+repeated painted name running around the shaft's own inner edge mark
+the real boundary, not decoration — past that line, you're standing
+in that specific can's own jurisdiction, same as the moment a hull
+plate becomes a sovereign deck on any ship. Every module with its own
+surface-facing entrance carries the identical convention at its own
+threshold, its own name in its own paint rather than Royal Warsaw's.
+
 **Water, surface, and listening-post tunnels.** Dedicated bores run
 from the Margins and the module buffers out to subsurface water
 deposits, including pipes running up to Ceres's own polar ice
