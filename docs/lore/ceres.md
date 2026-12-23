@@ -186,19 +186,37 @@ because there was never room for it. Built to Cole Spindle Works'
 original, cheaper spec rather than the Cole Standard's later,
 deliberately overspent comfort, each Twin Can spins fast enough —
 something like 3 RPM, rather than the ~1 RPM the Cole Standard later
-settled on for genuine passenger comfort — to hit a real 0.3–0.7g at
-barely a few dozen meters of radius, not 670. That's the actual reason
-they read as small: a fast, cheap, noticeably more disorienting spin
-rate bought in exchange for a fraction of the structure. At that scale
-there's no room for New Ceres's three zones, three buffer layers, and
-a dedicated 260m Core Complex — just two bands instead. An outer
-residential tier at the can's own full local gravity, Canward and
-everyday life both packed into it together, and a lower-gravity inner
-tier near the spin axis for industrial space and bulk storage, sitting
-right alongside the shaft-and-hub dock's own non-rotating coupling.
-Same logic as New Ceres — down toward the axis is down in both gravity
-and class — just compressed to two tiers because there was never
-enough radius for more.
+settled on for genuine passenger comfort — to hit real gravity at
+barely a few dozen meters of radius, not 670. That's the actual
+reason they read as small: a fast, cheap, noticeably more disorienting
+spin rate bought in exchange for a fraction of the structure. The pair
+were never quite twins even when new, and a century of divergent
+maintenance has only widened the gap since: **Spindle One**, the
+older and rougher of the two, now sits at a genuinely light **~0.3g**
+(roughly 33m of radius at that spin rate); **Spindle Two**, slightly
+younger and better-kept, still manages **~0.7g** (roughly 70m of
+radius) — the "0.3–0.7g pair" everyone already calls them, now with
+an actual split behind it rather than just a vague range. At that
+scale there's no room for New Ceres's three zones, three buffer
+layers, and a dedicated 260m Core Complex — just two bands instead.
+An outer residential tier at each can's own full local gravity,
+Canward and everyday life both packed into it together, and a
+lower-gravity inner tier near the spin axis for industrial space and
+bulk storage, sitting right alongside the shaft-and-hub dock's own
+non-rotating coupling. Same logic as New Ceres — down toward the axis
+is down in both gravity and class — just compressed to two tiers
+because there was never enough radius for more.
+
+**Spindle One is where the genuine Belter body actually lives.**
+Growing up at a real ~0.3g produces exactly what growing up in the
+Belt is supposed to produce — taller, leaner, less heavily muscled
+than an Earth-raised build — more pronounced here than almost anywhere
+else on Ceres, Spindle Two's own somewhat higher 0.7g included. New
+Ceres's deliberately overspent 0.75g rim gravity (below) was chosen
+specifically to avoid raising exactly this build, which is the whole
+point of the Heavies' own joke on themselves (below): the one place in
+the Belt where the real, unmistakable Belter body reads as poor and
+old-fashioned rather than universal.
 
 Each Twin Can also has no equivalent of New Ceres's own Core
 Complex — no integrated docking-and-traffic hangar built into the
