@@ -1012,20 +1012,25 @@ looking down on the Cossacks who did their rough work. Royal Warsaw's
 own residents think of themselves as **Proper Slavs**; the Twin Cans
 are the Cossacks they employ and condescend to in the same breath.
 
-**Open carry, tightly controlled, in Rada territory specifically.**
-Belt culture at large runs broadly pro-firearm — ownership is common,
-and open carry is an unremarkable, everyday sight almost everywhere in
-the Belt, the natural extension of a frontier economy with no real
-interest in disarming anyone. The Twin Cans and Royal Warsaw are the
-one deliberate exception: the Rada keeps a tight, actively enforced
-lid on open carry specifically in its own territory, Palisade doing
-the actual enforcing. Not a principled stance against guns — Sotni
-muscle and Palisade's own officers both carry openly and visibly as
-part of the job — just a deliberate monopoly: the Rada would rather
-an ordinary Downtown crowd read as unarmed in public than let anyone
-else's visible muscle compete with its own. Concealed carry stays
-common and unremarked-on; it's specifically the open, on-the-hip kind
-that draws the wrong attention here.
+**Open carry, tightly controlled only in Royal Warsaw.** Belt culture
+at large runs broadly pro-firearm — ownership is common, and open
+carry is an unremarkable, everyday sight almost everywhere in the
+Belt, the natural extension of a frontier economy with no real
+interest in disarming anyone. The Twin Cans lean into that norm
+rather than against it — Downtown's own wild-west energy runs to
+visible sidearms on just about everyone, the same unhidden, locally-
+proud-of-itself character that already defines the district (above).
+Royal Warsaw is the one deliberate exception: Piast's own respectable
+address keeps a tight, actively enforced lid on open carry
+specifically within its own can, Palisade doing the actual enforcing.
+Not a principled stance against guns — Sotni muscle and Palisade's own
+officers both carry openly and visibly as part of the job, Royal
+Warsaw's own streets included — just image management: the Rada would
+rather its own uptown crowd read as peaceable and unarmed in public
+than let Downtown's own open-carry culture cross the Margins into the
+one can bearing the family's actual name. Concealed carry stays common
+and unremarked-on everywhere, Royal Warsaw included; it's specifically
+the open, on-the-hip kind that draws the wrong attention there.
 
 **The Sotni** (singular Sotnia, a real Cossack term for a
 company-sized unit, literally "a hundred") are the Twin Cans' own real
