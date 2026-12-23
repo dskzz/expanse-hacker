@@ -559,14 +559,28 @@ surface-facing access — reads on a wayfinding map simply as
 **Exterior Docks**, Spindle One's own outermost Terminal continuing
 straight out past Ceres's own surface. Royal Warsaw's own East
 Terminal has no equivalent dock — new construction never needed one,
-with the Long Quay doing that job internally — but it does carry a
-small approach-control mast reaching out past the surface at the same
+with the Long Quay doing that job internally — but its own main
+spinal tube does carry straight on past the surface at the same
 point, a deliberate exception to the rule that ordinary shafts land in
 the Margins rather than at a hub directly (above): arriving traffic
 needs a sightline and a signal right where the main line actually
-meets daylight, not routed through a buffer tunnel. Everyone just
-calls it **Traffic Control** — equal parts navigation beacon and the
-first thing anyone coming in from the surface actually sees.
+meets daylight, not routed through a buffer tunnel. That external
+stretch of the spine is a mast with a single steady beacon at its own
+tip — not a separate structure built beside the spine, the spine's own
+continuation, the same object. Everyone just calls it **Traffic
+Control** — equal parts navigation beacon and the first thing anyone
+coming in from the surface actually sees.
+
+**Where the spine crosses open ground, you can see the wheel.** Right
+at the shaft mouth where this stretch of spine pierces the surface —
+and at the far end of the Core Complex itself, where the spine crosses
+the open, unplated Core Complex mouth (above) — the already-established
+four radial tunnels, set 90° apart, read visually as four straight
+structural spokes bridging the spine's own small central hub out to
+the shaft or hub's outer rim, like a wagon wheel, with genuinely open
+gaps between each spoke. You can see straight past this framework into
+the lit depths beyond it; it bridges the gap, it never blocks the
+view down.
 
 **Water, surface, and listening-post tunnels.** Dedicated bores run
 from the Margins and the module buffers out to subsurface water
