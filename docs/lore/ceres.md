@@ -500,11 +500,36 @@ Complex's own central corridor doubles as a **main spinal tube**
 running the module's full length along the rotation axis; **four
 radial tunnels, set 90° apart**, branch off it at intervals, tying the
 spine to the drive-ring chambers and the buffer-layer maintenance
-network at specific points around the circumference. All of this
-rotates together with the module — a genuinely different structure
-from the **external, non-rotating bypass tube** (above), which is
-anchored outside the module entirely and only periodically aligns
-with it. Easy to conflate the two; worth keeping distinct.
+network at specific points around the circumference. These aren't a
+single set — at least two full wagon-wheel spoke sets run down each
+module's own length, one wherever the spine meets a significant
+structural point (a drive-ring chamber, say), all of them sharing the
+same four-fold, 90°-apart alignment as each other and as the sets in
+every other module on the line, so the whole Long Quay reads as one
+consistent structure end to end, not a patchwork of differently-angled
+wheels. All of this rotates together with the module — a genuinely
+different structure from the **external, non-rotating bypass tube**
+(above), which is anchored outside the module entirely and only
+periodically aligns with it. Easy to conflate the two; worth keeping
+distinct.
+
+**Royal Warsaw's own 0.75g is a genuine navigational headache, not
+just a political one.** The spine rotates with its own module (above),
+which means its four-spoke alignment is only ever fixed relative to
+that module's own rotation — and every other Point Five can still
+spins at the original 0.5g operating point (above), while Royal Warsaw
+alone spins faster for its own, later-won 0.75g. The two modules'
+spoke sets drift in and out of alignment with each other continuously,
+never settling into a simple, predictable repeating pattern, since the
+two rotation periods don't divide evenly into each other. Practically,
+this means the despun coupling at the Royal Warsaw/Golden Ife Margins
+crossing — the point where the Long Quay transitions from one module's
+own rotating spine to the next — can't run on a simple, fixed schedule
+the way every other inter-module junction on the line does; traffic
+through it has to be actively managed around a drifting alignment
+window instead. A real, mundane cost of the gravity fight (below) that
+outlasts the politics that caused it, regardless of how that fight
+itself resolves.
 
 **Where rock tunnels actually stop.** The inter-module connector
 tunnels and surface access shafts (above) are bored through the
