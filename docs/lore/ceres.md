@@ -591,10 +591,20 @@ the Margins rather than at a hub directly (above): arriving traffic
 needs a sightline and a signal right where the main line actually
 meets daylight, not routed through a buffer tunnel. That external
 stretch of the spine is a mast with a single steady beacon at its own
-tip — not a separate structure built beside the spine, the spine's own
-continuation, the same object. Everyone just calls it **Traffic
+tip — the spine's own continuation in function and purpose, not a
+separate structure built beside it. Everyone just calls it **Traffic
 Control** — equal parts navigation beacon and the first thing anyone
 coming in from the surface actually sees.
+
+**A bearing, not a weld, where stationary meets rotating.** The mast
+itself is anchored to Ceres's own rock and doesn't spin with the
+module — it can't, the main spinal tube rotates together with Royal
+Warsaw (above) while the asteroid underneath turns on its own real,
+vastly slower axis. The two meet at a despun coupling right at the
+hub, the same real principle as the Twin Cans' own shaft-and-hub dock
+(above): a visible bearing-and-cam assembly where the stationary mast
+hands off to the rotating tube, not a single rigid piece pretending
+the mismatch doesn't exist.
 
 **Where the spine crosses open ground, you can see the wheel.** Right
 at the shaft mouth where this stretch of spine pierces the surface —
@@ -605,7 +615,11 @@ structural spokes bridging the spine's own small central hub out to
 the shaft or hub's outer rim, like a wagon wheel, with genuinely open
 gaps between each spoke. You can see straight past this framework into
 the lit depths beyond it; it bridges the gap, it never blocks the
-view down.
+view down. The hub at the center isn't a flat cap sealing the middle —
+it's the mouth of the tube itself, continuing on down the shaft's own
+genuinely long length (hundreds of meters at minimum before it reaches
+anything else) rather than resolving to a visible floor or far end
+from any reasonably close vantage.
 
 **The threshold itself is the actual property line.** The flattened
 surface apron around any shaft mouth — the generic docking buildings,
