@@ -621,6 +621,24 @@ genuinely long length (hundreds of meters at minimum before it reaches
 anything else) rather than resolving to a visible floor or far end
 from any reasonably close vantage.
 
+**A real color convention, not decoration.** Each spoke carries thin
+indicator lighting along its own two edges, facing into whichever
+quadrant sits on that side — the lighting lives on the structural
+dividers themselves, never as lane-strips painted into the open
+quadrant space, since a real wagon-wheel spoke has nothing to paint a
+lane onto out in the middle of empty air. Green marks a quadrant
+currently open for inbound traffic, red for outbound. The default is
+two-and-two, opposite quadrants matching, but it's a live
+traffic-control assignment, not a fixed physical lane — any quadrant
+can flip to rebalance an uneven surge, the same real logic as an old
+reversible bridge lane. Blue is reserved as the shaft's own
+informational color: every word of actual directional guidance —
+"INBOUND," "OUTBOUND," any arrow — lives on blue-lit digital displays
+mounted on the shaft's own walls, never painted, never on the spokes.
+And a continuous run of purple warning lights marks the rotating
+central tube itself the whole way down — purple used nowhere else,
+flagging the one part of the whole assembly that's actually turning.
+
 **The threshold itself is the actual property line.** The flattened
 surface apron around any shaft mouth — the generic docking buildings,
 the shared signage, the directory listing every can's own name in
