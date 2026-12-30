@@ -1351,22 +1351,27 @@ visual break from the Rada's.** Royal Warsaw and the Twin Cans fly a
 real piece of old-world heraldry (above): a white-over-blue field, a
 Piast Eagle, crossed sabers, a design that genuinely earns its
 old-style register given exactly who's flying it. The Symmachy's own
-flag is built to read nothing like it, on purpose — three equal, slim
-wedge shapes in rotational symmetry around one shared center point,
-120° apart, in a single bright warm amber-gold against a deep matte
-charcoal-black field. No text, no seal, no crest — a clean, modern
-mark rather than a coat of arms, matching an alliance that's barely a
-decade old and has no dynasty or founding myth to illustrate. The
-three wedges are the three member cans, equal and independent, meeting
-at one shared center without any one of them on top — the Symmachy's
-actual structure, not a decoration of it. The gold reads as a soft,
-deliberately unclaimed nod to both Golden Ife and Vista Crown/Dwarka's
-own saffron-coded identity without literally representing either one,
-and lands as genuinely neutral against Meridian Reach's own unmarked
-character. Oduya's own office is where it actually flies; the other
-two Wardens recognize it without yet feeling it's fully theirs,
-exactly the kind of young-alliance ambivalence a decade-old banner
-should carry.
+flag is built to read nothing like it, on purpose — a thin, closed
+ring at the exact center of a deep matte charcoal-black field, with
+three short, rounded capsule shapes spaced evenly around its
+circumference at 120° intervals, each one tangent to the ring like a
+module docked to a connecting hub. All of it in a single bright warm
+amber-gold, flat and uniform. No text, no seal, no crest — a clean,
+modern mark rather than a coat of arms, matching an alliance that's
+barely a decade old and has no dynasty or founding myth to
+illustrate. It's also, deliberately, a literal mark rather than a
+purely abstract one: three habitat cylinders joined by one shared
+connecting ring is exactly what the Symmachy actually is, physically
+as well as politically — the three capsules are the three member
+cans, equal and independent, none of them at the center, the ring
+between them standing for the alliance itself rather than for any one
+member. The gold reads as a soft, deliberately unclaimed nod to both
+Golden Ife and Vista Crown/Dwarka's own saffron-coded identity without
+literally representing either one, and lands as genuinely neutral
+against Meridian Reach's own unmarked character. Oduya's own office is
+where it actually flies; the other two Wardens recognize it without
+yet feeling it's fully theirs, exactly the kind of young-alliance
+ambivalence a decade-old banner should carry.
 
 ## Open threads
 
