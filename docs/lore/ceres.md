@@ -1346,6 +1346,28 @@ a system (petitioning the same UN that holds the paper ownership) it
 should be rejecting outright, consistent with its own hardline
 character.
 
+**The Concord Mark — the Symmachy's own banner, and a deliberate
+visual break from the Rada's.** Royal Warsaw and the Twin Cans fly a
+real piece of old-world heraldry (above): a white-over-blue field, a
+Piast Eagle, crossed sabers, a design that genuinely earns its
+old-style register given exactly who's flying it. The Symmachy's own
+flag is built to read nothing like it, on purpose — three equal, slim
+wedge shapes in rotational symmetry around one shared center point,
+120° apart, in a single bright warm amber-gold against a deep matte
+charcoal-black field. No text, no seal, no crest — a clean, modern
+mark rather than a coat of arms, matching an alliance that's barely a
+decade old and has no dynasty or founding myth to illustrate. The
+three wedges are the three member cans, equal and independent, meeting
+at one shared center without any one of them on top — the Symmachy's
+actual structure, not a decoration of it. The gold reads as a soft,
+deliberately unclaimed nod to both Golden Ife and Vista Crown/Dwarka's
+own saffron-coded identity without literally representing either one,
+and lands as genuinely neutral against Meridian Reach's own unmarked
+character. Oduya's own office is where it actually flies; the other
+two Wardens recognize it without yet feeling it's fully theirs,
+exactly the kind of young-alliance ambivalence a decade-old banner
+should carry.
+
 ## Open threads
 
 - Whether the latent structural vulnerability Piast's reckless
