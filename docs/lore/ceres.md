@@ -1346,32 +1346,40 @@ a system (petitioning the same UN that holds the paper ownership) it
 should be rejecting outright, consistent with its own hardline
 character.
 
-**The Concord Mark — the Symmachy's own banner, and a deliberate
-visual break from the Rada's.** Royal Warsaw and the Twin Cans fly a
-real piece of old-world heraldry (above): a white-over-blue field, a
-Piast Eagle, crossed sabers, a design that genuinely earns its
-old-style register given exactly who's flying it. The Symmachy's own
-flag is built to read nothing like it, on purpose — a thin, closed
-ring at the exact center of a deep matte charcoal-black field, with
-three short, rounded capsule shapes spaced evenly around its
-circumference at 120° intervals, each one tangent to the ring like a
-module docked to a connecting hub. All of it in a single bright warm
-amber-gold, flat and uniform. No text, no seal, no crest — a clean,
-modern mark rather than a coat of arms, matching an alliance that's
-barely a decade old and has no dynasty or founding myth to
-illustrate. It's also, deliberately, a literal mark rather than a
-purely abstract one: three habitat cylinders joined by one shared
-connecting ring is exactly what the Symmachy actually is, physically
-as well as politically — the three capsules are the three member
-cans, equal and independent, none of them at the center, the ring
-between them standing for the alliance itself rather than for any one
-member. The gold reads as a soft, deliberately unclaimed nod to both
-Golden Ife and Vista Crown/Dwarka's own saffron-coded identity without
-literally representing either one, and lands as genuinely neutral
-against Meridian Reach's own unmarked character. Oduya's own office is
-where it actually flies; the other two Wardens recognize it without
-yet feeling it's fully theirs, exactly the kind of young-alliance
-ambivalence a decade-old banner should carry.
+**The Concord Mark — graffiti before it was ever a banner.** Royal
+Warsaw and the Twin Cans fly a real piece of old-world heraldry
+(above): a white-over-blue field, a Piast Eagle, crossed sabers, a
+design that genuinely earns its old-style register given exactly who's
+flying it, commissioned and official from day one. The Symmachy has no
+equivalent founding moment — nobody's office ever commissioned this
+mark. It started as a single act of defiance: whoever first stenciled
+it up near a surface approach — plausibly Royal Warsaw's own, the
+nerve of doing it on Rada turf specifically being half the point —
+was never identified, and Oduya's own office has neither claimed nor
+disowned it since. It spread the way real guerrilla symbols actually
+spread: copied hand to hand, sprayed again wherever "Ceres for
+Belters" sentiment runs hot, official enough now that Oduya tolerates
+it and unofficial enough that she's never had to answer for it.
+
+The mark itself still carries that counterculture DNA rather than
+reading as a government seal: a thin, closed ring with three short,
+rounded capsule shapes spaced evenly around its circumference at 120°
+intervals, each tangent to the ring like a module docked to a
+connecting hub — but stenciled, not vector-perfect, a genuinely
+hand-cut line with real spray-paint texture, overspray, and drip at
+the edges, the same visual register as a real anarchist circle-A or a
+raised-fist labor tag, fast enough to replicate by hand in the dark.
+Always in a single bright warm amber-gold against bare metal or a
+deep charcoal field. It's a literal mark, not a purely abstract one:
+three habitat cylinders joined by one shared connecting ring is
+exactly what the Symmachy actually is, physically as well as
+politically — the three capsules are the three member cans, equal and
+independent, none of them at the center, and Royal Warsaw is cut out
+entirely, pointedly, a fourth can that never gets drawn. The gold
+reads as a soft, deliberately unclaimed nod to both Golden Ife and
+Vista Crown/Dwarka's own saffron-coded identity without literally
+representing either one, and lands as genuinely neutral against
+Meridian Reach's own unmarked character.
 
 ## Open threads
 
