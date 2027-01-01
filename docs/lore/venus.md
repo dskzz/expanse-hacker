@@ -1301,16 +1301,36 @@ actually the closest planet to *every* other planet on average,
 including Earth — real, published, genuinely counterintuitive
 orbital-mechanics trivia in the same family as the question itself.
 
-## Venusian Honey: feral hives, a pollination service nobody asked for, and a real toxin making the marketing line true
+## Venusian Honey: a few tended hives, a lot of escaped descendants, and a real toxin making the marketing line true
 
-**The mechanism is already built — just swap the animal.** The garden
-domes' own feral songbird population (above) got loose from someone's
-soil or someone's birdcage and quietly thrived in a sealed ecosystem
-with food, water, and no predators; Venus's honeybees did the same
-thing generations ago, slipping out of an early ag dome and
-establishing themselves wild across the cluster instead of staying in
-anyone's managed hive. Nobody owns these colonies. Nobody's ever
-successfully counted them either.
+**It starts with a handful of real, deliberately kept apiaries, not a
+mystery.** A few small commercial operations were set up early in the
+ag domes' own history for the obvious practical reason — better
+pollination, with a modest honey yield as the side benefit — the same
+shape already established for nitrogen and sulfur extraction riding
+along on systems built for something else (above). **Astral Honey** is
+the oldest and best-known of them; **Star Honey** and **Stellar
+Honey** followed later, close enough in name to trade on Astral's own
+reputation, and there's nothing anyone can do about it — Venus
+genuinely has no legal code of its own to bring a trademark dispute to
+(below, Governance). All three are real, tended, single-proprietor
+operations, not mass producers, and each guards its own apiary's exact
+location and forage routes as a trade secret, the same instinct a real
+boutique honey producer or small vineyard already has about its own
+ground.
+
+**Every feral colony loose in the cluster today actually descends from
+one of those same few hives, not a separate origin.** Swarms break
+away from any managed hive eventually — a real, well-documented bee
+behavior, not a lapse in anyone's beekeeping — and generations of
+escaped swarms from Astral's, Star's, and Stellar's own stock are the
+literal ancestry of the wild population now nesting throughout the
+structure. Nobody owns the feral colonies themselves, and nobody's
+ever successfully counted them, but genetically they're the same
+bees, just several generations removed from anyone's hive boxes — the
+same real mechanism behind actual feral honeybee populations on Earth,
+which almost always trace back to escaped domestic stock rather than
+a truly wild lineage.
 
 **They're tucked into exactly the places you'd expect feral insects to
 find in a structure this size, and nowhere convenient.** Structural
@@ -1321,68 +1341,82 @@ vent shaft somebody sealed off decades ago and never reopened. A
 colony that's survived this long picked a spot nobody else wanted
 either.
 
-**The pollination angle is the real payoff, and it rides the same
-logic already established for nitrogen and sulfur extraction
-(above): useful work happening anyway, not a dedicated industry built
-to produce it.** A sealed hydroponic or greenhouse ag dome otherwise
-needs hand-pollination or engineered pollination to fruit reliably; a
-loose, self-sustaining bee population does that work for free,
-continuously, without anyone budgeting for it. Greenhollow and the
-rest of the ag-dome operators (above) know this, even if none of them
-advertise it — the real, unglamorous reason nobody's ever seriously
-proposed clearing the "pest" hives out. Anyone who floats the idea on
-safety or liability grounds runs straight into operators who quietly
-don't want that conversation to go anywhere.
+**The pollination angle is the real payoff of the wild population
+specifically, and it rides the same logic already established for
+nitrogen and sulfur extraction (above): useful work happening anyway,
+not a dedicated industry built to produce it.** A sealed hydroponic or
+greenhouse ag dome otherwise needs hand-pollination or engineered
+pollination to fruit reliably; the feral descendants do that work for
+free, continuously, without anyone budgeting for it. Greenhollow and
+the rest of the ag-dome operators (above) know this, even if none of
+them advertise it — the real, unglamorous reason nobody's ever
+seriously proposed clearing the "pest" hives out. Anyone who floats
+the idea on safety or liability grounds runs straight into operators
+who quietly don't want that conversation to go anywhere.
 
-**Harvesting is a side hustle, not a trade, and it overlaps three
-groups who already have a reason to be in that structure rather than
-forming a dedicated guild.** Dome climbers (above) already scale the
-ribbing for the thrill of it; off-duty Trimmers and riggers already
-know a given platform's structure cold; Urbex explorers already map
-the mothballed sections looking for something forgotten. All three
-occasionally come back down with a jar instead of a story, and
-knowledge of which bay has a good comb passes hand to hand the same
-informal way a real surf spot's own reputation does.
+**Harvesting the wild population is a side hustle, not a trade, and it
+overlaps three groups who already have a reason to be in that
+structure rather than forming a dedicated guild.** Dome climbers
+(above) already scale the ribbing for the thrill of it; off-duty
+Trimmers and riggers already know a given platform's structure cold;
+Urbex explorers already map the mothballed sections looking for
+something forgotten. Most of what any of them find stays exactly that
+casual — a jar for themselves, a story for the bar. But a hive
+productive enough to be worth returning to is a real, standing asset,
+and the moment someone starts doing that regularly, the openness
+stops: its exact location becomes the one thing its finder won't say
+out loud, the same instinct Astral, Star, and Stellar already have
+about their own managed apiaries, just practiced by someone running no
+formal operation at all. A few of the more serious wild-honey finders
+have started selling under their own small names too, leaning on
+"wild, not farmed" as its own kind of bragging right against the three
+established commercial labels.
 
-**The export name stays plain, matching everything else on this
-list: Venusian Honey, same register as Venusian beef, Venusian clams,
-Venusian caviar, and Venusian goat cheese (above).** No invented brand
-name, no separate marketing register — it's scarce, provenance-stamped,
-and riding the identical wealth-flaunting logic as every other luxury
-export this cluster produces.
+**Every jar carries its own self-asserted marketing tags, and none of
+them mean anything official — which is exactly the point.** "100%
+Wild," "All Natural," "Personally Harvested," hand-stamped or printed
+on a label by whichever proprietor or wild-honey finder bottled it,
+read at face value by anyone buying. Nobody audits a claim like that,
+because nobody on Venus is in a position to — the same gap that lets
+Star and Stellar ride Astral's own name in the first place. A jar
+marked "Personally Harvested" is taken on faith to mean the label's
+own proprietor climbed for it themselves rather than bought a rival's
+wild find and rebottled it, and there's no way to actually check.
 
 **And for once, the glamorous claim isn't just marketing — there's a
 real, specific chemical reason some of it is genuinely worth bragging
 about.** A handful of the cluster's garden domes run ornamental
 rhododendron-family plantings among their otherwise decorative flora,
 an entirely plausible curatorial choice with nothing Venus-specific
-about it. Real rhododendron nectar can carry grayanotoxins, and a
-colony that forages it concentrates the toxin into its honey exactly
-the way real Nepali and Turkish "mad honey" works today — a genuine,
-documented phenomenon, not invented chemistry. In a small dose it
-reads as a mild, floaty intoxication; in a large one it causes real
-bradycardia and hypotension, genuinely dangerous rather than a
-gimmick. Harvesters who know their own hives know which ones sit near
-that planting, and the honey ships in two real tiers because of it:
-plain **mild** jars, the bulk of the harvest, pure gourmet rarity and
-perfectly safe; and a small, deliberately labeled **marked** batch
-from the known hot hives, sold with an actual warning and priced
-higher specifically because it's dangerous — the same graded-potency
-convention real mad-honey harvesters already use.
+about it. Real rhododendron nectar can carry grayanotoxins, and any
+hive — tended or feral — that forages it concentrates the toxin into
+its honey exactly the way real Nepali and Turkish "mad honey" works
+today — a genuine, documented phenomenon, not invented chemistry. In a
+small dose it reads as a mild, floaty intoxication; in a large one it
+causes real bradycardia and hypotension, genuinely dangerous rather
+than a gimmick. Whoever controls a given source — Astral, Star,
+Stellar, or a wild-honey finder working a feral comb — knows which of
+their own hives sit near that planting, and grades their own output
+into two real tiers because of it: plain **mild** jars, the bulk of any
+given harvest, pure gourmet rarity and perfectly safe; and a small,
+deliberately labeled **marked** batch from the known hot sources, sold
+with an actual warning and priced higher specifically because it's
+dangerous — the same graded-potency convention real mad-honey
+producers already use.
 
-**Roughly 200 jars a year, both grades combined, and the number is a
-real bottleneck rather than an arbitrary scarcity dial.** A small
-feral population, a narrow safely-climbable window per hive, and
-genuine fall risk cap how much anyone's willing to send a climber up
-for — the same supply logic already capping the clams, the caviar,
-and the beef.
+**Roughly 200 jars a year, every label combined, and the number is a
+real bottleneck rather than an arbitrary scarcity dial.** Three small
+tended apiaries plus a scattered, risk-capped wild harvest only adds
+up to so much — the same supply logic already capping the clams, the
+caviar, and the beef.
 
 **Nobody certifies which jar is which, and that's not an oversight —
 Venus genuinely has no judicial branch or legal code of its own
-(below, Governance).** A buyer takes the harvester's word on grade.
-That's part of the mystique for the people who want the hot jars, and
-a real, quietly acknowledged liability nobody in the Council House has
-ever volunteered to actually regulate.
+(below, Governance).** A buyer takes each label's own word on grade,
+origin, and every tag printed on it. That's part of the mystique for
+the people chasing the hot jars, and a real, quietly acknowledged
+liability nobody in the Council House has ever volunteered to actually
+regulate.
 
 ## A quiet executive migration: C-suite, not just retirees
 
