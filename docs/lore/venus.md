@@ -1301,6 +1301,89 @@ actually the closest planet to *every* other planet on average,
 including Earth — real, published, genuinely counterintuitive
 orbital-mechanics trivia in the same family as the question itself.
 
+## Venusian Honey: feral hives, a pollination service nobody asked for, and a real toxin making the marketing line true
+
+**The mechanism is already built — just swap the animal.** The garden
+domes' own feral songbird population (above) got loose from someone's
+soil or someone's birdcage and quietly thrived in a sealed ecosystem
+with food, water, and no predators; Venus's honeybees did the same
+thing generations ago, slipping out of an early ag dome and
+establishing themselves wild across the cluster instead of staying in
+anyone's managed hive. Nobody owns these colonies. Nobody's ever
+successfully counted them either.
+
+**They're tucked into exactly the places you'd expect feral insects to
+find in a structure this size, and nowhere convenient.** Structural
+ribbing high near a dome's own glass canopy, forgotten machinery bays
+and mothballed sections of the original research platform (the same
+spaces "Urbex, Venus style," above, already maps), catwalk voids, a
+vent shaft somebody sealed off decades ago and never reopened. A
+colony that's survived this long picked a spot nobody else wanted
+either.
+
+**The pollination angle is the real payoff, and it rides the same
+logic already established for nitrogen and sulfur extraction
+(above): useful work happening anyway, not a dedicated industry built
+to produce it.** A sealed hydroponic or greenhouse ag dome otherwise
+needs hand-pollination or engineered pollination to fruit reliably; a
+loose, self-sustaining bee population does that work for free,
+continuously, without anyone budgeting for it. Greenhollow and the
+rest of the ag-dome operators (above) know this, even if none of them
+advertise it — the real, unglamorous reason nobody's ever seriously
+proposed clearing the "pest" hives out. Anyone who floats the idea on
+safety or liability grounds runs straight into operators who quietly
+don't want that conversation to go anywhere.
+
+**Harvesting is a side hustle, not a trade, and it overlaps three
+groups who already have a reason to be in that structure rather than
+forming a dedicated guild.** Dome climbers (above) already scale the
+ribbing for the thrill of it; off-duty Trimmers and riggers already
+know a given platform's structure cold; Urbex explorers already map
+the mothballed sections looking for something forgotten. All three
+occasionally come back down with a jar instead of a story, and
+knowledge of which bay has a good comb passes hand to hand the same
+informal way a real surf spot's own reputation does.
+
+**The export name stays plain, matching everything else on this
+list: Venusian Honey, same register as Venusian beef, Venusian clams,
+Venusian caviar, and Venusian goat cheese (above).** No invented brand
+name, no separate marketing register — it's scarce, provenance-stamped,
+and riding the identical wealth-flaunting logic as every other luxury
+export this cluster produces.
+
+**And for once, the glamorous claim isn't just marketing — there's a
+real, specific chemical reason some of it is genuinely worth bragging
+about.** A handful of the cluster's garden domes run ornamental
+rhododendron-family plantings among their otherwise decorative flora,
+an entirely plausible curatorial choice with nothing Venus-specific
+about it. Real rhododendron nectar can carry grayanotoxins, and a
+colony that forages it concentrates the toxin into its honey exactly
+the way real Nepali and Turkish "mad honey" works today — a genuine,
+documented phenomenon, not invented chemistry. In a small dose it
+reads as a mild, floaty intoxication; in a large one it causes real
+bradycardia and hypotension, genuinely dangerous rather than a
+gimmick. Harvesters who know their own hives know which ones sit near
+that planting, and the honey ships in two real tiers because of it:
+plain **mild** jars, the bulk of the harvest, pure gourmet rarity and
+perfectly safe; and a small, deliberately labeled **marked** batch
+from the known hot hives, sold with an actual warning and priced
+higher specifically because it's dangerous — the same graded-potency
+convention real mad-honey harvesters already use.
+
+**Roughly 200 jars a year, both grades combined, and the number is a
+real bottleneck rather than an arbitrary scarcity dial.** A small
+feral population, a narrow safely-climbable window per hive, and
+genuine fall risk cap how much anyone's willing to send a climber up
+for — the same supply logic already capping the clams, the caviar,
+and the beef.
+
+**Nobody certifies which jar is which, and that's not an oversight —
+Venus genuinely has no judicial branch or legal code of its own
+(below, Governance).** A buyer takes the harvester's word on grade.
+That's part of the mystique for the people who want the hot jars, and
+a real, quietly acknowledged liability nobody in the Council House has
+ever volunteered to actually regulate.
+
 ## A quiet executive migration: C-suite, not just retirees
 
 **Venus didn't just become a retirement destination — it became
