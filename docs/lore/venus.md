@@ -1394,29 +1394,100 @@ its honey exactly the way real Nepali and Turkish "mad honey" works
 today — a genuine, documented phenomenon, not invented chemistry. In a
 small dose it reads as a mild, floaty intoxication; in a large one it
 causes real bradycardia and hypotension, genuinely dangerous rather
-than a gimmick. Whoever controls a given source — Astral, Star,
-Stellar, or a wild-honey finder working a feral comb — knows which of
-their own hives sit near that planting, and grades their own output
-into two real tiers because of it: plain **mild** jars, the bulk of any
-given harvest, pure gourmet rarity and perfectly safe; and a small,
-deliberately labeled **marked** batch from the known hot sources, sold
-with an actual warning and priced higher specifically because it's
-dangerous — the same graded-potency convention real mad-honey
-producers already use.
+than a gimmick.
 
-**Roughly 200 jars a year, every label combined, and the number is a
-real bottleneck rather than an arbitrary scarcity dial.** Three small
-tended apiaries plus a scattered, risk-capped wild harvest only adds
-up to so much — the same supply logic already capping the clams, the
-caviar, and the beef.
+**Astral, Star, and Stellar all avoid it on purpose — a hot hive is a
+liability none of the three established proprietors wants anywhere
+near their own name.** A fourth producer exists specifically because
+the other three won't touch the stuff: **Morning Star**, a single
+proprietor working one known hot source and selling nothing else,
+built entirely around the danger rather than burying it behind a
+warning label. The name works on two real registers at once — Venus's
+own actual nickname as the brightest object in the sky after the sun
+and moon, and that same name's much older use for the fallen,
+dangerous light-bringer of classical myth — marketed the way real
+absinthe once leaned into its own notoriety instead of hiding from it:
+the intoxication is the entire pitch, not a footnote. Distinct bottle,
+distinct label, distinct everything from the other three — nobody
+buying Morning Star should mistake it for anything else on the shelf.
+By design it's the rarest and most expensive single thing this cluster
+exports, genuinely dangerous in anything but a careful dose, and
+exactly because of that, the one jar every collector on this list
+secretly wants.
+
+**Below all four bespoke brands sits a plainer, bigger commodity tier,
+and it has an origin story of its own.** Most wild-honey finds never
+become anyone's personal label — a dome climber or an off-duty Trimmer
+who comes down with a jar usually just wants it turned into cash, not
+a business. **Hesperides Trading Company**, Venus's own general
+import/export house (below), buys exactly that unbranded raw product
+wholesale, blends it, and bottles it under its own plain house name:
+**Venusian Honey**, sold in larger standard jars — no guarded hive, no
+named proprietor, no mad-honey risk, just the honest, unglamorous bulk
+of what this cluster actually exports, sitting below the four
+small-batch names fighting over the shelf space above it.
+
+**Roughly 200 jars a year across the four named brands, on top of
+whatever volume Hesperides' own house blend manages to fill out — and
+the named-brand number is the real bottleneck.** Four small operations
+(three tended apiaries plus Morning Star's single hot source) and a
+scattered, risk-capped wild harvest only adds up to so much — the same
+supply logic already capping the clams, the caviar, and the beef.
 
 **Nobody certifies which jar is which, and that's not an oversight —
 Venus genuinely has no judicial branch or legal code of its own
 (below, Governance).** A buyer takes each label's own word on grade,
-origin, and every tag printed on it. That's part of the mystique for
-the people chasing the hot jars, and a real, quietly acknowledged
-liability nobody in the Council House has ever volunteered to actually
-regulate.
+origin, and every tag printed on it — Hesperides' own plain house jars
+excepted, since nothing about those claims to be anything more than
+what it is. That uncertainty is part of the mystique for the people
+chasing the named brands, Morning Star most of all, and a real,
+quietly acknowledged liability nobody in the Council House has ever
+volunteered to actually regulate.
+
+## Hesperides Trading Company: the house that actually gets any of this off-world
+
+**None of Venus's small luxury producers — the three star-branded
+honey rivals, Morning Star, any individual wild-honey finder, or the
+Paphos Stables operation behind the beef and goat cheese (above) — has
+the standing, the volume, or the interest in dealing directly with an
+Earth-side luxury buyer.** That work goes through **Hesperides Trading
+Company**, Venus's own general import/export house, named for the
+mythological nymphs who guarded a garden of golden fruit at the world's
+western edge — the same real heraldic-personification logic already
+running through this cluster's own flag (above), just applied to a
+company instead of a planet. Hesperides doesn't grow or harvest
+anything itself beyond its own blended house honey (above); everything
+else it moves is bought sealed from whoever's willing to sell, the
+beef, goat cheese, clams, and caviar (above) riding the same channel as
+the honey does.
+
+**Selectivity is the whole business model, and it's doing real
+regulatory work nobody else on Venus is positioned to do.** Which
+small producer's jars Hesperides is willing to put its own name behind
+becomes the closest thing this market has to a quality signal — a
+private reputation standing in for the public regulation Venus's own
+governance structure was never going to provide (below, Governance).
+It's not altruism: a buyer who gets burned on a bad jar blames
+Hesperides as much as the producer, so vetting who it deals with is
+just good business, not oversight for its own sake.
+
+**Redwood Logistics moves the cargo; Hesperides decides what's worth
+moving.** One runs the spaceport and the physical business of loading
+a hold (above); the other is the commercial layer on top, curating
+which small producer's goods are actually worth an Earth-side buyer's
+trust — the same real distinction any port draws between a shipping
+line and the trading house whose own name ends up on the crate.
+Hesperides keeps a modest office on the spaceport platform itself,
+close to the cargo it actually has to inspect and consolidate, rather
+than on the luxury-wellness platform it's ultimately selling into.
+
+**The same ships make the return trip loaded the other way too, and
+that's not incidental — it's the whole reason the economics work.**
+Water, alloy stock, and everything else this cluster imports (above)
+come in on Hesperides' own manifests just as much as honey, beef,
+goat cheese, clams, and caviar go out on them; running a hold empty in
+either direction is bad business, whichever way the cargo's actually
+moving.
 
 ## A quiet executive migration: C-suite, not just retirees
 
