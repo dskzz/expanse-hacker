@@ -412,6 +412,27 @@ deliberately, class:
 | *buffer* | 260→240m | 20m | Structural/utility/transit spoke |
 | Core Complex | 260→0m | 260m | Docking, traffic lanes, heavy industrial/storage, near-zero-g — see below |
 
+**No ringworld sightlines — every tier is segmented, not open.** The
+classic spin-habitat image of standing on the ground and seeing the
+cylinder's own far wall curving overhead as open sky is a real design
+choice with a real cost, not a free visual: it only works if the
+entire interior is committed to one single, undivided pressure volume
+running the structure's whole length, which is exactly what a real
+design never accepts. A single unbroken pressure envelope that size
+means one puncture anywhere depressurizes everything at once — the
+same reason a ship carries watertight compartments and Venus's own
+platforms keep buoyancy in separate gas cells (`venus.md`) rather than
+one shared volume. Floors and roofs aren't set dressing either — a
+zone's own ceiling is structurally the same thing as the next zone's
+own floor, load-bearing and pressure-sealed, which is also what
+physically separates one gravity tier from the next. So nobody
+standing in Zone 1 sees Zone 2's streets, or the far side of Zone 1's
+own ring, overhead — they see their own zone's close, local, curving
+ceiling, genuinely segmented both radially (tier to tier) and
+circumferentially (section to section), the same compartmentalized
+logic this corpus already uses everywhere else a breach has to stay
+contained rather than taking out the whole structure.
+
 **Belter stories, not Earth stories.** Real developmental biology
 supports a genuinely taller population raised under reduced loading —
 ~4.5m floor-to-floor, not Earth's typical 3–4m. Using that figure:
