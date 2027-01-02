@@ -131,25 +131,23 @@ module** (up to ~300k under normal conditions, ~500k with
 reconfiguration), for a planned total of roughly **one million** —
 though the project came in under that projection (below).
 
-**The hull is an oval in cross-section, not a true circle — but every
-zone's own floor still is.** The Cole Standard's own deliberately
-overspent budget (above) buys more than just extra gravity margin: the
-structural envelope enclosing the whole module is a genuine ellipse
-when cut across, not the true circle a cheaper build like the Twin
-Cans settles for, giving real extra volume and flexibility the old
-Spindles never had room for. That only works because of where the
-actual walkable floor sits relative to that envelope: spin gravity
-depends strictly on true radius from the rotation axis, so every
-zone's own street level has to trace a genuine circle at one constant
-radius all the way around, full stop, exactly like the zone table
-(below) already assumes — an elliptical floor would mean gravity
-drifting as you walked around it, which no design here would accept.
-The ellipse belongs to the hull and the structure around that circular
-floor, not the floor itself: extra headroom and bonus volume banked at
-the oval's own wide axis, a slimmer structural margin at its narrow
-axis, the same floor-sits-inside-a-bigger-envelope logic the Twin
-Cans' own tube units use (below), just applied at the scale of the
-whole module instead of one small cylinder.
+**Every layer is a genuine oval in cross-section, not a true circle —
+but only barely, and that's exactly why it works.** The Cole
+Standard's own deliberately overspent budget (above) buys real extra
+floor width the Twin Cans' cheaper true-circle tubes never had room
+for: hull, every zone boundary, and every buffer layer alike is a true
+ellipse when cut across, not a circle. The actual eccentricity is
+small, though — on the order of a couple of meters of extra width at
+the long axis out of a 670m radius, not a dramatically flattened
+shape — specifically because spin gravity depends on true radius from
+the rotation axis, and too pronounced an oval would mean gravity
+noticeably drifting as residents walked around a zone's own street
+level. At this scale, that small an eccentricity keeps any such drift
+far below anything a resident would ever notice, well inside the same
+real engineering tolerance this corpus already accepts elsewhere (the
+gravity fight, below) — genuine extra width banked at the oval's own
+long axis, bought cheaply because the shape barely departs from a
+circle at all.
 
 **Digging a cavity this size is a genuinely different problem from
 boring a tunnel, and worth being precise about why.** A 670m-radius,
