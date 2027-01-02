@@ -225,10 +225,18 @@ anyone standing inside one actually sees is a flat floor deck cutting
 across the lower portion of a full round tube, the exact same geometry
 a real road tunnel like the Lincoln Tunnel uses — the ceiling overhead
 reads as a half-pipe because the floor hides the rest of the circle
-below it, not because the structure itself is arch-shaped. Below that
-floor deck, inside the same cylinder, a genuine lower level exists in
-the space the floor conceals — mechanical and utility runs, the same
-real principle the Lincoln Tunnel's own under-roadway level uses.
+below it, not because the structure itself is arch-shaped. The floor
+deck sits well below the cylinder's own true center, not at the
+midline the way a car tunnel's modest headroom gets by on — real
+multi-story buildings and Canward's own street life need genuine
+height, and the long simulated-sunlight strip (above) needs clear
+ceiling above that to shine from, so the above-floor portion of the
+circle is deliberately the larger share of it. Below that floor deck,
+inside the same cylinder, a smaller lower level exists in the space
+the floor conceals — mechanical and utility runs, the same real
+principle the Lincoln Tunnel's own under-roadway level uses, just a
+narrower slice of the circle here since most of the cylinder's own
+height is spent above the floor, not below it.
 Where two neighboring cylinders sit side by side, tangent to each
 other, the geometry itself leaves a real wedge-shaped gap wherever the
 circles don't quite touch — narrow at the point of tangency and
