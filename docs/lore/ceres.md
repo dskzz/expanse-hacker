@@ -225,11 +225,15 @@ Downtown's own covered market corridor already uses for one stretch of
 it, just repeated the whole way around. Where two neighboring vaults'
 curved roofs meet, the join isn't flat or wasted structure — it's a
 wedge-shaped gap, narrow at the seam and opening wider toward the
-can's own central axis. That gap is exactly where the inner
-industrial tier's own machinery, conduit runs, and bulk storage
-actually sit: packed into the spaces between the vault tops rather
-than resting on a separate flat deck, the same structural members
-doing double duty as roof and storage shelving at once.
+can's own central axis. These gaps are still part of L1 itself, not
+the separate industrial tier below — real local utility and storage
+pockets serving the outer tier directly: conduit runs, air recycler
+housings, small bulk storage nooks tucked into the structural gap
+between one vault and the next, one such pocket repeating at every
+seam all the way around the can's own circumference. L2 proper sits
+further inward still, past where the vault tops converge — the can's
+own dedicated lower-gravity industrial and bulk-storage band, nearer
+the spin axis, distinct from these smaller L1-level pockets.
 
 **Spindle One and Spindle Two are both where the genuine Belter body
 actually lives.** Growing up at a real ~0.3g produces exactly what
