@@ -78,11 +78,15 @@ fighting Ceres's own escape velocity at all.
 ## Two generations, not one
 
 **First generation (~2100–2130, built alongside the founding itself):**
-a modest pair of small cylinders, ~150–200m radius, operating
-somewhere in the 0.3–0.7g range — gravity comfort wasn't the
-priority, basic habitability was. Built as a counter-rotating pair
-from the start even at this small scale, since the momentum-balance
-problem doesn't wait for a colony to get rich before it matters.
+a modest pair of small cylinders, ~33m radius, spinning at roughly
+3 RPM for a real, genuinely light **~0.3g** — gravity comfort wasn't
+the priority, basic habitability was. Built as a true counter-rotating
+pair from the start, matched radius and matched spin in opposite
+directions, since the momentum-balance problem doesn't wait for a
+colony to get rich before it matters — and since the second cylinder
+went up following close behind the first, both still new and
+experimental at the time, nobody building it was about to risk
+spinning up a mismatched partner and throwing that balance off.
 
 **Second generation, the Cole Standard (~2220–2250):** financed and
 populated by the already-established second Slavic-coded wave — the
@@ -184,35 +188,39 @@ kind of entry point a dock-town vice economy grows up around.
 got anything like the Cole Standard's own radial zone stack (below),
 because there was never room for it. Built to Cole Spindle Works'
 original, cheaper spec rather than the Cole Standard's later,
-deliberately overspent comfort, each Twin Can spins fast enough —
-something like 3 RPM, rather than the ~1 RPM the Cole Standard later
-settled on for genuine passenger comfort — to hit real gravity at
-barely a few dozen meters of radius, not 670. That's the actual
-reason they read as small: a fast, cheap, noticeably more disorienting
-spin rate bought in exchange for a fraction of the structure. The pair
-were never quite twins even when new, and a century of divergent
-maintenance has only widened the gap since: **Spindle One**, the
-older and rougher of the two, now sits at a genuinely light **~0.3g**
-(roughly 33m of radius at that spin rate); **Spindle Two**, slightly
-younger and better-kept, still manages **~0.7g** (roughly 70m of
-radius) — the "0.3–0.7g pair" everyone already calls them, now with
-an actual split behind it rather than just a vague range. At that
-scale there's no room for New Ceres's three zones, three buffer
-layers, and a dedicated 260m Core Complex — just two bands instead.
-An outer residential tier at each can's own full local gravity,
-Canward and everyday life both packed into it together, and a
-lower-gravity inner tier near the spin axis for industrial space and
-bulk storage, sitting right alongside the shaft-and-hub dock's own
-non-rotating coupling. Same logic as New Ceres — down toward the axis
-is down in both gravity and class — just compressed to two tiers
-because there was never enough radius for more.
+deliberately overspent comfort, each Twin Can spins at roughly
+3 RPM — rather than the ~1 RPM the Cole Standard later settled on for
+genuine passenger comfort — to hit real gravity at barely a few dozen
+meters of radius, not 670. That's the actual reason they read as
+small: a fast, cheap, noticeably more disorienting spin rate bought in
+exchange for a fraction of the structure. **Spindle One** and
+**Spindle Two** are genuine twins, matched radius and matched spin,
+each sitting at the same real, genuinely light **~0.3g** (roughly 33m
+of radius at that spin rate) — the second cylinder went up following
+close behind the first, both still new and experimental, and nobody
+building a true counter-rotating pair risks an imbalanced partner. A
+century of divergent maintenance since has widened every *other* gap
+between them — Spindle One reads as the older and rougher of the two,
+Spindle Two slightly better-kept — but the gravity itself never
+changed; the old "0.3–0.7g pair" some people still call them is
+inherited slang from back when nobody had actually done the math, not
+a real difference between the cans. At this scale there's no room for
+New Ceres's three zones, three buffer layers, and a dedicated 260m
+Core Complex — just two bands instead. An outer residential tier at
+each can's own full local gravity, Canward and everyday life both
+packed into it together, and a lower-gravity inner tier near the spin
+axis for industrial space and bulk storage, sitting right alongside
+the shaft-and-hub dock's own non-rotating coupling. Same logic as New
+Ceres — down toward the axis is down in both gravity and class — just
+compressed to two tiers because there was never enough radius for
+more.
 
-**Spindle One is where the genuine Belter body actually lives.**
-Growing up at a real ~0.3g produces exactly what growing up in the
-Belt is supposed to produce — taller, leaner, less heavily muscled
-than an Earth-raised build — more pronounced here than almost anywhere
-else on Ceres, Spindle Two's own somewhat higher 0.7g included. New
-Ceres's deliberately overspent 0.75g rim gravity (below) was chosen
+**Spindle One and Spindle Two are both where the genuine Belter body
+actually lives.** Growing up at a real ~0.3g produces exactly what
+growing up in the Belt is supposed to produce — taller, leaner, less
+heavily muscled than an Earth-raised build — more pronounced here than
+almost anywhere else on Ceres. New Ceres's deliberately overspent
+0.75g rim gravity (below) was chosen
 specifically to avoid raising exactly this build, which is the whole
 point of the Heavies' own joke on themselves (below): the one place in
 the Belt where the real, unmistakable Belter body reads as poor and
@@ -381,7 +389,7 @@ gentle end of the ladder (`ganymede-condominium.md`). Ceres sells
 neither — it sells the whole ladder in one place. A single cylinder's
 own radial gradient already runs continuously from near-zero at the
 Core Complex up to its own rim gravity, and the station's broader
-spread (Old Ceres's aging 0.3–0.7g pair, New Ceres's 0.5g standard,
+spread (Old Ceres's aging ~0.3g pair, New Ceres's 0.5g standard,
 Royal Warsaw's 0.75g, Oduya's proposed 0.3g module, below) means a
 patient can step gravity up or down in much finer, more continuous
 increments than relocating between planets ever allows, without ever
