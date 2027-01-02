@@ -26,7 +26,7 @@ that. The physics is the actual origin story, not set dressing.
 broad stable region, not a single spot — real stations there orbit it
 in a loose halo rather than sitting at one exact coordinate, so more
 than one installation sharing the area is realistic rather than
-crowded. **New Rotterdam Anchorage**, a bulk freight entrepôt founded
+crowded. **New Rotterdam Orbital Anchorage**, a bulk freight entrepôt founded
 in the same ~2100–2130 rush that produced this station's own original,
 then-unnamed refinery, shares the same L4 neighborhood — a separate
 operation entirely, UN customs and trans-shipment rather than

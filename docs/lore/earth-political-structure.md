@@ -580,7 +580,7 @@ consolidation. The real trade term for exactly this function is an
 **entrepôt**: a port where goods are received, consolidated, and
 re-exported without ever being used locally.
 
-**New Rotterdam Anchorage**, sharing that same L4 neighborhood, is the
+**New Rotterdam Orbital Anchorage**, sharing that same L4 neighborhood, is the
 older of Earth's two major anchorages — founded in the same ~2100–2130
 "old world" rush that produced Vishvakarma's own original, then-
 unnamed L4 refinery (`frontier-timeline.md`), Western planners of that
