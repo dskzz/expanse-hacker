@@ -215,6 +215,22 @@ Ceres — down toward the axis is down in both gravity and class — just
 compressed to two tiers because there was never enough radius for
 more.
 
+**The outer tier is a sequence of vaults, not one open drum.** Matching
+the no-ringworld-sightlines rule (below), Spindle One and Spindle
+Two's own outer residential tier was never one continuous open
+cylinder either — it's a long sequence of separate, roofed half-pipe
+vault sections running side by side around the can's own
+circumference, each its own pressurized compartment, the same logic
+Downtown's own covered market corridor already uses for one stretch of
+it, just repeated the whole way around. Where two neighboring vaults'
+curved roofs meet, the join isn't flat or wasted structure — it's a
+wedge-shaped gap, narrow at the seam and opening wider toward the
+can's own central axis. That gap is exactly where the inner
+industrial tier's own machinery, conduit runs, and bulk storage
+actually sit: packed into the spaces between the vault tops rather
+than resting on a separate flat deck, the same structural members
+doing double duty as roof and storage shelving at once.
+
 **Spindle One and Spindle Two are both where the genuine Belter body
 actually lives.** Growing up at a real ~0.3g produces exactly what
 growing up in the Belt is supposed to produce — taller, leaner, less
