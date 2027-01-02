@@ -300,7 +300,10 @@ repeated once at a reduced radius rather than a structurally distinct
 approach. The central tube itself — the shaft's own non-rotating
 spin-axis structure, continuing down from the hub at the tip — runs
 through a small clear channel at the very center, inside L2's own
-ring, the one fixed reference point both rings are built around.
+ring, the one fixed reference point both rings are built around —
+genuinely modest in cross-section, more subway tunnel than grand
+central hub, on the order of a 2x2-track bore only a few meters
+across, not a large chamber competing with L2's own ring for space.
 
 **Canward, or Downtown.** The district built up around the Twin Cans'
 own docks — gambling halls, brothels, the kind of trade every real
