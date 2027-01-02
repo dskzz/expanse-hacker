@@ -215,25 +215,33 @@ Ceres — down toward the axis is down in both gravity and class — just
 compressed to two tiers because there was never enough radius for
 more.
 
-**The outer tier is a sequence of vaults, not one open drum.** Matching
-the no-ringworld-sightlines rule (below), Spindle One and Spindle
-Two's own outer residential tier was never one continuous open
-cylinder either — it's a long sequence of separate, roofed half-pipe
-vault sections running side by side around the can's own
-circumference, each its own pressurized compartment, the same logic
-Downtown's own covered market corridor already uses for one stretch of
-it, just repeated the whole way around. Where two neighboring vaults'
-curved roofs meet, the join isn't flat or wasted structure — it's a
-wedge-shaped gap, narrow at the seam and opening wider toward the
-can's own central axis. These gaps are still part of L1 itself, not
-the separate industrial tier below — real local utility and storage
-pockets serving the outer tier directly: conduit runs, air recycler
-housings, small bulk storage nooks tucked into the structural gap
-between one vault and the next, one such pocket repeating at every
-seam all the way around the can's own circumference. L2 proper sits
-further inward still, past where the vault tops converge — the can's
-own dedicated lower-gravity industrial and bulk-storage band, nearer
-the spin axis, distinct from these smaller L1-level pockets.
+**The outer tier is a sequence of cylinders, not arches or one open
+drum.** Matching the no-ringworld-sightlines rule (below), Spindle One
+and Spindle Two's own outer residential tier was never one continuous
+open cylinder either — it's a long sequence of separate, true
+cylindrical tube sections running side by side around the can's own
+circumference, each its own pressurized compartment. The "vault" look
+anyone standing inside one actually sees is a flat floor deck cutting
+across the lower portion of a full round tube, the exact same geometry
+a real road tunnel like the Lincoln Tunnel uses — the ceiling overhead
+reads as a half-pipe because the floor hides the rest of the circle
+below it, not because the structure itself is arch-shaped. Below that
+floor deck, inside the same cylinder, a genuine lower level exists in
+the space the floor conceals — mechanical and utility runs, the same
+real principle the Lincoln Tunnel's own under-roadway level uses.
+Where two neighboring cylinders sit side by side, tangent to each
+other, the geometry itself leaves a real wedge-shaped gap wherever the
+circles don't quite touch — narrow at the point of tangency and
+opening wider away from it — and that gap is where additional local
+utility and storage pockets sit, one repeating at every seam all the
+way around the can's own circumference. Downtown's own covered market
+corridor (above) is one of these same cylindrical units, just built
+out as a market rather than left at this basic tube-and-pocket
+condition. L2 proper sits further inward still, its own separate
+smaller ring of the same cylindrical units (below) — the can's own
+dedicated lower-gravity industrial and bulk-storage band, nearer the
+spin axis, distinct from these smaller L1-level pockets and under-floor
+spaces.
 
 **Spindle One and Spindle Two are both where the genuine Belter body
 actually lives.** Growing up at a real ~0.3g produces exactly what
@@ -256,12 +264,13 @@ happens in the lower-gravity inner tier instead, fed by cargo moving
 down the shaft from the dock at the tip, not through its own dedicated
 docking collar.
 
-**L2 repeats L1's own vault logic at a smaller scale, not a different
-one.** Seen in cross-section, L2 is a second ring of the same
-rounded, roofed vault units L1 uses, just scaled down and nested
-further inward — a smaller ring of smaller vaults sitting inside the
-larger ring of larger ones, the same construction language repeated
-once at a reduced radius rather than a structurally distinct
+**L2 repeats L1's own tube logic at a smaller scale, not a different
+one.** Seen in cross-section, L2 is a second ring of the same true
+cylindrical units L1 uses — each with its own floor deck cutting
+across the lower portion, same as above — just scaled down and
+nested further inward: a smaller ring of smaller cylinders sitting
+inside the larger ring of larger ones, the same construction language
+repeated once at a reduced radius rather than a structurally distinct
 approach. The central tube itself — the shaft's own non-rotating
 spin-axis structure, continuing down from the hub at the tip — runs
 through a small clear channel at the very center, inside L2's own
