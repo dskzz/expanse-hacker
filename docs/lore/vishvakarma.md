@@ -22,6 +22,17 @@ inclinations), and even high Earth orbit needs periodic correction
 for solar/lunar gravitational effects. L4 needs essentially none of
 that. The physics is the actual origin story, not set dressing.
 
+**Not the only thing in this neighborhood.** A Lagrange point is a
+broad stable region, not a single spot — real stations there orbit it
+in a loose halo rather than sitting at one exact coordinate, so more
+than one installation sharing the area is realistic rather than
+crowded. **New Rotterdam Anchorage**, a bulk freight entrepôt founded
+in the same ~2100–2130 rush that produced this station's own original,
+then-unnamed refinery, shares the same L4 neighborhood — a separate
+operation entirely, UN customs and trans-shipment rather than
+shipbuilding, but the same orbital-mechanics logic put it here
+(`earth-political-structure.md`'s "Getting to and from Earth").
+
 ## Named for India's ascendant era
 
 **Vishvakarma** — the divine architect and craftsman of Hindu

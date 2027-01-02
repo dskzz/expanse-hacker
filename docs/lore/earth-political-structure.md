@@ -526,8 +526,130 @@ Directorate prioritizes cataloguing first effectively gatekeeps who
 gets first economic mover advantage, without ever needing to touch
 the economic decision directly.
 
+A third real-world-grounded department sits alongside Spaceguard and
+Space Survey, solving a problem neither of them touches: the **UN
+Orbital Safety Directorate**, universally just "the Coast Guard."
+Centuries of continuous shipbuilding, industrial, and military traffic
+have left low Earth orbit genuinely cluttered — a real, current,
+worsening problem even today (Kessler syndrome isn't speculative
+fiction, it's an active concern with today's own satellite
+constellations), and centuries more of accumulation only made it worse
+before anyone built a standing authority to manage it. UNOSD runs
+active debris tracking and removal (tug-based capture and deorbit, not
+just cataloguing), maintains monitored, kept-clear traffic lanes
+through LEO's worst congestion, and — learning from that mistake
+rather than repeating it — works proactively in medium and high Earth
+orbit to keep both regimes from ever reaching LEO's state in the first
+place. Its mandate extends to general near-Earth traffic deconfliction
+across all three regimes and the cislunar runs between them — every
+ship moving between LEO, MEO, HEO, and the Lagrange anchorages (below)
+answers to UNOSD airspace control, the same basic function a real air
+traffic control authority performs, just with three-dimensional
+freedom of movement and genuinely lethal closing speeds instead of a
+2D grid.
+
 More departments can be added as specific scenarios need them rather
 than up front.
+
+## Getting to and from Earth: the orbital gateway chain
+
+**No space elevator, and that's a deliberate, honest limit rather than
+an oversight.** A real working elevator needs a cable anchored at
+geostationary orbit, under constant tension from a counterweight, in a
+material with a tensile-strength-to-density ratio no real bulk-
+manufactured material has ever achieved — even today's best carbon
+nanotube fiber bundles fall well short, and the cable's own real
+"taper ratio" problem (it has to get exponentially thicker toward GEO
+even with a perfect material) makes any manufacturing defect
+catastrophic over tens of thousands of kilometers of continuous
+structure. This corpus stays inside real-materials plausibility
+everywhere else it builds hardware (Venus's hull alloys are
+incremental real metallurgy, not unobtanium, `venus.md`); an elevator
+would be the one genuine break from that discipline, so it simply
+never got built.
+
+**Interplanetary traffic interfaces with Earth in three real stages
+instead, each solving a different part of the problem.**
+
+**Stage one: bulk consolidation at a stable Lagrange point, where
+cargo can just sit without burning fuel to stay there.** `vishvakarma.md`
+already establishes that Earth-Moon L4 is genuinely dynamically
+stable, which is exactly why that station sits there rather than in
+LEO — the same real advantage applies directly to bulk freight
+consolidation. The real trade term for exactly this function is an
+**entrepôt**: a port where goods are received, consolidated, and
+re-exported without ever being used locally.
+
+**New Rotterdam Anchorage**, sharing that same L4 neighborhood, is the
+older of Earth's two major anchorages — founded in the same ~2100–2130
+"old world" rush that produced Vishvakarma's own original, then-
+unnamed L4 refinery (`frontier-timeline.md`), Western planners of that
+era reaching for the real historical shorthand for "the world's
+biggest port" — the genuine high-water mark of Rotterdam's actual
+real-world reputation, 1962 through the early 2000s, before Asian
+ports eclipsed it. The name survived the site's own later changes of
+hands exactly the way the real Rotterdam's own "world's biggest port"
+reputation survives in popular memory today, decades after Shanghai
+and Singapore actually took the title — the fiction quietly repeating
+a joke reality already tells on itself.
+
+**A second, newer anchorage sits at the other stable point, Earth-Moon
+L5, because L4 eventually got crowded.** Built later, once
+Vishvakarma's own sprawl and New Rotterdam's own traffic had filled
+the original neighborhood, reflecting a different, later wave of
+settlement than Rotterdam's old-world founders. Officially the
+**United Nations Free Trade and Transshipment Station, Lagrange-5** —
+dry and bureaucratic on purpose, the modern UN administrative
+register, a deliberate contrast to New Rotterdam's own older, more
+human naming. Almost nobody calls it that: it's universally just **the
+Ebute**, after *èbúté*, the real Yoruba word for a wharf or landing
+place, and the real Lagos district Ebute-Metta ("three wharves") the
+term borrows directly from — fitting, since the wave that built it is
+the same one `demographics.md` already establishes as this corpus's
+single strongest demographic thread: West African and Nigerian
+settlement, the direct product of the largest exodus of the entire
+pre-Rupture era (`frontier-timeline.md`, ~2250–2280). Two anchorages,
+two centuries apart, each naming itself the way its own era actually
+named things — one a human legacy name outliving its founders, one a
+dry official designation wearing a lived-in nickname instead.
+
+**Stage two: a short hop inward, not a second long haul.**
+**Pinnace-class** feeder tugs — named for the real historical pinnace,
+a small craft that ran exactly this kind of short-haul tender duty for
+a larger vessel — move consolidated batches from either anchorage down
+to Ellis Station, a genuinely cheaper trip than the original
+interplanetary leg, the same relationship a container ship's ocean
+crossing has to the trucking that happens after it docks.
+
+**Stage three: Ellis Station itself, the actual checkpoint.** Sited in
+medium Earth orbit rather than LEO, on purpose — `vishvakarma.md`'s own
+LEO-drag logic plus centuries of additional traffic left LEO too
+cluttered, and, since UNOSD's founding (above), too actively managed,
+for something built later to want; Ellis Station paid the modest extra
+delta-v cost of MEO for a calmer, safer operating environment instead.
+The name is a direct, real historical echo — Ellis Island, point of
+entry and immigration processing, the same function scaled to orbit.
+Every ship, passenger, and manifest clears UN customs and immigration
+here before being routed onward; because it's a checkpoint rather than
+a warehouse, its own processing throughput is deliberately capped per
+cycle, which is the real reason cargo queues for a slot at whichever
+anchorage it started from rather than simply flooding in all at
+once — the same basic economics any real, finite-capacity port runs
+on.
+
+**From Ellis Station down, the method depends on what's actually
+moving.** Fast passengers and urgent or fragile cargo ride a
+conventional, fully-reusable VTOL rocket spaceplane straight down to
+one of several bloc-run surface spaceports — no single global
+terminal, since nine sovereign blocs were never going to share one
+front door. Patient bulk freight goes cheaper: a high-altitude balloon
+lifts the payload and a small rocket stage above the thickest, most
+drag-heavy part of the atmosphere before it ignites — real,
+historically tested technology (the actual 1950s US Navy "Rockoon"
+launches, and serious modern studies like Zero 2 Infinity's Bloostar),
+and a quiet technological echo of the same buoyancy engineering this
+corpus already built out for Venus's own cloud-deck platforms
+(`venus.md`).
 
 ## The New International
 
