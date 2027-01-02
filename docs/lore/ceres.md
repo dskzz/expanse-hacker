@@ -256,6 +256,17 @@ happens in the lower-gravity inner tier instead, fed by cargo moving
 down the shaft from the dock at the tip, not through its own dedicated
 docking collar.
 
+**L2's own layout is genuinely messy, not a second orderly tier.**
+Where L1 repeats the same vault-and-pocket unit all the way around,
+L2 never got that kind of discipline — the same lower-gravity band
+has been filled in piecemeal over a century-plus by whoever needed
+space next, tanks and machinery and storage racking of every size and
+era wedged in wherever it fit, no repeating grid or plan. The one
+fixed reference point running straight through the middle of all of
+it is the central tube itself — the shaft's own non-rotating spin-axis
+structure, continuing down from the hub at the tip — everything else
+in L2 is arranged around that single constant, not around each other.
+
 **Canward, or Downtown.** The district built up around the Twin Cans'
 own docks — gambling halls, brothels, the kind of trade every real
 naval or garrison town eventually grows once enough transient traffic
